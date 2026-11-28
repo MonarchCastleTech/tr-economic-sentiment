@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-11-28T08:39:53.303147+00:00",
+    "generated": "2026-11-28T20:44:03.063994+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 19.0,
-    "raw_score": 19.0,
+    "score": 19.4,
+    "raw_score": 19.4,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 19.0/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 19.4/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-11-28T08:39:53.303147+00:00"
+      "source_collected_at": "2026-11-28T20:44:03.063994+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-11-28T08:39:53.303147+00:00"
+      "source_collected_at": "2026-11-28T20:44:03.063994+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-11-28T08:39:53.303147+00:00"
+      "source_collected_at": "2026-11-28T20:44:03.063994+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,20 +113,31 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-11-28T08:39:53.303147+00:00"
+      "source_collected_at": "2026-11-28T20:44:03.063994+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 9.1,
+      "score": 13.4,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 155,
-      "matched": 27,
-      "weighted_density": 0.2,
+      "coverage": 154,
+      "matched": 30,
+      "weighted_density": 0.238,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
+        {
+          "title": "Uluslararası Para Fonu IMF'den Türkiye Açıklaması! Uluslararası Para Fonu IMF Türkiye Ekonomisi İçin Ne Dedi, IMF Türkiye'den Ne İstedi, IMF Enflasyon ve Faiz Uyarısı Ne, 2027 OVP Tavsiyesi Nedir, IMF Yatırım Fonu Krizi Hakkında Ne Söyledi? - Van Bölge Gazetesi",
+          "source": "Van Bölge Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPQ3dNNGtmeUo4R3FvZ0l2ejBBVE8wVlh0bkh3ZVpMLWxNN2JEa2VTY3o1RllFR3kzMDRLX0RTdHNiVnNIR2pXc0VOaURFNjZNNjhycTduRHNxNWN3Q3hIWFZOTU93bWU0X2hxdWdLRlRJeVVYY2pnU1lxV1F2X0M0SFhLcVdMSUtiZ0V4X2dZd2U4eFhyUFBldnVEeUt0NXV6bUpvcXVPdjdtSmlFc202ZUI2VWpSYzVPckdXblR4UVFMeElKU0tuNmFwU18tcjBYMXhBUkVuX3AzOXJIakJJUGNuMjlfeGFaQ0Zmb2NUY2UzRzFNTmhodVVocmpjV0tHSUludHB3ZlRrMGctUVN1YXN2R0R6R2NVVkN5TEpOWjZCZ0pMNFE4ZGxfZVo5WmZabkJxaFNnSlo2bC1YcURtc0JVYzBjY2pRTEZ0RU9YaE9zUkFLQzU3VXp2QjktVW4zaF9VZ05lQXVYd0JKTlFUazZDYnlwckJxV2I4OG5n?oc=5",
+          "published": "2026-11-28T08:36:00+00:00",
+          "terms": [
+            "kriz",
+            "enflasyon"
+          ],
+          "weight": 2.8
+        },
         {
           "title": "Fitch’ten Türkiye İçin Üç Önemli Mesaj: Fon Krizi, Faiz ve Enflasyon - canlihaber.com",
           "source": "canlihaber.com",
@@ -137,6 +148,16 @@
             "enflasyon"
           ],
           "weight": 2.8
+        },
+        {
+          "title": "Avrupa’da 'Made in Europe' krizi: Otomotiv devlerinden Brüksel’e 'Türkiye' uyarısı - Yeni Şafak",
+          "source": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTJlYmlWQjFpYWVXUTlwZTluZE1zem85TXRtVHo1enl3RmRNMGNFZUtJTHBJTVI0N2prc1VmcmFFNlU5LXhRY1JEZDNOQklJNkxuVW1UdGNscXZ3Tm1DUFl2ZlY2b2toeEZGa21NRGZ6WWQ3QUFoclBGU1owLXJMcEs4a1JMeTFBejVISkMwY1VMbjdRc0thTkZoTlNva1JURUs3RGxvTG5vTzNLaGk3OWVzTjZ1d19xdlRFMUR3ZHI?oc=5",
+          "published": "2026-11-28T11:06:52+00:00",
+          "terms": [
+            "kriz"
+          ],
+          "weight": 2.0
         },
         {
           "title": "BNP Paribas: Fon krizinin Türkiye ekonomisini istikrarsızlaştırması beklenmiyor - Doviz.com",
@@ -209,55 +230,30 @@
           "weight": 1.4
         },
         {
-          "title": "Uluslararası Para Fonu'ndan Türkiye Açıklaması! Enflasyon ve Faiz İçin Dikkat Çeken Değerlendirme - Akhisar Press Haber",
-          "source": "Akhisar Press Haber",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVmxlQzdsMGpBdGt6ZUYwb20tSFZONXc2cV9LMjVyLUhfYXpIZjRTU0pxdkNITlpKUVdUVXE4UUlybkZfb283R3lhSVhNWlNGalpzRUoyT2dKaHBJSmlzWmpCYzlrZ2YxNzRPRXA3NnFKQndUQmIwa0s4X3A1TnVGeTYzRS1PQ2tnUTR6d3A3YUZYbWFQd2dQeXQ5VGR1RnVHZXdyMHg1RzF5QnV3bEJMQlE0eTlaZjkzZDZ5RzFtdjBkZw?oc=5",
-          "published": "2026-11-28T08:12:00+00:00",
+          "title": "IMF'den Türkiye ekonomisi için fon ve enflasyon uyarısı: 'Daha fazlası gerekiyor' - Notbir",
+          "source": "Notbir",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3htdWVteVNBMkVtUkVNYWREb2VQUkpNQW5UVllwaUZNblBlNWl4VDNxcjZtVEdDem9SYlZreU5LTC11S2dCM3cwUll5SXdvS2xtNG01OFR6QVZyR2Q4QUh4d1dMcVZJbXoweXUzSnVqZGU5YTlORkowYm5UbkI4anZVWlR2cFAwNHg0dnZ3OE93UUtRQm9DOW1ERFByNUtKMU1pcU1oRks0N2Fh?oc=5",
+          "published": "2026-11-28T16:07:07+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         },
         {
-          "title": "Dev bankadan Türkiye için enflasyon ve faiz tahmini - Boyoz Haber",
-          "source": "Boyoz Haber",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uRk9TUDI0Tk5UZVdHWWl2amw5RHNJU2xweTVNQ3YtWVJpbEVhZUM4SXBNZERDeVNEcVNNSXZhQlAtVUZERHluck9RNnBfUzV0dVc5MzVrNTB5M2pVNXVhejctdmkxNlNzeUdXNXBtWkRiQU1Wa052cGxPcldYRFU?oc=5",
-          "published": "2026-11-27T13:15:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "JPMorgan’dan Türkiye açıklaması: Enflasyon beklentisinde kritik değişiklik - Elips Haber",
-          "source": "Elips Haber",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFkwRm05WWZCRkZnc0tPYThFVkxXaTZjZWxvSWYzRW1jdVJFSWROcGpTY3FZWDE1dHozaFBVUm5kVXpiQXY1Z2tIOE1pVnJPc21xWEpCN3dPUDFTb1ZGVE53WWoxdmhhU1lIMGNkSkQ5blU5dXZhaHAyem5zSnU2bWZqZ3FnNWgzdlVBTHE5TDdHZnBJY3Z6NmFOdFlKTTlG?oc=5",
-          "published": "2026-11-27T13:14:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Dev bankadan Türkiye için yeni faiz ve enflasyon tahmini - Yeni Bakış Gazetesi İzmir",
-          "source": "Yeni Bakış Gazetesi İzmir",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSkZHR3JfVHdoNkFuVlZZaWVodGZDRG5KdmRkQ010V3hSQXhjcTcyamJ2aTdPeGtZb2puVnNIbm9ELS1aSnhhZ293aWlDVklnbEFobC16SlJWRzVtM1g2V3g5RjBIbmdlaDRvaG9fWWJVbmJqTFpUa2tnME1sYVhQN1MzUHA5SmtVaDBqZHBKYlY?oc=5",
-          "published": "2026-11-27T13:04:00+00:00",
+          "title": "IMF'nin 2027 Türkiye enflasyon tahmini ne kadar? IMF Türkiye raporunda hangi uyarılar var? - Hamle Gazetesi",
+          "source": "Hamle Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajU0eWFHd1ZNdWh2QTI2c19VRzR4dmxTNHl4cnlUOWd3ZVFfUF91eWN1ZkVhSzVlbzVQd0dQWDNWd1ZSQWtveGdKU001dUdsQk5NMHRMS2xZNE1XNXhnSEUyMFR3TzI1TnJPR0JWak9iWU9JZ1NjNlFNaTRBbWZBU2t2MFdkTS1NSUx4M2dSZ0hKZlZPeElTQnJDSE9zZ0ZZUTlwdks1eWVlOXA2UzFjZjg1a3ExYkxWRkVlcg?oc=5",
+          "published": "2026-11-28T11:44:09+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-11-28T08:39:53.303147+00:00"
+      "source_collected_at": "2026-11-28T20:44:03.063994+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-10-31T22:10:13.071535+00:00",
-      "score": 26.3,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-01T07:06:40.156691+00:00",
       "score": 26.3,
@@ -551,6 +547,11 @@
     {
       "generated": "2026-11-28T08:39:53.303147+00:00",
       "score": 19.0,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-11-28T20:44:03.063994+00:00",
+      "score": 19.4,
       "status": "BASELINE"
     }
   ],
