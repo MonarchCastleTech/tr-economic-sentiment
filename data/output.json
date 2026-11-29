@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-11-29T08:17:25.744966+00:00",
+    "generated": "2026-11-29T21:07:57.783753+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 18.7,
-    "raw_score": 18.7,
+    "score": 19.1,
+    "raw_score": 19.1,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 18.7/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 19.1/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-11-29T08:17:25.744966+00:00"
+      "source_collected_at": "2026-11-29T21:07:57.783753+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-11-29T08:17:25.744966+00:00"
+      "source_collected_at": "2026-11-29T21:07:57.783753+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-11-29T08:17:25.744966+00:00"
+      "source_collected_at": "2026-11-29T21:07:57.783753+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-11-29T08:17:25.744966+00:00"
+      "source_collected_at": "2026-11-29T21:07:57.783753+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 5.7,
+      "score": 10.2,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 127,
-      "matched": 21,
-      "weighted_density": 0.17,
+      "coverage": 149,
+      "matched": 31,
+      "weighted_density": 0.209,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -139,24 +139,36 @@
           "weight": 2.8
         },
         {
-          "title": "Fitch'ten Türkiye değerlendirmesi! Fon krizi, faiz ve kredi notu mesajı - gdh dijital",
-          "source": "gdh dijital",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMHBRZ0R4d1JmNlppRndIT2dSSmpTNG84aDdfdHJpY1A2SE1mRmlOY2k0ZHp1dXVCY1JhV3V2TnZzMDFmSkhzOHFGX0RtWkx0SEFjcmJqRW02S0ZNY28yc2Q2eUFpQ2FTUWt2UjJCbDA2WlJRYzRacU5BM1EyU2RfZGs3aXU4Q3ZNdFc4SWQ5REgwUkpJampqb202cjFQYzhDaGxnOTdhcDVvN0xxMkY0?oc=5",
-          "published": "2026-11-24T14:19:59+00:00",
+          "title": "Fitch’ten Türkiye İçin Üç Önemli Mesaj: Fon Krizi, Faiz ve Enflasyon - canlihaber.com",
+          "source": "canlihaber.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTdQZ1FCckliSHIwdGFxTWhoeDJubEdJS1QzVWlFNGFNNmdMbmhYUzVtMEpMdlRpbDZwb3g2MURCeV9fMzR1OTBlSzNxOUxVVHZjdjV2bXh1WG9yeV82dkF3eW1mdklHaUdiSnVkQ1dKemJocUxTUTRTN3c0c2t2by1qNHJJMWxlbllRSmlQZE55ZFZUY3V6cUJranpBeDRBSk94cEp5dmxfQTA?oc=5",
+          "published": "2026-11-24T14:53:00+00:00",
+          "terms": [
+            "kriz",
+            "enflasyon"
+          ],
+          "weight": 2.8
+        },
+        {
+          "title": "Fitch’ten Türkiye ekonomisi ve fon krizi değerlendirmesi! haberi - Borsa eşittir gündem",
+          "source": "Borsa eşittir gündem",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1k5V0d3WVJMZHVRbU9zc0pkUTFMNFNiSExYT3l3NEVENmZFbExtNVdMWVNCUFRTU0d4dkhhUTBUODlMSVZOR0VCNU9INGQwblNGdHZFMGFPemY2QzdiS2RfWXlUZ0l0NE9JaXhWSXlYdUctREVRay1rTzdXS1ZCNnhVNF93T2s0M2hSWWduNTBOUjdmRVV3V3czU0QwbXNrU0pZ?oc=5",
+          "published": "2026-11-24T12:13:51+00:00",
           "terms": [
             "kriz"
           ],
           "weight": 2.0
         },
         {
-          "title": "Zafer Partisi Genel Başkanı Özdağ: 'Fon krizinde siyasi kadroların hiç sorumluluğu yok mu?' - Son Dakika",
-          "source": "Son Dakika",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnNyVVB2eEpjY3ZzeTBoSEUwek4tYzNlVTJqSDNTekxfay1hTjB3bE1OY0xLSE1RbnlhdWNQVWlHNjNLZG16LW0xUlNXR3VzT3lYelczNzlNZUltQVFyTEZWZ3hwaUt6LXY0X0JyVXgwVXVhY2paUWpMOFRCUEFrdDRFckJaRUh1NG5MZE14eDFBZG9UYjZDbDdQdUNQbmZW0gGcAUFVX3lxTE9xamgxbzJTZDg0TFdxZ0Ryd0RPdmdSNjFCUUFQVUZsbGF6VjhYTWlXNExHZ2xLZFUxN080c3I2LW9WN2FjNzJ3cmcwZWU1NDg3T3FaSmc5bUo1NTZ4eVFhZzQtcFBzc2g5d2VMLU1KV2ZZU0ppdndBMnJFRXhnVTNVMXk1bWptUTk5aTlhZlk1aUNmR0lQc3JzdUduVQ?oc=5",
-          "published": "2026-11-22T13:00:10+00:00",
+          "title": "Aralık ayı ekonomi rehberi: Enflasyon, faiz, bütçe ve zam görüşmeleri başlıyor - Ekonomist",
+          "source": "Ekonomist",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeDFvSkpEOUxuVkZ4LUdLTy1KN3BYamRDT012ZXg2dnBKbXc3NVg0azNUOUw0b21Xdkpib3NNSUdqcWJ1U0ZYRlhpTmdUMjVGd19FemVIRTFjWEx5RWx4U0RVWlF6SWFiWUJlYmFrU2s2UWk0dmhLaDNjNWxPR3hJNlExWjc0OWVCUmlwX1R6SU9nclBsQ2xJS0FjRW9WcEoxdnFVcDZIa2EtLWk3VGNSbjZjcW5OY1JOYjFPM0tIUHBqcjBYVUFj?oc=5",
+          "published": "2026-11-29T18:56:09+00:00",
           "terms": [
-            "kriz"
+            "zam",
+            "enflasyon"
           ],
-          "weight": 2.0
+          "weight": 1.4
         },
         {
           "title": "Deniz Demir: \"Ekonomik Daralmanın En Ağır Hissedildiği Alanlardan Biri Küçük İşletmeler\" - Cumhuriyet Halk Partisi",
@@ -169,95 +181,80 @@
           "weight": 1.4
         },
         {
-          "title": "TCMB Başkanı Karahan: \"Enflasyonla mücadelemiz fiyat istikrarına ulaşana kadar devam edecek\" - Gazete Oksijen",
-          "source": "Gazete Oksijen",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTlREYkh5eEVwYXhIQjFPTkxqQU9MczVXNFBXanpFeDdzMmJkM1pkWTNUcjd0VmhkNDA1OEVWWE5ET3FtTFpfT3NBYzVqLWQ2NUkweGxhaHNDXzdfaUVfblJFVDh6aTNHazNfM3VDdE9pWDFBbDRDRVRELTJ6eXZKV0wzRjVSVWFsSE8wbHNCc3RkZHpTOXd2SHRZZ29EWkJxZDAwMC01RnpjcjQ1bWh6V3p5SXdBc0tHbFpJU0FZY1l2d2pCZWtOMXhB?oc=5",
-          "published": "2026-11-29T07:26:00+00:00",
+          "title": "IMF Türkiye değerlendirmesi açıklandı! Ekonomi, enflasyon ve büyüme için yeni mesajlar verildi - Taşınmaz Haber",
+          "source": "Taşınmaz Haber",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS2xKbVhQbXU0U1UwU0pGZFNObzl1elNlUjhmNXBPZk80elBRZFQ0Q2lDM19vSkNQQmVDMDZCUVRuUTdNcFJIUDlERFJMRFQ4Vjh5aXBVa09adkswM01JUjB4OUpUeGdHRGlaUmFUYW5sRkRhelZDeUZQWGhrc0RsbndZLVpDN3c5aG84eU5BX1pwMVQ4UlJwZkxzSzB2TVQ5aWdoNzRpSW1IT0NneklEVHFoeVo0VzZSRGxZ?oc=5",
+          "published": "2026-11-29T20:41:26+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         },
         {
-          "title": "IMF'den Türkiye için enflasyon, faiz ve büyüme değerlendirmesi - Medya Yenigün Gazetesi",
-          "source": "Medya Yenigün Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGoyV3JUeG5YaE5zZ1dqV051RGJyaF9NbEpBbTFYb1NQVHNEd1BaYko5Y0RlMEhmcko0eGVDWGVNYmZXa1B5YVZucWE0X2k2YTFoQmNOMmRuWGxHZVVLQXpCVHo4TlphazdzV2w1em1XZmM5emFNWWVvODlEdEExRjR6QzhBLWwxdzI4bFo3bXFfTnpm0gGaAUFVX3lxTE5teXBuZ2U2bFJLQkRobUg4M2xxYjBNb1lSVEZtTFNQZ1llTjdsV1ZwWjJLNndrenM5eElHZ0pfZk5YNFo2UVJMUmZUVGdMNzJPaEMzQWV6UXFmMzlUQmd2QWswNGhXd0x5SEp6NWMtT3Z2cXdVeEdXSG45MEJXVml2blJCNnhqOGgxS3NiVUU0QlN3UmFLNE5pa0E?oc=5",
-          "published": "2026-11-28T20:29:00+00:00",
+          "title": "Haftanın ekonomi gündemi: Türkiye’de büyüme ve enflasyon, ABD’de istihdam - EKOTÜRK",
+          "source": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVF9TMFpfZ19sWXlCZEladFhNdmZNbFJuZXN4V3BrSUIzVS1ZTGowSy1reWU4LUUwd2x6SHRCSWI1bE1KSUo0Z0VCWFo0RDdtbjZGQXdfM1F2bkZqcm1hMzI4TzQ0OXFtb1BsNlVwZ1RnallJV0dONjFHWWcyNXVhNElfRU9WWG1rcDNjWjE2MVNITUJLV0QtaEl0dm14VUN4R3ZnMTJuVzRzb3dOWG83cg?oc=5",
+          "published": "2026-11-29T11:26:47+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         },
         {
-          "title": "IMF'den Türkiye ekonomisi için fon ve enflasyon uyarısı: 'Daha fazlası gerekiyor' - Notbir",
-          "source": "Notbir",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3htdWVteVNBMkVtUkVNYWREb2VQUkpNQW5UVllwaUZNblBlNWl4VDNxcjZtVEdDem9SYlZreU5LTC11S2dCM3cwUll5SXdvS2xtNG01OFR6QVZyR2Q4QUh4d1dMcVZJbXoweXUzSnVqZGU5YTlORkowYm5UbkI4anZVWlR2cFAwNHg0dnZ3OE93UUtRQm9DOW1ERFByNUtKMU1pcU1oRks0N2Fh?oc=5",
-          "published": "2026-11-28T16:07:07+00:00",
+          "title": "Türkiye ekonomisi için yeni tahmin! Büyüme hızlanacak, enflasyon düşecek - Haber7",
+          "source": "Haber7",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVSYmY4bS1VZ0hZWnRDby1WMmFuMkZmeFhYcUdlOTVJSDRMaTlYTFdZdURpZDdseVJkZkxFTkZIVHZWaUxVeEJhbm1ubDBTTGNwX1EzMTNnNlpZTF96aHZqMzZEZXZtbEtnT1RydW83M3pSQzlUcE5WckdqOF9jcEhIdnJPdmkwbEoxSXl5U3BUb2RaN25oUHRvVFlPN2ctUE1hZnVqaE9pTHpEQ2I2dHNSVzBSZktWbU1z0gG-AUFVX3lxTE1hQ2MzTVZTZzJnZFZ5MDQwaTBzcVI3TUdxaFBGR1h6cnQzUDh2VHNyVlNiZmY4SmJvdTlrYWF4dXExbTY0elNDdDgxTHlSUnVIMlQxMW43WW92YmxYSmItZy1xcENSM25JZmp0bE9yOHZqS0tfTHJiR2lxQmhJQjhDYUsyQmtLaTB5QURWcDAtY2l5QmFVNE9RNG5sQzZwWXhib3BRR21OVElid3BRNDRNQ2VYYTF4ekRtZkc4QkE?oc=5",
+          "published": "2026-11-29T09:36:00+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         },
         {
-          "title": "IMF'nin 2027 Türkiye enflasyon tahmini ne kadar? IMF Türkiye raporunda hangi uyarılar var? - Hamle Gazetesi",
-          "source": "Hamle Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajU0eWFHd1ZNdWh2QTI2c19VRzR4dmxTNHl4cnlUOWd3ZVFfUF91eWN1ZkVhSzVlbzVQd0dQWDNWd1ZSQWtveGdKU001dUdsQk5NMHRMS2xZNE1XNXhnSEUyMFR3TzI1TnJPR0JWak9iWU9JZ1NjNlFNaTRBbWZBU2t2MFdkTS1NSUx4M2dSZ0hKZlZPeElTQnJDSE9zZ0ZZUTlwdks1eWVlOXA2UzFjZjg1a3ExYkxWRkVlcg?oc=5",
-          "published": "2026-11-28T11:44:09+00:00",
+          "title": "İsviçreli bankadan Türkiye için 2027 tahmini: Enflasyon, faiz ve büyüme beklentisini açıkladı - Türkiye Gazetesi",
+          "source": "Türkiye Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnJBUkJhY3d0MWp3RmpoaloyVmV2Q3RBVTNENGU2MDJYaTNVSk8zMnZtNXpLMlZQOGhUMDFERFJ2Vk5QWk5SQWhzd0xHcl94c0xDQWNVck43SVpYU2hEYUY1ZGNlbDRVTEVpREl5R1ktenY0NVVBUWQxZEVXYWNDTDZmb0FGdDdJVm9SWmlvZWF2SW42UmpkNnA4LV9aRzJ5ak1tMkZfUG1zN1ZLLUVNQkU2WHRJdUloNktyZE9vbl9rdmNRcGlkc2pwdk1qdDUzNnc?oc=5",
+          "published": "2026-11-29T09:08:31+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         },
         {
-          "title": "IMF'den Türkiye için enflasyon tahmini ve iki yıllık 'faiz' uyarısı - T24",
-          "source": "T24",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMGNWZHBkb2M4dGJyeDE0UGltWGNYSzN4NUh2YzdlSFpycjFGSmo5ZzB5YmxQbjUtdXFBcDJnTTlWOWxtaFB1SGFpLTBzV3BsMkFnNjY1b09PcmI0UjlzS1ZkMTRIaUk1LXkyUFdveGpjVmtfRHJtRGV5M2tFTzRvQUpRRXVPZkUzZ0YzRWpYbG52ZjRxRmt0aG1EOUs4WlNCR0Ffc3JuLW5NSmNabGpOMXBrS3RUM29iM2hlQmVST2dRV1huRlAxTHlUWkpjUk5Lc0tpOWQxZHJLZ25uLTVlWW90SGt0dw?oc=5",
-          "published": "2026-11-28T09:38:00+00:00",
+          "title": "İsviçreli bankadan Türkiye ekonomisi için 2027 tahmini: Büyüme hızlanacak, enflasyon gerileyecek - Dünya Gazetesi",
+          "source": "Dünya Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRk4yN0ZwTzJmamNoS1c4c3kzRFNuMndDamFRaEFRcGxHTlJrMW9ldUtPWTF1bG5HeEt2Yi1DeENVTUNJRk5zOUFSUTJCbVp3bFZ2T0NmMEtFcFh2cWdKQ0N4Sm1YVi1PVG5MRF9ubXVVdHhNVEZXdUdleWVDRHpHcF9qOXVReE9YRmFsMmhLb3ZLdUtzYnQwSXVaV1g4LXQ1dlNXdUpuRi0tZHdEemNVenV2UkVDb2NqMDdBWVBFS3B2NVVpTTN1b29WTE15UUdWeXJIUw?oc=5",
+          "published": "2026-11-29T08:51:00+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         },
         {
-          "title": "Uluslararası Para Fonu'ndan Türkiye Açıklaması! Enflasyon ve Faiz İçin Dikkat Çeken Değerlendirme - Akhisar Press Haber",
-          "source": "Akhisar Press Haber",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVmxlQzdsMGpBdGt6ZUYwb20tSFZONXc2cV9LMjVyLUhfYXpIZjRTU0pxdkNITlpKUVdUVXE4UUlybkZfb283R3lhSVhNWlNGalpzRUoyT2dKaHBJSmlzWmpCYzlrZ2YxNzRPRXA3NnFKQndUQmIwa0s4X3A1TnVGeTYzRS1PQ2tnUTR6d3A3YUZYbWFQd2dQeXQ5VGR1RnVHZXdyMHg1RzF5QnV3bEJMQlE0eTlaZjkzZDZ5RzFtdjBkZw?oc=5",
-          "published": "2026-11-28T08:12:00+00:00",
+          "title": "TCMB Başkanı Karahan’dan enflasyon ve faiz mesajı... - Hisse.net",
+          "source": "Hisse.net",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb0d2b0pXN3ZzallobkplckNKcE9SQzNIUXFJaEt3elZNREFVMzMycGllM1pqemkzc2Z5VEFmX1hnbDB5NXFGNGFxQ1RUd1cxOVlhMXFLdU9DSUpzNTJkMVNfazhyVFFGaDlRNmVrS1hUYTcxcjZaa0ZMRUxiRmhFUGN3TW5iY0F0bHhTN01OWjdIQWl4eU40X0hFVUFZR1FDeS1nQzJnU3g1T2tL0gGyAUFVX3lxTE9WM0lHeWxERlhqcEYycm1DMDNvdks1UW5Ib0ZhcW9NNmJmV21oWlFwYWllMEtkdHBReEl6aG5CdENQYTF2T2F4WXpKZGtaMlJLUHRYZXFwV2xRWVlxQmJjeFZrbGZoM24xczVUcmVkLWozdmtzem52UU5LRlRBZTZmZjMxeWNSVVVIcVJSOGVyNVUxQlYxeElMaWxOT2NYMTV5SEdDWGlZWEszR2pPOHd0TXc?oc=5",
+          "published": "2026-11-29T07:37:31+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         },
         {
-          "title": "Dev bankadan Türkiye için enflasyon ve faiz tahmini - Boyoz Haber",
-          "source": "Boyoz Haber",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uRk9TUDI0Tk5UZVdHWWl2amw5RHNJU2xweTVNQ3YtWVJpbEVhZUM4SXBNZERDeVNEcVNNSXZhQlAtVUZERHluck9RNnBfUzV0dVc5MzVrNTB5M2pVNXVhejctdmkxNlNzeUdXNXBtWkRiQU1Wa052cGxPcldYRFU?oc=5",
-          "published": "2026-11-27T13:15:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Piyasalarda gelecek haftanın gündemi yoğun; Türkiye'de büyüme ve enflasyon, ABD'de istihdam verileri izlenecek - Foreks.com",
-          "source": "Foreks.com",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOcUc3eU9HXzRaWkhVVTFHbEg3ZExzY2pPN3gtaDJ0RUJOTXVPNXZNdmFjVXluRU9LeHNhZ2xKc21xejA1RGNVbGtwbHZCUnFtT0JqaUpTVHlvbmM4Vk85c3p1VDNOM2lKemF6ZEpYbER3R2MxSWZ0eFl0ZTBFVFc5TFVtZlhJcDVpUkxEWlVfRUJ1S0xfb3VaUFFlakxxUGhtX2s3bFN3SUhOSmdTY2FQZC12OG9lM1phZUl4Z1hhbzU5c19tTnRrMHJ3U2tJdmNKVjlfcEt2NVVGYk1pdVp5UTJpVEVzRXNCRC14a242aWhBVVBScE83REZpcUdWSk1nektUUC1ORWFMZG4xXzJjS0RhdGpOWnJq?oc=5",
-          "published": "2026-11-27T13:02:55+00:00",
+          "title": "SON DAKİKA: TCMB Başkanı Karahan’dan enflasyon, Türk lirası ve ihracat açıklaması: Londra’da önemli mesajlar - İstanbul Ticaret Gazetesi",
+          "source": "İstanbul Ticaret Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb3ltU0VhemU0NDVfRlBMbV9PcFZzb0d2VkFoZnkwbk1aYUtEMDB5T0pseUh5bzhfdmotV1hrcnFkY1NKR3JxLWdSRnpLZTZmUDVyR3JaSW5WQk9FNENvUUtLandZMVJYWmVxc000NGlVcHJiem5xZ1ZCdVpuR0lJY041SE1TcWJWMVFGRWFmUHJTemJnazdITDRrdWNxQjU2UzhZRE9OcmhLZ053M19fMzIzVThsTG43QkR3N2ZGYnJERU5JSWtINkxKS3R4VWpmYi1MOEJR?oc=5",
+          "published": "2026-11-29T06:13:40+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-11-29T08:17:25.744966+00:00"
+      "source_collected_at": "2026-11-29T21:07:57.783753+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-01T18:15:08.800480+00:00",
-      "score": 27.5,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-01T22:34:47.759105+00:00",
       "score": 26.9,
@@ -551,6 +548,11 @@
     {
       "generated": "2026-11-29T08:17:25.744966+00:00",
       "score": 18.7,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-11-29T21:07:57.783753+00:00",
+      "score": 19.1,
       "status": "BASELINE"
     }
   ],
