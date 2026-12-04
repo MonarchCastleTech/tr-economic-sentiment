@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-03T08:39:54.829291+00:00",
+    "generated": "2026-12-04T08:14:04.922553+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,38 +11,38 @@
     "source_notes": []
   },
   "warning": {
-    "score": 28.5,
-    "raw_score": 28.5,
+    "score": 26.1,
+    "raw_score": 26.1,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Türkiye economic-strain pressure is watch at 28.5/100.",
+    "headline": "Türkiye economic-strain pressure is watch at 26.1/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
     "lira_dislocation": {
       "key": "lira_dislocation",
-      "score": 4.2,
+      "score": 0.0,
       "status": "BASELINE",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 130,
-      "latest_date": "2026-12-02",
-      "latest_value": 50.7677,
-      "change_5d_pct": 0.42,
-      "return_z": 0.66,
+      "coverage": 131,
+      "latest_date": "2026-12-03",
+      "latest_value": 50.7936,
+      "change_5d_pct": 0.41,
+      "return_z": 0.05,
       "volatility_20d": 0.07,
-      "volatility_z": -1.77,
+      "volatility_z": -1.78,
       "method": "65% one-week TRY depreciation anomaly + 35% 20-session volatility anomaly.",
       "evidence": [
         {
           "label": "USD/TRY reference rate",
-          "value": 50.7677,
-          "date": "2026-12-02",
+          "value": 50.7936,
+          "date": "2026-12-03",
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-03T08:39:54.829291+00:00"
+      "source_collected_at": "2026-12-04T08:14:04.922553+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-03T08:39:54.829291+00:00"
+      "source_collected_at": "2026-12-04T08:14:04.922553+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-03T08:39:54.829291+00:00"
+      "source_collected_at": "2026-12-04T08:14:04.922553+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,30 +113,20 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-03T08:39:54.829291+00:00"
+      "source_collected_at": "2026-12-04T08:14:04.922553+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 17.5,
+      "score": 5.9,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 133,
-      "matched": 31,
-      "weighted_density": 0.274,
+      "coverage": 169,
+      "matched": 32,
+      "weighted_density": 0.172,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
-        {
-          "title": "Türkiye’nin dev seramik şirketi iflas etti! - Finans haberlerinin doğru adresi - Mynet Finans Haber - Mynet Finans",
-          "source": "Mynet Finans",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcVdEcy1zaTh0X0lPWFU2enh4NEVVR0JiYTR3ZHZNNnM2OUlCSjZzcXloNVk3dTJSd3NZOHcyaTM0V08xUklwb2MzQlVRWVdVc0dfQXFiRmdZODQ0c0VQWi02c05ibW1jSGZkY1UzdnZRUDJyLUJkb0stcWdYNmg3RW5xbTM1cHRZaTFkWlVXNXFlX1VUd2I5Vm9RTdIBigFBVV95cUxPcXFjcXU1NkxyMEVPSkFMOFZqc0lpSEVHUVRIcVdOSjdFUVA4bVVZbVVkR1c5NlF0MDYxQTYzUHlPUG83bldmaW5kOTViQmRDai1CU1V2YklQSWhCTjdSU0U3aFpLQWstbi0wQnFuVXNsZGVZUDY2Q1d5aWwxT0VIczJYUkhDdEphOXc?oc=5",
-          "published": "2026-12-03T08:17:14+00:00",
-          "terms": [
-            "iflas"
-          ],
-          "weight": 2.0
-        },
         {
           "title": "İşsiz sayısı artacak! Bir Türk firması daha iflas etti - İşçi Haber",
           "source": "İşçi Haber",
@@ -144,26 +134,6 @@
           "published": "2026-12-02T16:06:41+00:00",
           "terms": [
             "iflas"
-          ],
-          "weight": 2.0
-        },
-        {
-          "title": "Türkiye'nin öncü hava yolu şirketi iflas etti! - Bursada Bugün",
-          "source": "Bursada Bugün",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMFhLa05zalREQ2YwdEw1Uk4xSVlURS1CWmRoUy14ZVNMNTQyUTllZEdwWFhKWExUWkI5Y2ZsUi1tb2VLM1d3bWdzY2hycVdVTVhfaG5sR2UtWXhpejFsb1IwQURvbmlZbld0cUtRNTdVTTY3U3k3QjM4bzAxajA4dEJJR2tVbTV5VlJPY0ZwLUg2THlZTi16YWN1Z9IBmwFBVV95cUxOMFhLa05zalREQ2YwdEw1Uk4xSVlURS1CWmRoUy14ZVNMNTQyUTllZEdwWFhKWExUWkI5Y2ZsUi1tb2VLM1d3bWdzY2hycVdVTVhfaG5sR2UtWXhpejFsb1IwQURvbmlZbld0cUtRNTdVTTY3U3k3QjM4bzAxajA4dEJJR2tVbTV5VlJPY0ZwLUg2THlZTi16YWN1Zw?oc=5",
-          "published": "2026-12-01T06:22:35+00:00",
-          "terms": [
-            "iflas"
-          ],
-          "weight": 2.0
-        },
-        {
-          "title": "Ekonomik kriz derinleşiyor! Kocaeli'de bir ayda 25 şirketten konkordato ilanı - Kocaeli Gündem",
-          "source": "Kocaeli Gündem",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc0gwOFo3SzB6NjJ1VHZxcVdZZnMwNTFZUXh0N2xwblJZd3NCcGVlaHkxZEk3d1pqVFF3ZVNseGJtQ3ZvelJuSHpPV19hWkNtZ2lkcDgzTERfWC1idVBqY09INlA3NXoyWWt6NVh2Tm9jZEk4OWFQX2N4OF9EUm9XYnVGcDN4TE5laVU3a0ZQMGNUZU5fbDgweW5CSENyUHdSMmZud2R1c1lZNzd2M0Z0aTNSQXpXX2fSAbwBQVVfeXFMUDFvNERndHFqelQtZl80NkZZS1NOT2Jaekd1ZWVZWDJDbTZ2cnRveTI1b0tySDNLaG5yV0IxeWJPb2tJckpncmI4aVYtZHJKZ0F3NUhqR2ZRYXhBd3UxSC1vX2MwYmtQMVJPT21xMUJQNHpIbjJVUmtWNDJzOXJHbGd0b0FoaEFuTk9zSFFFWF9zSDRQMUthOTM3MkMtRGJOVWRKSUczQVNDM1dzaVh6eGNJQ2FsZVdDM0hyQ3g?oc=5",
-          "published": "2026-11-30T08:53:00+00:00",
-          "terms": [
-            "kriz"
           ],
           "weight": 2.0
         },
@@ -178,57 +148,14 @@
           "weight": 2.0
         },
         {
-          "title": "Yılda 300 bin adet üretim yapan Türk şirketi iflas etti - Sözcü Gazetesi",
-          "source": "Sözcü Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMDlHbGo3RkxnS2JOY3ZBZ25FX0x3djduQ3V2dlRSV3hJcDNBQVZSdjFScTd3ZmtQQk9tOTQtNTUwS1JVOXFsanVuZ3JXOFVfQTIzSGFZeXR2NzNGcnJkR0Z5Ylg4eWQxemNqR29yd0VfTEhCb3VXQmRuckI4LVFHWXRpVXY0d1hvZHozTGs5TlNZQQ?oc=5",
-          "published": "2026-11-28T05:07:00+00:00",
+          "title": "Ümit Akçay: TCMB Kriz Yönetimi Moduna Geçti, Ekonomi Yönetiminin Hareket Alanı Daralıyor - Para Analiz",
+          "source": "Para Analiz",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNmJFUW5iTWh3bEVFeHRyTi1LY0pUdGctUEROQXRnVDVYMTB6UjduQlEwZUtaSHdiV29FdDVzXzdZb1hla0dMdWZiWGhDRkN4OTIyS1pjbUp5dldxYkx4N1ZzWlpDLVJEM1pmSkNKQTdMT0w1bGZLcURBNzRfU1Jhdm5OWkd3cjNhODgyOUI0YXYyZlg5VjFoWTYyR1J0MHBydHVLRzdORVZqaE9FR0pCbVln?oc=5",
+          "published": "2026-11-29T09:39:22+00:00",
           "terms": [
-            "iflas"
+            "kriz"
           ],
           "weight": 2.0
-        },
-        {
-          "title": "Yılda 300 bin adet üretim yapıyordu: Otomotiv sektörünün dev jant üreticisi iflas etti - GZT",
-          "source": "GZT",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYTkxQVh3VHE0RTU0VmhUclNzMUswcU5DZHo3ZzZkc0FNVGFwVC1HTHpMTmhYZ0Izb2ZqN2RvUFhkT2VWbTRvZURUdUNVSjQ0NXNibVhZbFliZ0lpdWl6OUFwMVRqc2FERE5udVR3SVdZZ2ZaTFFxcno4YVhZWmMtd2l4YUFzak9zcXpvaW5xaHlQZHR4MjB1a3BOVFZVTXM3b2RKV0tMcXN6YThWM0dMSFZRMm41T21IakNyeGlR?oc=5",
-          "published": "2026-11-27T15:23:43+00:00",
-          "terms": [
-            "iflas"
-          ],
-          "weight": 2.0
-        },
-        {
-          "title": "Avrupa'da enflasyon geriledi, faiz artışı gündemden düşmedi - Doviz.com",
-          "source": "Doviz.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVRYnJNdmR1RHVzQlpHbEFRTXA0TVJ3WEgzcVlTNHV4Z0J0U1dtY0RPUHlhZWxrM0JIQUhDOW5BU0FEaWI0b1NtcFdnRUYwYml1UEtQVmdIblEyOFdZSXA2eThFR0pNMk5td1NjRUp1LWp5cnRaTGhxNTR2Z1NsTzFGSGRDZjVOQ1AtQVBabEladFMtOXNQeDlWUHpqamtjbHIyLW1XMlFuMXRv0gGyAUFVX3lxTE9MYzJfNE1oY3pjaTQ0Y2ROZ2RXTVNCRjNkNGRqTWt3NFdyVnlpQ2pRVFBtcWJRMU85bVhmYXc5RTZhTHdRYmstNG5NOWdNSzA5R2xUZVpielJLLU5UTWFMblQ3SjhKVGNYc0tGZ0hhb0pCbWoxNVdUZ3hWUDNRNURubHNVc0oxZVZZTWI5OFB6eEFPRC1mWnF3b3dsZ0JQTlZZZV9qUEE3VnloN3JQN0paeWc?oc=5",
-          "published": "2026-12-02T11:33:02+00:00",
-          "terms": [
-            "enflasyon",
-            "faiz artışı"
-          ],
-          "weight": 1.8
-        },
-        {
-          "title": "Kasım ayı enflasyon verileri açıklandı: İşte en çok zamlanan ve ucuzlayan ürünler - Yeni Şafak",
-          "source": "Yeni Şafak",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYmZhekt4UGVTRDRWeEdxMjhUSTliQVVMX1RkWDJOZ1RkN09VTXRManVtNFJQWEItbkpIRW0yaDg3WTczQmdRdjNXWEY2Mi0yOTVjZVhjX0FaUTZ5aEt0ODhfT1Y1TF9adkZ5YlIxSTNTby1kNEgtWGFiaC13TkI2d2x0d3c1T05ubmNlazlvc3JHTFd1MTFMVmFnQ2JWWi1nd3RtQnVkYThkLURaeUU3Nlh2ZVEtUXhIcnJJR3FNNA?oc=5",
-          "published": "2026-12-03T07:42:57+00:00",
-          "terms": [
-            "zam",
-            "enflasyon"
-          ],
-          "weight": 1.4
-        },
-        {
-          "title": "Türkiye Kamu-Sen'den enflasyon verilerinin ardından ek zam ve refah payı çağrısı: Maaş artışları yeniden belirlenmeli - T24",
-          "source": "T24",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSFBHeGRObHBtaHV2MkZwalZNbkYtOEVYbWhHTTBBOGU4ZFZfVzR3X3RtMHB1LU9sSUM2RVczbEQ0MENTSGN1bzBDaUV0RWVhRDdpWHJYYmtlWlBkcU02WERPYTVqOVhQNXlJUDU4bEtjbDBTUHdWbUJTcGhaRzZ6VnVFMXRvU19yMkttRVozNEhXanhGNVgyX0lfbTk3MFhZamR5X000eUtkOUwtUnRYel8yZktRVXN0QzdkbzNGOW9JVlp2X2dhVlZrZ0V4WjVYWElHdDd5am9sb3MyaEUyUTRxNlg?oc=5",
-          "published": "2026-12-03T07:27:00+00:00",
-          "terms": [
-            "zam",
-            "enflasyon"
-          ],
-          "weight": 1.4
         },
         {
           "title": "Asgari ücret, emekli zammı, faiz ve enflasyon... Aralık ayında milyonların gözü bu tarihlerde olacak! - Bursada Bugün",
@@ -242,26 +169,90 @@
           "weight": 1.4
         },
         {
-          "title": "Aralık ayında ekonomi gündemi yoğun olacak: Büyüme, enflasyon, faiz, bütçe ve zam görüşmeleri - CNN Türk",
-          "source": "CNN Türk",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcVQxNDI3Ql9pd2thNG03eGlGUWdabTFtVDRZZElPRmxPeWEtMkVNNzlnbWpGR05lY2lORUlrcnB5OURDVXlIckRaTWhFLTRoWE13YTRsQ1lwOGlkZFZfTEdkb09XMUtYMnFZMkRCV0syNF8xMmx2Y1kydEFweENPNlc4UkhjTERDanVnVUJaQk5IZmxYcjhjUjJCVThBbFNMSlBOckVsU3pqSTBGUkRMdnVOZ1FwUTJ2RTMzcENNWEE2S1JhX1JiTQ?oc=5",
-          "published": "2026-11-30T07:04:38+00:00",
+          "title": "Enflasyon rakamları beklentileri değiştirdi... Morgan Stanley'den faiz tahmini - Sanayi Gazetesi",
+          "source": "Sanayi Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRGJRT1lKM3dOaXBoeWNFZV9TbXFuYXFEVERRSzRtVktoNE1Bd2tlaFM1bjBqNmUzcHNiTERyc3ZWVElPTURJdjY1ajNnbXRQWEJGWjczYkhpaU1scHdQTkplTHV6ekdnNjJxd1dDSEI0UXg3bkhDaUN4SDlGNTZNdnRvNmkxOGxScnoyU0l6U2JiWmQwY3JDVUUyaWpSTmNXNUZKVlJpbVhJRXNvZGR5N01hZXNta2VQSkVF?oc=5",
+          "published": "2026-12-04T06:37:30+00:00",
           "terms": [
-            "zam",
             "enflasyon"
           ],
-          "weight": 1.4
+          "weight": 0.8
+        },
+        {
+          "title": "Enflasyon müsaade etse de Merkez’in faiz indirimi zor - Ekonomi Gazetesi",
+          "source": "Ekonomi Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalRCZk9UUTRoUWY1Qld5cE1Ia1c2Qk9GUER6QzNDYWhaak5ieU53cE5IakVoTmZPbHBHRTVzTjhBZkV5XzVIRjNJb1JzQ1RYcGlvdlA4YWxJellXRS1RSXdTYmpwUUliQmRlNTlvVGxITnl3Yi12NXdydTZPNkpQWGUyRThjdmY3ZWRBdW9mM0RLcWZRQ1JiOXN3S255YUk?oc=5",
+          "published": "2026-12-04T05:29:46+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Enflasyon yüzde 30 | Türkiye Ekonomisi Haberleri - Yeni Şafak",
+          "source": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43RERkWlFRZ1d1ZUdfRW16ZDJPNHpGemN1X0pnZ0JncjdxbHZYWFMxWHdHZ1Y2dXE1LWVXd3FyMXFoZl9DTEhOTHhydzJZczIwZlNWcmNpc2dkTkRmTXJjY0o1QnVndU00WFhMaA?oc=5",
+          "published": "2026-12-04T01:00:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Kasım enflasyonu yüzde 30,08 oldu: Merkez'in faiz indirimi zor - Gazete Memur",
+          "source": "Gazete Memur",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXy1vNGttdVZJNkhQOUZLcVVsUTNCUUV4bS1kMmJONEVDaHkycTlPY0J5Y3M5QnQ3M1RkLXR5MWt1YU9hUVlkYXNSZG5GT2NLZzlwcTYyX0k0UnVCLXhNSFRvRGpRellQNFFOMC1kbG40RllMTDNJM1NOTHljV2c2NkMzZjJzOWFnWWRfeTE5NExNTUVkSUVJck5rcE5LV3h6Y1JlNmNCWGRiSWVNYTlCZWZGeU1PVnpoSXlZ?oc=5",
+          "published": "2026-12-04T00:39:43+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "ANALİZ: 2027 enflasyon görünümü ve faizler – TCMB’nin önceliği artık rezervler - Para Analiz",
+          "source": "Para Analiz",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenJEODVKdG45MW8zSjQzbkFtUk9JN0lKRmhGYThYTE0xYmlKYWNVZ3FGN1JaeHZHVEhneDRicHRIalNFRWp4QXkyVjY0X0hMYjZHUFEwYmI0REZxZV9admRUaExhTzdKMlRrek5nWUdxeHNQYXpfQWROcWdLTW01T0J1blBONkt3N3ZseUNldGtyUlBIM2VacFpLcktnSzB1VVZJcWZUWlE4Z252NXVGbA?oc=5",
+          "published": "2026-12-03T23:47:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Enflasyon müsaade etse de Merkez'in faiz indirimi zor - Ekonomim",
+          "source": "Ekonomim",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlY3bTQtOWJUMENzdGU2ZW9pa0RleXd0SmZyd2JBVURCVHdZc2xieUtOWjg0S1NFSXRCQng3YklwcDA4TFpWZkVzbDZYSkdfUTQ3Z3Zyc1IyVGNycWR1Q1Q3MzZBWWYtOThqc2x6eHg2V190M0RfdDNsNUpUbnRxN3BKNDZoTWVRb01TQXlXWDN2bDN4SkkzTE1XMnBTZlh3?oc=5",
+          "published": "2026-12-03T21:00:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Türk Lirası: Enflasyon baskıları hafifliyor ancak Aralık ayında faiz indirimi pek olası değil - ING - FXStreet",
+          "source": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdlI5NW14UjB0RkRhMnBUYUhSU0FkT3d2b3RtcE1ZbWx2eFpOSm5CRGZiZnEyYkg5TFU5TW5JWnZYbUhiOUtyeUdRdklNNnlod2c5NDlXejhmWjFlS3psNVFsdDc4amFFTHhWTVFLQkpmdWhIMTNKbm54WmtQbEJjZ1NfdjNRdF80WmlyZElRby1hZEUzbFFwVEQxaFlWaTBuN0g2WEFORWlQdWNJRlJEMWxiLWk5Z0VRVDJPZVdydFZjTk9SXzJmdFFFTlZuUXRKVTQ2bDRIR2VIQQ?oc=5",
+          "published": "2026-12-03T13:04:50+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Kasım 2026 enflasyon rakamları açıklandı! Merkez Bankası faiz kararı ne olacak? Uzmanlar mart ayını işaret etti - İstanbul Ticaret Gazetesi",
+          "source": "İstanbul Ticaret Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRXNwbzlTU21xVVZfcGNER0ItZ2Q0Z1NlUlB2V0NYWUhjbkxfeno1NTRmV2tGZlZqTldXNmVKZHdKb3JqZWpYUWdsb0N3N29UVWY1dTMtaHMyOF9zcDRxRFNTRDNLMzlpQ1dXRkhOZ0Jhei1mOW5aQXBpQld0VmFzY3hfcVhhdVQyVVVNRjFnTTlmbUVOTTRuQkFnazVrNE42Y0NhcF9BOUxBaFFrRkdRVFV2Qm9jOU1Fc04tZUsyaVQ2RFplRk96LWZ3RHRRdTd2a2FCYXN6YU9QMUZxVGc?oc=5",
+          "published": "2026-12-03T13:03:37+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-03T08:39:54.829291+00:00"
+      "source_collected_at": "2026-12-04T08:14:04.922553+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-03T19:56:45.728858+00:00",
-      "score": 32.7,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-04T07:13:54.914110+00:00",
       "score": 32.7,
@@ -555,6 +546,11 @@
     {
       "generated": "2026-12-03T08:39:54.829291+00:00",
       "score": 28.5,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-04T08:14:04.922553+00:00",
+      "score": 26.1,
       "status": "WATCH"
     }
   ],
