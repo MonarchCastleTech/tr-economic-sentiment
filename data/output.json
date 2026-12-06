@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-05T21:07:18.143136+00:00",
+    "generated": "2026-12-06T08:30:37.499323+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 26.7,
-    "raw_score": 26.7,
+    "score": 26.8,
+    "raw_score": 26.8,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Türkiye economic-strain pressure is watch at 26.7/100.",
+    "headline": "Türkiye economic-strain pressure is watch at 26.8/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-05T21:07:18.143136+00:00"
+      "source_collected_at": "2026-12-06T08:30:37.499323+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-05T21:07:18.143136+00:00"
+      "source_collected_at": "2026-12-06T08:30:37.499323+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-05T21:07:18.143136+00:00"
+      "source_collected_at": "2026-12-06T08:30:37.499323+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-05T21:07:18.143136+00:00"
+      "source_collected_at": "2026-12-06T08:30:37.499323+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 11.7,
+      "score": 13.1,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 161,
+      "coverage": 163,
       "matched": 33,
-      "weighted_density": 0.223,
+      "weighted_density": 0.235,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -160,10 +160,10 @@
           "weight": 2.0
         },
         {
-          "title": "DW: Fon krizi Türkiye ekonomisinde durgunluk yaratır mı? - Para Analiz",
-          "source": "Para Analiz",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOclB3V0trMzExLUZLNV9kSU9QUVdQNWZ0b0o0NEZGRE5GSjNKQXl5YXA4XzhpUVYtaGN5b2g4QkFBZ1VpeVBzanZoV0cxZE01WXBEYmxzVmt3eGg4ODV6VGNmcU93b3VzRXo5WndjNTVjc1AxT0NTdXFCZGdLdkdPY19aa2ttQ3JBWHZFaktPNEE4WDFE?oc=5",
-          "published": "2026-12-04T15:24:25+00:00",
+          "title": "Fon krizi Türkiye ekonomisinde durgunluk yaratır mı? - Kısa Dalga",
+          "source": "Kısa Dalga",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlWNlo4WTZ6Q2JFbFVfX1JMTmlwN3MwbGhhYVAwSjdINl9KZGlEMDhKNFF5T2NoRVRVcXZ2M0VqbkNfdEwxRzNDZzVfSWtxTk1wQ0JjQ2VfaDEzRVYwd181S2lkVnRXakNEQWZlR0pSXzFRNVF0UTl3S1FTdGFDSXdSSFNnX0JJbFlBN3hiaXNqcFh5Vl9PRHVQZ3Z4WG_SAZ8BQVVfeXFMTzlpVjZaOFk2ekNiRWxVX19STE5pcDdzMGxoYWFQMEo3SDZfSmRpRDA4SjRReU9jaEVUVXF2djNFam5DX3RMMUczQ2c1X0lrcU5NcENCY0NlX2gxM0VWMHdfNUtpZFZ0V2pDREFmZUdKUl8xUTVRdFE5d0tRU3RhQ0l3UkhTZ19CSWxZQTd4YmlzanBYeVZfT0R1UGd2eFhv?oc=5",
+          "published": "2026-12-04T11:01:45+00:00",
           "terms": [
             "kriz"
           ],
@@ -180,10 +180,30 @@
           "weight": 2.0
         },
         {
+          "title": "İşsiz sayısı artacak! Bir Türk firması daha iflas etti - Milli Gazete",
+          "source": "Milli Gazete",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZkxVQndkVUQxTmNzblRvQVp2NmcybXhDek4wVndLeE12LUdKUjItTWNzcHZnU3Y2Y2NTcVpTYTFvd0phckpyR2VRRzRETjB0bjFvVVFFM2VtNnd2TGVDbFlnWGc1SzJDMzlwSENKQUpqcEhJWTJaSjhLSEhoOU9CMXQ0ak15SHBIc3VhaQ?oc=5",
+          "published": "2026-12-02T16:03:00+00:00",
+          "terms": [
+            "iflas"
+          ],
+          "weight": 2.0
+        },
+        {
           "title": "Fon krizi Türkiye'nin büyümesini nasıl etkileyecek? Ekonomistlerden kritik uyarı - Cumhuriyet",
           "source": "Cumhuriyet",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcENIU1BHY0RIYkVaVF83ZUFnQjh3MFFCeGE2WFFFN1F0dWFOZEtTZDc3SloySU9YdzcxTEljekVqeFgyS0tQazdvZmd5ZEVQakR1SnVndnQ3a3RQZUdBQTRHcDJ5bWY4cFgwbjVvMXdGVjhsOHNjRXB3Mmtpc3ZYdFpQdUNQX180eDV3WmhrdzZpRXMzZGo5U2tXU09Rc3RGdDlkNjB1dUtrMjlQU1JvX0JXS2R4cVR4V1d2RXBUSzhLT2M?oc=5",
           "published": "2026-11-30T07:36:00+00:00",
+          "terms": [
+            "kriz"
+          ],
+          "weight": 2.0
+        },
+        {
+          "title": "Ümit Akçay: TCMB Kriz Yönetimi Moduna Geçti, Ekonomi Yönetiminin Hareket Alanı Daralıyor - Para Analiz",
+          "source": "Para Analiz",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNmJFUW5iTWh3bEVFeHRyTi1LY0pUdGctUEROQXRnVDVYMTB6UjduQlEwZUtaSHdiV29FdDVzXzdZb1hla0dMdWZiWGhDRkN4OTIyS1pjbUp5dldxYkx4N1ZzWlpDLVJEM1pmSkNKQTdMT0w1bGZLcURBNzRfU1Jhdm5OWkd3cjNhODgyOUI0YXYyZlg5VjFoWTYyR1J0MHBydHVLRzdORVZqaE9FR0pCbVln?oc=5",
+          "published": "2026-11-29T09:39:22+00:00",
           "terms": [
             "kriz"
           ],
@@ -212,6 +232,16 @@
           "weight": 1.4
         },
         {
+          "title": "Küresel piyasalar Fed'in faiz kararı ile ABD'deki enflasyon verilerine odaklandı - Anadolu Ajansı",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUhJM25PaWkwN1JHUU1BbkxBM3YwTEhJclk3VWVXR1NTZXpsMXpSNzQtNzJjSFVocmU5aVgwX1U0Q251Y2VlSW9WV3lhdDFmYndBRS13U0pVMjdFV1ZuVWJTUWFDUmxqaTFGM1ZndEZmbGh2OWplTzJOQ1phc21iM1FKT3NFdTkwRVpXSmd2OHczdFNrekh4T0lUSS1Ya0xDbHlSb0d1RmxEcXk4dWtEMjBwb19oWUZOSl9V?oc=5",
+          "published": "2026-12-05T08:29:57+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
           "title": "OECD Türkiye tahminini güncelledi: Enflasyon yeniden tetiklenebilir - Cumhuriyet",
           "source": "Cumhuriyet",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHB5XzZaOV85emxNX3NXQ0M1MFhpczFXTTM0STZmMUlNYUFaclFLVEtkSGJGZ2NQVHhRb1B6dXdMYi1XZUhueVo1M29RdGJfUnhzRVg5NVd2VThrUGRxY1lkU3lXTnZsRXg3d3NxM09NQjlOUXdzS2NGOWF0UXdkM3pyR0hJbG1pVFZfb1IwbzdPVW51VkcxSmoyR3g2UlFDRWFhZ25MSDI2QjFEdHRTaFVB?oc=5",
@@ -220,47 +250,12 @@
             "enflasyon"
           ],
           "weight": 0.8
-        },
-        {
-          "title": "OECD'den Türkiye için yeni büyüme ve enflasyon tahminleri: Gerekirse faiz artırılmalı - Foreks.com",
-          "source": "Foreks.com",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRjlDRjVHeldpaWc2S2NiMURacHdyQjVXYUlNMjhPV1NZQXo3VUhrdVdpZFVlcGlXQzdfOWFtWTRGNk9uTTRVYlE2TFh5dHRJXzdTNHExOUVjQXZxOFR0NFZqd0dFTnduY2FNUENqcXdmc1hWcVBINW9iM01zTVd4V3o1SFZXZ1BUcUc1QURVcS1rVVA4c0M1YmVHdmIwWWhnWGtHVll4ZFdNVmc2ZXNfNFl2VklvMldTUFQtbE5wM1JsbXZBd3dLVksyekNpZXJHNzFYbUxhN0FDZEtXZnhxdnhKLVRBU2lMNmcxc3VGYmFvMDBPRzJuVw?oc=5",
-          "published": "2026-12-04T11:23:11+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Enflasyon müsaade etse de Merkez’in faiz indirimi zor - Ekonomi Gazetesi",
-          "source": "Ekonomi Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalRCZk9UUTRoUWY1Qld5cE1Ia1c2Qk9GUER6QzNDYWhaak5ieU53cE5IakVoTmZPbHBHRTVzTjhBZkV5XzVIRjNJb1JzQ1RYcGlvdlA4YWxJellXRS1RSXdTYmpwUUliQmRlNTlvVGxITnl3Yi12NXdydTZPNkpQWGUyRThjdmY3ZWRBdW9mM0RLcWZRQ1JiOXN3S255YUk?oc=5",
-          "published": "2026-12-04T11:07:24+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "OECD'den Türkiye için büyüme ve enflasyon tahmini - Doviz.com",
-          "source": "Doviz.com",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFdUOUpJdkJNUjNxcndwUDVac3g5bnA4dElOWnlxQlhsY3lXa2gtek1CNlpnc3d5aDFLaFpSYjdNZ1ktektUQVBGNjd6eGN3czBMQVozUk9lcXJOZDJ4cWM5UThIbVJVbG9kM25CTGg0RWNvemItMFdyUEx4WXI3X3Z1X254Z19CRlNaZW1RMmdDaVRwR0xVZTg4V2ltOHFCSEdCdDhn0gGmAUFVX3lxTE5oV1Q5Skl2Qk1SM3Fyd3BQNVpzeDlucDh0SU5aeXFCWGxjeVdraC16TUI2Wmdzd3loMUtoWlJiN01nWS16S1RBUEY2N3p4Y3dzMExBWjNST2Vxck5kMnhxYzlROEhtUlVsb2QzbkJMaDRFY296Yi0wV3JQTHhZcjdfdnVfbnhnX0JGU1plbVEyZ0NpVHBHTFVlODhXaW04cUJIR0J0OGc?oc=5",
-          "published": "2026-12-04T11:03:57+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-05T21:07:18.143136+00:00"
+      "source_collected_at": "2026-12-06T08:30:37.499323+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-05T20:27:35.128131+00:00",
-      "score": 24.9,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-06T07:38:27.597902+00:00",
       "score": 25.1,
@@ -554,6 +549,11 @@
     {
       "generated": "2026-12-05T21:07:18.143136+00:00",
       "score": 26.7,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-06T08:30:37.499323+00:00",
+      "score": 26.8,
       "status": "WATCH"
     }
   ],
