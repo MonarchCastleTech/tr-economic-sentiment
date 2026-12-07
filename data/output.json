@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-06T21:03:42.787628+00:00",
+    "generated": "2026-12-07T09:24:52.583209+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 26.5,
-    "raw_score": 26.5,
+    "score": 26.2,
+    "raw_score": 26.2,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Türkiye economic-strain pressure is watch at 26.5/100.",
+    "headline": "Türkiye economic-strain pressure is watch at 26.2/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-06T21:03:42.787628+00:00"
+      "source_collected_at": "2026-12-07T09:24:52.583209+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-06T21:03:42.787628+00:00"
+      "source_collected_at": "2026-12-07T09:24:52.583209+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-06T21:03:42.787628+00:00"
+      "source_collected_at": "2026-12-07T09:24:52.583209+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-06T21:03:42.787628+00:00"
+      "source_collected_at": "2026-12-07T09:24:52.583209+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 10.1,
+      "score": 6.3,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 162,
-      "matched": 29,
-      "weighted_density": 0.209,
+      "coverage": 168,
+      "matched": 26,
+      "weighted_density": 0.176,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -190,27 +190,6 @@
           "weight": 2.0
         },
         {
-          "title": "Fon krizi Türkiye'nin büyümesini nasıl etkileyecek? Ekonomistlerden kritik uyarı - Cumhuriyet",
-          "source": "Cumhuriyet",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcENIU1BHY0RIYkVaVF83ZUFnQjh3MFFCeGE2WFFFN1F0dWFOZEtTZDc3SloySU9YdzcxTEljekVqeFgyS0tQazdvZmd5ZEVQakR1SnVndnQ3a3RQZUdBQTRHcDJ5bWY4cFgwbjVvMXdGVjhsOHNjRXB3Mmtpc3ZYdFpQdUNQX180eDV3WmhrdzZpRXMzZGo5U2tXU09Rc3RGdDlkNjB1dUtrMjlQU1JvX0JXS2R4cVR4V1d2RXBUSzhLT2M?oc=5",
-          "published": "2026-11-30T07:36:00+00:00",
-          "terms": [
-            "kriz"
-          ],
-          "weight": 2.0
-        },
-        {
-          "title": "OECD Türkiye raporunu yayımladı: Enflasyon ne zaman düşecek? - Manşet Haber",
-          "source": "Manşet Haber",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUTU1WkQyTFlMZm83QlVBNWVmMy05YzRvUFlzSWdfMTRqTkhjbFQweUpNLXlmcXNlbmlXNFNVZVlqTEc1dk9RVVN3NHA0ZWh5V3dNODRtazJncXZSaDRZV0psT3JxV1dCenUwdG1OS0poNUdaYjBhMkhQWkVqbFJsOTBzQkkwZUtLa0t4amQ1LTg2Sm1P?oc=5",
-          "published": "2026-12-04T10:06:00+00:00",
-          "terms": [
-            "zam",
-            "enflasyon"
-          ],
-          "weight": 1.4
-        },
-        {
           "title": "Asgari ücret, emekli zammı, faiz ve enflasyon... Aralık ayında milyonların gözü bu tarihlerde olacak! - Bursada Bugün",
           "source": "Bursada Bugün",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTTFneDMzZ25fRDczWjJKdUNNMUhmZXFiRnA5WjBabHIxejh1dDJSbURvOWpDWmJBdF9OTDFWM0RQUzlEN0ZDUmFQZkE2SnpzbHZZWTd6OWNoNk91MHdRWU82X1gzNmV0UWh5TmFRZ0FhUWFsMHBKSzVPbkhlUkVJaWdsY19Xc3BWd3ZXQjdfY18xOTU5UjRUZ0d4RGhHNnpfdEkxMmNNZUVYdGdVXzhHLXU5cUhfdXJwR2xWN3hGRDZpVzdmRWNITkxLRXdISTFaR3dqaW9jbEtiQVHSAd4BQVVfeXFMT0VIN2lVaVFqTUY4R3Y1ZmlDb19fVVZtdFloaUcxSHBlTGMwMHY2bW9hUWZuMVV1TjJUVXlvZWVXMFJDeElGaUw0RWc0Tk9Lc1pCR19Sa0dZRzZzSDhWUkhHbEZqcEtrX3UtNGhTbjJRZXdYd2N3TDYwVzFxVDFoTnYwck9JU3dUVy1GNU1vRjNEbVh4cDdFWVVYZXhickFHb1JFdDI0Ym9BdEtzek0xWkduT2pUSjliMXNvMkNXSURqQjhMdjBsWmFXVkN3VzU0aXQtbWpfS29qUUJVV193?oc=5",
@@ -220,6 +199,26 @@
             "enflasyon"
           ],
           "weight": 1.4
+        },
+        {
+          "title": "CEE FX: Yerel enflasyon ve faiz oranı farkları para birimlerini yönlendiriyor - ING - FXStreet",
+          "source": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1EzUEVJeUJnMkptXy14SEdZSmVxeEIzUzdBY2ZxRkNqNXNRQy0xd0J2VUdBS2NFNUxYSUkyMmZzVk4zdlhGTEMtQ3paREJBaTJ3MkttbWo1bGtUYy1GejhzT18yU2d0cWQ1dEFkSG9sTTJiOWJ1ZlVoNnR6bnN6Uy1BcEJiMlJRYkx5ZG5KSk1QcEVWU0M4eFJ3b25NUGNTZl9DM1pMYmh2SW5JNEJFakVycHRjbGY4X3U4Sg?oc=5",
+          "published": "2026-12-07T08:06:06+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Trump, Fed’den büyük faiz indirimi istedi; borç yükü ve enflasyon tartışması büyüyor - etvturkiye.com",
+          "source": "etvturkiye.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjV1NGV2VE1OOS1TSFF1a1dkOWstVVVrZE9GakMxVVI2S09MbkFDekJtbzNtRWV1MUM4VG00MXBkOTlqaEJWWXZSUzJsRFN1Z2RENjdLOFpnOUNEQmRzX1dxbkJDTWlxMl83UjF0bzRvMlpxTEFGSUl4dFp5clowcUVlTkJ6UWtRWmM5WnVFUmlrWnNEQmo1N1B0eHpxUDc2RFNDQ1VtTnRTbHdpT2RJ?oc=5",
+          "published": "2026-12-06T21:00:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
         },
         {
           "title": "Küresel piyasalar Fed'in faiz kararı ile ABD'deki enflasyon verilerine odaklandı - Anadolu Ajansı",
@@ -252,15 +251,10 @@
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-06T21:03:42.787628+00:00"
+      "source_collected_at": "2026-12-07T09:24:52.583209+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-06T19:50:35.643515+00:00",
-      "score": 18.7,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-07T06:49:05.593617+00:00",
       "score": 18.7,
@@ -554,6 +548,11 @@
     {
       "generated": "2026-12-06T21:03:42.787628+00:00",
       "score": 26.5,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-07T09:24:52.583209+00:00",
+      "score": 26.2,
       "status": "WATCH"
     }
   ],
