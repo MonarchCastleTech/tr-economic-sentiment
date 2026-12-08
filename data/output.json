@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-08T02:45:58.076199+00:00",
+    "generated": "2026-12-08T19:17:16.621601+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 26.1,
-    "raw_score": 26.1,
+    "score": 26.0,
+    "raw_score": 26.0,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Türkiye economic-strain pressure is watch at 26.1/100.",
+    "headline": "Türkiye economic-strain pressure is watch at 26.0/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -26,23 +26,23 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 133,
-      "latest_date": "2026-12-07",
-      "latest_value": 50.9287,
+      "coverage": 134,
+      "latest_date": "2026-12-08",
+      "latest_value": 50.955,
       "change_5d_pct": 0.41,
-      "return_z": 0.08,
+      "return_z": -0.0,
       "volatility_20d": 0.07,
-      "volatility_z": -0.37,
+      "volatility_z": -0.46,
       "method": "65% one-week TRY depreciation anomaly + 35% 20-session volatility anomaly.",
       "evidence": [
         {
           "label": "USD/TRY reference rate",
-          "value": 50.9287,
-          "date": "2026-12-07",
+          "value": 50.955,
+          "date": "2026-12-08",
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-08T02:45:58.076199+00:00"
+      "source_collected_at": "2026-12-08T19:17:16.621601+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-08T02:45:58.076199+00:00"
+      "source_collected_at": "2026-12-08T19:17:16.621601+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-08T02:45:58.076199+00:00"
+      "source_collected_at": "2026-12-08T19:17:16.621601+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-08T02:45:58.076199+00:00"
+      "source_collected_at": "2026-12-08T19:17:16.621601+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 6.2,
+      "score": 5.1,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 167,
-      "matched": 25,
-      "weighted_density": 0.174,
+      "coverage": 164,
+      "matched": 22,
+      "weighted_density": 0.165,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -150,12 +150,12 @@
           "weight": 2.3
         },
         {
-          "title": "JPMorgan’dan fon krizi analizi: TCMB 13 Kasım’dan bu yana döviz piyasasına 20 milyar dolar müdahale etti - Samanyolu Haber",
-          "source": "Samanyolu Haber",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQakxYTzJxaGEyMlM4ekZ1Ymw3Sk8wSENDcGdLZzVmR3VtLTY5TmhXZExBVmN6Q0JCeTNyMExpU2xUUG1WRHlveUFmUjVOblNGeEoxMEV6UkdvV3hnbkpNRWNSZFlyeEhvRWhyMW9YRTBLa3ZIMmNET1FuM2FZeHVwVUdhRFZSSVA4WHl5Tk1zcFFxQUplai1RUV95ZWZKdWlIUy1jNUVTVk03NVh6YTdzR1YxWDVxbjNqYnZEZ09pcWp5SnZxeTNEN0g1SGZzb3gzTEVGT2FhVQ?oc=5",
-          "published": "2026-12-07T15:18:41+00:00",
+          "title": "TEPAV'dan TCMB'ye faiz artırımı önerisi: Rezerv kaybı sürerse politika faizi %39'a yükseltilmeli - Para Analiz",
+          "source": "Para Analiz",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONEx1TVZOeWhpU05ZdEtVM3EwZXFlU2RhcE1FQ1ZrUDlNVldfVm04MDVMRWZYOXdzSlh5a0ktXzRFTmw5Q29ZeWczRVg4dHdRUDRQdXBtbGdrOGdGSm5xVThxcUgwVFBoYThHOHVSSWhlS0dvVkJpRXpVR2pUMm9BSkl2aS1oMzZZbEJ0TmY0RjExNmxWamdWb05vZDZoOWQ5WlNkaHdGY2FVMTZxWWNaS3lRcmNEcE0?oc=5",
+          "published": "2026-12-08T17:03:00+00:00",
           "terms": [
-            "kriz"
+            "rezerv kaybı"
           ],
           "weight": 2.0
         },
@@ -200,6 +200,26 @@
           "weight": 2.0
         },
         {
+          "title": "TEPAV aralık raporu yayınlandı: Enflasyon hedefi risk altında faiz artırımı masada - Sanayi Gazetesi",
+          "source": "Sanayi Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQVJucDRZUVhVS0UtWW5pM012YzkxRDZiRHIwRUd3cnpSMDdNSUN4QTJvNUdkbXdPMnoxRDJWNHBaU1hmenBERDlUVWNlZ1lBcGVqajBRMkotQmpfQl9JX1VQQnlfVGZzNDlxbkc1YlFYZ1hlNEh0TUh1Qi1oeW54aGRQMENqUnEtLU05OXJBRnpmWFdmVlhtRE8zSW5tMFJ5R2RHT0JVaXVmRzVnTktyZWpGR0J5bktkZGdwTzNRM0NZTzdZ?oc=5",
+          "published": "2026-12-08T08:52:15+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Dolar, kredi, enflasyon! FED'in faiz kararı nasıl etkileyecek? Türkiye'yi bekleyen riskler - Haber Global",
+          "source": "Haber Global",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVW9Oanh6VHhsdkFrSnozbE1RS1M2ZThQZV9Dclo5TWpIOVlwanJ2MEdfNktveDJld3BZQllvZmJuWWRrN3lMOHJfM1hzMEJXTEtCQi1WOWRtTTVycUM2VTRFem1wVzBiY2lEd3dsdWJpY0Jnd1U4Q2l3RktDazJnSGQ1NjdKM0tfZ0pFZktxVUtXTzVQMnc5aDdMODBJTVNxdWlvLVFNNUd6ZUtCQmRBWFpqLW93ZVBDMmVEaFlPeGt0UQ?oc=5",
+          "published": "2026-12-08T07:41:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
           "title": "CEE FX: Yerel enflasyon ve faiz farkları para birimlerini yönlendiriyor - ING - FXStreet",
           "source": "FXStreet",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1EzUEVJeUJnMkptXy14SEdZSmVxeEIzUzdBY2ZxRkNqNXNRQy0xd0J2VUdBS2NFNUxYSUkyMmZzVk4zdlhGTEMtQ3paREJBaTJ3MkttbWo1bGtUYy1GejhzT18yU2d0cWQ1dEFkSG9sTTJiOWJ1ZlVoNnR6bnN6Uy1BcEJiMlJRYkx5ZG5KSk1QcEVWU0M4eFJ3b25NUGNTZl9DM1pMYmh2SW5JNEJFakVycHRjbGY4X3U4Sg?oc=5",
@@ -220,45 +240,20 @@
           "weight": 0.8
         },
         {
-          "title": "OECD Türkiye tahminini güncelledi: Enflasyon yeniden tetiklenebilir - Cumhuriyet",
-          "source": "Cumhuriyet",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHB5XzZaOV85emxNX3NXQ0M1MFhpczFXTTM0STZmMUlNYUFaclFLVEtkSGJGZ2NQVHhRb1B6dXdMYi1XZUhueVo1M29RdGJfUnhzRVg5NVd2VThrUGRxY1lkU3lXTnZsRXg3d3NxM09NQjlOUXdzS2NGOWF0UXdkM3pyR0hJbG1pVFZfb1IwbzdPVW51VkcxSmoyR3g2UlFDRWFhZ25MSDI2QjFEdHRTaFVB?oc=5",
-          "published": "2026-12-04T11:43:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "OECD'den Türkiye için yeni büyüme ve enflasyon tahminleri: Gerekirse faiz artırılmalı - Foreks.com",
-          "source": "Foreks.com",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRjlDRjVHeldpaWc2S2NiMURacHdyQjVXYUlNMjhPV1NZQXo3VUhrdVdpZFVlcGlXQzdfOWFtWTRGNk9uTTRVYlE2TFh5dHRJXzdTNHExOUVjQXZxOFR0NFZqd0dFTnduY2FNUENqcXdmc1hWcVBINW9iM01zTVd4V3o1SFZXZ1BUcUc1QURVcS1rVVA4c0M1YmVHdmIwWWhnWGtHVll4ZFdNVmc2ZXNfNFl2VklvMldTUFQtbE5wM1JsbXZBd3dLVksyekNpZXJHNzFYbUxhN0FDZEtXZnhxdnhKLVRBU2lMNmcxc3VGYmFvMDBPRzJuVw?oc=5",
-          "published": "2026-12-04T11:23:11+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Enflasyon müsaade etse de Merkez’in faiz indirimi zor - Ekonomi Gazetesi",
-          "source": "Ekonomi Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalRCZk9UUTRoUWY1Qld5cE1Ia1c2Qk9GUER6QzNDYWhaak5ieU53cE5IakVoTmZPbHBHRTVzTjhBZkV5XzVIRjNJb1JzQ1RYcGlvdlA4YWxJellXRS1RSXdTYmpwUUliQmRlNTlvVGxITnl3Yi12NXdydTZPNkpQWGUyRThjdmY3ZWRBdW9mM0RLcWZRQ1JiOXN3S255YUk?oc=5",
-          "published": "2026-12-04T11:07:24+00:00",
+          "title": "Mevsim etkisinden arındırılmış enflasyonda gerileme - Bloomberght",
+          "source": "Bloomberght",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeExvbjh6WVZ3TGoySEl5VjVVQ3cxR0tSU3kzbHp4NnhMUmhGdFBpMzJXQkZIVnRDd3dqX0pVR2tIRk1WSThOSDRFTGt2SVpaOUVIZkxrRUJJTU4tLWg3czI4dzdmMjIybWZlaGk3YnUyeTFlaWxua2VjZ242bTJJSmpuSXRyN3psOUFsYXk3aTA?oc=5",
+          "published": "2026-12-04T13:11:22+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-08T02:45:58.076199+00:00"
+      "source_collected_at": "2026-12-08T19:17:16.621601+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-07T13:43:38.129710+00:00",
-      "score": 19.2,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-07T22:28:45.678784+00:00",
       "score": 19.0,
@@ -552,6 +547,11 @@
     {
       "generated": "2026-12-08T02:45:58.076199+00:00",
       "score": 26.1,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-08T19:17:16.621601+00:00",
+      "score": 26.0,
       "status": "WATCH"
     }
   ],
