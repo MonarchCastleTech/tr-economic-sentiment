@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-07T09:24:52.583209+00:00",
+    "generated": "2026-12-08T02:45:58.076199+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 26.2,
-    "raw_score": 26.2,
+    "score": 26.1,
+    "raw_score": 26.1,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Türkiye economic-strain pressure is watch at 26.2/100.",
+    "headline": "Türkiye economic-strain pressure is watch at 26.1/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -26,23 +26,23 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 132,
-      "latest_date": "2026-12-04",
-      "latest_value": 50.8084,
-      "change_5d_pct": 0.4,
-      "return_z": -0.19,
+      "coverage": 133,
+      "latest_date": "2026-12-07",
+      "latest_value": 50.9287,
+      "change_5d_pct": 0.41,
+      "return_z": 0.08,
       "volatility_20d": 0.07,
-      "volatility_z": -1.43,
+      "volatility_z": -0.37,
       "method": "65% one-week TRY depreciation anomaly + 35% 20-session volatility anomaly.",
       "evidence": [
         {
           "label": "USD/TRY reference rate",
-          "value": 50.8084,
-          "date": "2026-12-04",
+          "value": 50.9287,
+          "date": "2026-12-07",
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-07T09:24:52.583209+00:00"
+      "source_collected_at": "2026-12-08T02:45:58.076199+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-07T09:24:52.583209+00:00"
+      "source_collected_at": "2026-12-08T02:45:58.076199+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-07T09:24:52.583209+00:00"
+      "source_collected_at": "2026-12-08T02:45:58.076199+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-07T09:24:52.583209+00:00"
+      "source_collected_at": "2026-12-08T02:45:58.076199+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 6.3,
+      "score": 6.2,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 168,
-      "matched": 26,
-      "weighted_density": 0.176,
+      "coverage": 167,
+      "matched": 25,
+      "weighted_density": 0.174,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -150,6 +150,26 @@
           "weight": 2.3
         },
         {
+          "title": "JPMorgan’dan fon krizi analizi: TCMB 13 Kasım’dan bu yana döviz piyasasına 20 milyar dolar müdahale etti - Samanyolu Haber",
+          "source": "Samanyolu Haber",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQakxYTzJxaGEyMlM4ekZ1Ymw3Sk8wSENDcGdLZzVmR3VtLTY5TmhXZExBVmN6Q0JCeTNyMExpU2xUUG1WRHlveUFmUjVOblNGeEoxMEV6UkdvV3hnbkpNRWNSZFlyeEhvRWhyMW9YRTBLa3ZIMmNET1FuM2FZeHVwVUdhRFZSSVA4WHl5Tk1zcFFxQUplai1RUV95ZWZKdWlIUy1jNUVTVk03NVh6YTdzR1YxWDVxbjNqYnZEZ09pcWp5SnZxeTNEN0g1SGZzb3gzTEVGT2FhVQ?oc=5",
+          "published": "2026-12-07T15:18:41+00:00",
+          "terms": [
+            "kriz"
+          ],
+          "weight": 2.0
+        },
+        {
+          "title": "CHP’den 2027 bütçesine şerh: “Türkiye’nin içinde bulunduğu ekonomik ve sosyal krize çözüm üretecek bir bütçe değil - Anka Haber",
+          "source": "Anka Haber",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdWRZZllCVF9BbXc1NThUclRVLWh6TGFQZXNqSG9FNnhPNXRobFdSeUxZVXc0dmRYd3pTMnU5TWowcFZva1FzQXBKQTRESWJILUdmX2lxUlA2WVhvQXZPc2hISUJvSUpHZWl4dDV5UEs1aTl3dWZuSEpFbi1YTVgtd0FOVUdpUnNZTXg3bmJRczFpMTVibXY4RFVsLWFycFowVERYbUs3QWVXbUVSYzVXRVI0ZUhhSmpyOXRxczlBakJPS3hISGRFcWtRbFdIZFBMNFVzaUppMlZNYVlwcEZVVkxLcw?oc=5",
+          "published": "2026-12-07T13:45:46+00:00",
+          "terms": [
+            "kriz"
+          ],
+          "weight": 2.0
+        },
+        {
           "title": "Toplum ve Siyaset (46): Türkiye’de kimler, nasıl zenginleşti? Servet transferi, orta sınıfın çöküşü ve fon krizi | Ceyhun Elgin - Medyascope",
           "source": "Medyascope",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbEd6enlkNmZ2bnFKSWd1U0JVbFRyRzFCMWQ5NkxSaXJGRUJpS3BjcjR6UWxSdEppZUFhczZSai12OGVUbnRHWWhMdFdkV3M5VlZPMEtRQVRVZmxHck13b1d3NDJReGdzNzdRakZDLUxQSEhCVHNCZjA3dEFoM2NnNUtOVjZTdV9ndGJXWjl1WnZRODJhR2hsa0Uzam9vdF84YXduQTdPQkM0eVR6Q2pZVVFIM2Vfa2llM09Eekc3a0tLdVlubkdWZmRFTUpMcWRKcFF3b2o1Vnc2OGZTM1l3VGtPMEhnTmM?oc=5",
@@ -162,8 +182,8 @@
         {
           "title": "2027'de ekonomiyi ne bekliyor, fon krizi durgunluk getirir mi? - DW.com",
           "source": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQnpGbXF3djR1YnNwMVl6X25yMndZcmVNSURNNUhsVUtPWUdFZF82eXlsOWV2dkhHSi1obEQ1RkcwUWE1dC1vRGtmb3I5dk5qaG5LMmRNN1pwZFJkOGZVVFJ6RERjU0x2U1QzS2xFUm5pMVBFNFlTeFRNWGkzUDRRMXZOZFcydWZPdVV1RUZVNlhPMlRjWEdzXzhMU3BSWjdf0gGgAUFVX3lxTE5CekZtcXd2NHVic3AxWXpfbnIyd1lyZU1JRE01SGxVS09ZR0VkXzZ5eWw5ZXZ2SEdKLWhsRDVGRzBRYTV0LW9Ea2Zvcjl2TmpobksyZE03WnBkUmQ4ZlVUUnpERGNTTHZTVDNLbEVSbmkxUEU0WVN4VE1YaTNQNFExdk5kVzJ1Zk91VXVFRlU2WE8yVGNYR3NfOExTcFJaN18?oc=5",
-          "published": "2026-12-04T08:25:47+00:00",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaURJekt3Z29pdTFLdHdSVnhSUkQ4MmV2UzYwMVBVNDhXVC1rN3c0OTZNdDFuTGZ6TkhnU2VqX3ZwRS1mTkxzRG9XdWdEUXJFam00Y0tXWk1nSHpvN2dsUi0wc1dJdzlQMVV6TTN4Sll5YWJwLW9xdkNEak1JODV3VXExb2VWNXVmZVdTSzJZMWZ3STkzTUp0R21ZTXYxQXBi0gGgAUFVX3lxTE5CekZtcXd2NHVic3AxWXpfbnIyd1lyZU1JRE01SGxVS09ZR0VkXzZ5eWw5ZXZ2SEdKLWhsRDVGRzBRYTV0LW9Ea2Zvcjl2TmpobksyZE03WnBkUmQ4ZlVUUnpERGNTTHZTVDNLbEVSbmkxUEU0WVN4VE1YaTNQNFExdk5kVzJ1Zk91VXVFRlU2WE8yVGNYR3NfOExTcFJaN18?oc=5",
+          "published": "2026-12-04T08:26:30+00:00",
           "terms": [
             "kriz"
           ],
@@ -180,28 +200,7 @@
           "weight": 2.0
         },
         {
-          "title": "Türk havacılık şirketi Onur Air iflas etti: Varlıklar için tasfiye süreci başladı - Cumhuriyet",
-          "source": "Cumhuriyet",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTFjU1hUS1ZyZFZqdUxYS0FKU0ZHbDlHcHBDblNhejZUWTBuVl9yWFhybi1sek9FTXlKVW9RRjZxWnFhMG0yT252VUF5QU9pSGFUZHVveXNYLXlOLTZWMGxraDFSRFFkVTFWS2pIN3RQbTZNX2o5R0hMXzNicVIySHZBVnJSYV9UOVlYUkJpM3RTaHJyNjdoQmlwcDdJUjF2ak9xZDVBMEhGNnBlMGNXTm9GRnp1NlNzS21WN1NxaUJtcHRr?oc=5",
-          "published": "2026-12-01T09:30:00+00:00",
-          "terms": [
-            "iflas"
-          ],
-          "weight": 2.0
-        },
-        {
-          "title": "Asgari ücret, emekli zammı, faiz ve enflasyon... Aralık ayında milyonların gözü bu tarihlerde olacak! - Bursada Bugün",
-          "source": "Bursada Bugün",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTTFneDMzZ25fRDczWjJKdUNNMUhmZXFiRnA5WjBabHIxejh1dDJSbURvOWpDWmJBdF9OTDFWM0RQUzlEN0ZDUmFQZkE2SnpzbHZZWTd6OWNoNk91MHdRWU82X1gzNmV0UWh5TmFRZ0FhUWFsMHBKSzVPbkhlUkVJaWdsY19Xc3BWd3ZXQjdfY18xOTU5UjRUZ0d4RGhHNnpfdEkxMmNNZUVYdGdVXzhHLXU5cUhfdXJwR2xWN3hGRDZpVzdmRWNITkxLRXdISTFaR3dqaW9jbEtiQVHSAd4BQVVfeXFMT0VIN2lVaVFqTUY4R3Y1ZmlDb19fVVZtdFloaUcxSHBlTGMwMHY2bW9hUWZuMVV1TjJUVXlvZWVXMFJDeElGaUw0RWc0Tk9Lc1pCR19Sa0dZRzZzSDhWUkhHbEZqcEtrX3UtNGhTbjJRZXdYd2N3TDYwVzFxVDFoTnYwck9JU3dUVy1GNU1vRjNEbVh4cDdFWVVYZXhickFHb1JFdDI0Ym9BdEtzek0xWkduT2pUSjliMXNvMkNXSURqQjhMdjBsWmFXVkN3VzU0aXQtbWpfS29qUUJVV193?oc=5",
-          "published": "2026-11-30T20:59:00+00:00",
-          "terms": [
-            "zam",
-            "enflasyon"
-          ],
-          "weight": 1.4
-        },
-        {
-          "title": "CEE FX: Yerel enflasyon ve faiz oranı farkları para birimlerini yönlendiriyor - ING - FXStreet",
+          "title": "CEE FX: Yerel enflasyon ve faiz farkları para birimlerini yönlendiriyor - ING - FXStreet",
           "source": "FXStreet",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1EzUEVJeUJnMkptXy14SEdZSmVxeEIzUzdBY2ZxRkNqNXNRQy0xd0J2VUdBS2NFNUxYSUkyMmZzVk4zdlhGTEMtQ3paREJBaTJ3MkttbWo1bGtUYy1GejhzT18yU2d0cWQ1dEFkSG9sTTJiOWJ1ZlVoNnR6bnN6Uy1BcEJiMlJRYkx5ZG5KSk1QcEVWU0M4eFJ3b25NUGNTZl9DM1pMYmh2SW5JNEJFakVycHRjbGY4X3U4Sg?oc=5",
           "published": "2026-12-07T08:06:06+00:00",
@@ -211,20 +210,10 @@
           "weight": 0.8
         },
         {
-          "title": "Trump, Fed’den büyük faiz indirimi istedi; borç yükü ve enflasyon tartışması büyüyor - etvturkiye.com",
-          "source": "etvturkiye.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjV1NGV2VE1OOS1TSFF1a1dkOWstVVVrZE9GakMxVVI2S09MbkFDekJtbzNtRWV1MUM4VG00MXBkOTlqaEJWWXZSUzJsRFN1Z2RENjdLOFpnOUNEQmRzX1dxbkJDTWlxMl83UjF0bzRvMlpxTEFGSUl4dFp5clowcUVlTkJ6UWtRWmM5WnVFUmlrWnNEQmo1N1B0eHpxUDc2RFNDQ1VtTnRTbHdpT2RJ?oc=5",
-          "published": "2026-12-06T21:00:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Küresel piyasalar Fed'in faiz kararı ile ABD'deki enflasyon verilerine odaklandı - Anadolu Ajansı",
-          "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUhJM25PaWkwN1JHUU1BbkxBM3YwTEhJclk3VWVXR1NTZXpsMXpSNzQtNzJjSFVocmU5aVgwX1U0Q251Y2VlSW9WV3lhdDFmYndBRS13U0pVMjdFV1ZuVWJTUWFDUmxqaTFGM1ZndEZmbGh2OWplTzJOQ1phc21iM1FKT3NFdTkwRVpXSmd2OHczdFNrekh4T0lUSS1Ya0xDbHlSb0d1RmxEcXk4dWtEMjBwb19oWUZOSl9V?oc=5",
-          "published": "2026-12-05T08:29:57+00:00",
+          "title": "Küresel piyasalar Fed'in faiz kararı ile ABD'deki enflasyon verilerine odaklandı - Capital",
+          "source": "Capital",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaW56WkpNMHBtb1hJTDVHUTRZZnJVeWpYZGFsNnhLV0U2RGZHOHZUQ0Q3REZpZDBGQ19UOU52WGozT3VlZXpDTzc4RUU3QnVJbkJNS0pmSTNZcFlzUm9uUVduMXYtZ0xsM0p4NWNGT0pXVFI4Q0R0TXJGMmlISjYtWHl5am9rY0tVa24wYU5MQzhTSXFLR3JfY0x1Ml9LdFhCd1JyTGM1a3MzekF5NXJxVWpzMHY0VXBIYUpnT0V0eEwya0tPY1E?oc=5",
+          "published": "2026-12-05T08:25:35+00:00",
           "terms": [
             "enflasyon"
           ],
@@ -249,17 +238,22 @@
             "enflasyon"
           ],
           "weight": 0.8
+        },
+        {
+          "title": "Enflasyon müsaade etse de Merkez’in faiz indirimi zor - Ekonomi Gazetesi",
+          "source": "Ekonomi Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalRCZk9UUTRoUWY1Qld5cE1Ia1c2Qk9GUER6QzNDYWhaak5ieU53cE5IakVoTmZPbHBHRTVzTjhBZkV5XzVIRjNJb1JzQ1RYcGlvdlA4YWxJellXRS1RSXdTYmpwUUliQmRlNTlvVGxITnl3Yi12NXdydTZPNkpQWGUyRThjdmY3ZWRBdW9mM0RLcWZRQ1JiOXN3S255YUk?oc=5",
+          "published": "2026-12-04T11:07:24+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-07T09:24:52.583209+00:00"
+      "source_collected_at": "2026-12-08T02:45:58.076199+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-07T06:49:05.593617+00:00",
-      "score": 18.7,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-07T13:43:38.129710+00:00",
       "score": 19.2,
@@ -553,6 +547,11 @@
     {
       "generated": "2026-12-07T09:24:52.583209+00:00",
       "score": 26.2,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-08T02:45:58.076199+00:00",
+      "score": 26.1,
       "status": "WATCH"
     }
   ],
