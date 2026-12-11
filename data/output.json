@@ -1,14 +1,16 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-10T23:44:06.766991+00:00",
-    "mode": "live",
+    "generated": "2026-12-11T16:02:11.074261+00:00",
+    "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–30 days",
     "classification": "economic-strain-screening-not-recession-currency-or-market-forecast",
     "coverage": "5/5",
-    "confidence": "HIGH",
-    "source_notes": []
+    "confidence": "MEDIUM",
+    "source_notes": [
+      "narrative_strain: retained (HTTPError)"
+    ]
   },
   "warning": {
     "score": 19.6,
@@ -27,22 +29,22 @@
       "available": true,
       "retained": false,
       "coverage": 134,
-      "latest_date": "2026-12-10",
-      "latest_value": 51.0035,
+      "latest_date": "2026-12-11",
+      "latest_value": 51.0188,
       "change_5d_pct": 0.41,
-      "return_z": 0.07,
+      "return_z": 0.08,
       "volatility_20d": 0.07,
-      "volatility_z": -0.2,
+      "volatility_z": -0.01,
       "method": "65% one-week TRY depreciation anomaly + 35% 20-session volatility anomaly.",
       "evidence": [
         {
           "label": "USD/TRY reference rate",
-          "value": 51.0035,
-          "date": "2026-12-10",
+          "value": 51.0188,
+          "date": "2026-12-11",
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-10T23:44:06.766991+00:00"
+      "source_collected_at": "2026-12-11T16:02:11.074261+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -51,7 +53,7 @@
       "weight": 0.25,
       "available": true,
       "retained": false,
-      "coverage": 131,
+      "coverage": 130,
       "latest_date": "2026-12-08",
       "latest_value": 5164.8,
       "change_5d_pct": 3.56,
@@ -65,7 +67,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-10T23:44:06.766991+00:00"
+      "source_collected_at": "2026-12-11T16:02:11.074261+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +91,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-10T23:44:06.766991+00:00"
+      "source_collected_at": "2026-12-11T16:02:11.074261+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,7 +115,7 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-10T23:44:06.766991+00:00"
+      "source_collected_at": "2026-12-11T16:02:11.074261+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
@@ -121,7 +123,7 @@
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 162,
       "matched": 19,
       "weighted_density": 0.149,
@@ -250,15 +252,11 @@
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-10T23:44:06.766991+00:00"
+      "source_collected_at": "2026-12-10T23:44:06.766991+00:00",
+      "retained_reason": "HTTPError"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-08T22:38:45.032031+00:00",
-      "score": 18.8,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-09T07:37:54.729441+00:00",
       "score": 18.9,
@@ -551,6 +549,11 @@
     },
     {
       "generated": "2026-12-10T23:44:06.766991+00:00",
+      "score": 19.6,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-11T16:02:11.074261+00:00",
       "score": 19.6,
       "status": "BASELINE"
     }
