@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-12T09:59:58.217034+00:00",
+    "generated": "2026-12-13T05:00:26.581098+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 20.2,
-    "raw_score": 20.2,
+    "score": 20.1,
+    "raw_score": 20.1,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 20.2/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 20.1/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -26,7 +26,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 133,
+      "coverage": 132,
       "latest_date": "2026-12-11",
       "latest_value": 51.0188,
       "change_5d_pct": 0.41,
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-12T09:59:58.217034+00:00"
+      "source_collected_at": "2026-12-13T05:00:26.581098+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -51,7 +51,7 @@
       "weight": 0.25,
       "available": true,
       "retained": false,
-      "coverage": 129,
+      "coverage": 128,
       "latest_date": "2026-12-08",
       "latest_value": 5164.8,
       "change_5d_pct": 3.56,
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-12T09:59:58.217034+00:00"
+      "source_collected_at": "2026-12-13T05:00:26.581098+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-12T09:59:58.217034+00:00"
+      "source_collected_at": "2026-12-13T05:00:26.581098+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-12T09:59:58.217034+00:00"
+      "source_collected_at": "2026-12-13T05:00:26.581098+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 9.2,
+      "score": 7.9,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
       "coverage": 158,
-      "matched": 32,
-      "weighted_density": 0.201,
+      "matched": 31,
+      "weighted_density": 0.189,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -149,32 +149,22 @@
           "weight": 2.0
         },
         {
-          "title": "TEPAV'dan TCMB'ye faiz artırımı önerisi: Rezerv kaybı sürerse politika faizi %39'a yükseltilmeli - Para Analiz",
-          "source": "Para Analiz",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPek1vcnJzSXpVZ1NYRlliMWl5R0NBd0ZlSTNxYkJ1bUpZalJoOVRFVjNKRkZLQnhRMDRiTXVpZm1CSWlKYUY5WnpoalZSZkxnLWZlTmNKYlNDbGt5bENUSGlkN3c3WXBkclJJRU95bkc2YjMzV2lqRmN0cEcydDhfbnU2QkVlXzZOR2tIaFJCZFg5RWpiTUY2cUZsOHB3THVuTERPQWxqQ0VYRkdGZmJ0MlZn?oc=5",
-          "published": "2026-12-08T17:03:00+00:00",
-          "terms": [
-            "rezerv kaybı"
-          ],
-          "weight": 2.0
-        },
-        {
-          "title": "Almanya’da şirket iflasları yüzde 9 arttı, 2012’den bu yana zirvede - Canlı Gaste",
-          "source": "Canlı Gaste",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQS1NU0VYaXZldDduUHJFc0pJRUg1UTFtUkl4NDZZWDMzVzVUQmxYc0RIbHQzMEVVV25MNzNJQXlYUlBfalFYWUdMRktkdVBPLUJfdnU0U3hpakpaVlZXRXpReW94bWo5RXhYaDlDdGJ3WEtxVVYzdVhVblV1OHdxeFAwX001SmJ0ajFRLVRuYlZvV0YweTQzQTJoU2pzMTljYWY0?oc=5",
-          "published": "2026-12-08T13:27:55+00:00",
+          "title": "Harley-Davidson'ın elektrikli motosiklet şirketi iflas koruması istedi - EKOTÜRK",
+          "source": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb3d6Rl9BcjdhQlpaZEZ1QzFOQkZhWmo1ckxPUEJpa0diNDhUa09WVzZ1WFhHbDNwY2Q1ZVpOOHJqU01MMzJsU1p0UmVfZzVpOHllb19PNzZiZm93Y1QtYldmZm8wa3pfRmhlX1BkVWNDcEdMN2d4SEdpYnpTZHFsN2VPNXVYMWxlOVo0a0JxSGRYUnp4MHhIcC05MHNVNTgwZzB3XzBn?oc=5",
+          "published": "2026-12-10T12:33:30+00:00",
           "terms": [
             "iflas"
           ],
           "weight": 2.0
         },
         {
-          "title": "Toplum ve Siyaset (46) | Servet transferi, orta sınıfın çöküşü ve fon krizi: Ceyhun Elgin anlattı - Medyascope",
-          "source": "Medyascope",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbEd6enlkNmZ2bnFKSWd1U0JVbFRyRzFCMWQ5NkxSaXJGRUJpS3BjcjR6UWxSdEppZUFhczZSai12OGVUbnRHWWhMdFdkV3M5VlZPMEtRQVRVZmxHck13b1d3NDJReGdzNzdRakZDLUxQSEhCVHNCZjA3dEFoM2NnNUtOVjZTdV9ndGJXWjl1WnZRODJhR2hsa0Uzam9vdF84YXduQTdPQkM0eVR6Q2pZVVFIM2Vfa2llM09Eekc3a0tLdVlubkdWZmRFTUpMcWRKcFF3b2o1Vnc2OGZTM1l3VGtPMEhnTmM?oc=5",
-          "published": "2026-12-05T14:04:59+00:00",
+          "title": "TEPAV'dan TCMB'ye faiz artırımı önerisi: Rezerv kaybı sürerse politika faizi %39'a yükseltilmeli - Para Analiz",
+          "source": "Para Analiz",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPek1vcnJzSXpVZ1NYRlliMWl5R0NBd0ZlSTNxYkJ1bUpZalJoOVRFVjNKRkZLQnhRMDRiTXVpZm1CSWlKYUY5WnpoalZSZkxnLWZlTmNKYlNDbGt5bENUSGlkN3c3WXBkclJJRU95bkc2YjMzV2lqRmN0cEcydDhfbnU2QkVlXzZOR2tIaFJCZFg5RWpiTUY2cUZsOHB3THVuTERPQWxqQ0VYRkdGZmJ0MlZn?oc=5",
+          "published": "2026-12-08T17:03:00+00:00",
           "terms": [
-            "kriz"
+            "rezerv kaybı"
           ],
           "weight": 2.0
         },
@@ -187,6 +177,26 @@
             "faiz artışı"
           ],
           "weight": 1.0
+        },
+        {
+          "title": "Zafer Ozcivan: 2027'de ING'den Büyüme, Enflasyon ve Döviz Öngörüleri - Gaziantep Ekspres Gazetesi",
+          "source": "Gaziantep Ekspres Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3ZkZ29GWUVBOVpwX19xV2htY1pPWTZSZ3dkbGJOZ3JlUFdud1FPTnI3Y2xlejc5VHBYb2pWSVJEcjVDQUNpVVVOby1ZSjFsb0ZHSTZmMnphY1FBZ3cxaDBVbUpKd2hvd2lSdnNCNHA2UGxBbUUwYnhhdnBWVm9zckNEdkRyOFE?oc=5",
+          "published": "2026-12-12T19:50:36+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Fitch’ten Türkiye ekonomisine kötü haber: Enflasyon düşmeyecek - Bold Medya",
+          "source": "Bold Medya",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2stYi1PaWdnZDdGQm5reUFxeVFfTmoxNHdJR1RxUThjZWIyd0NKMDNBQkMyaUNMbDRZa2JpOVNSV0JNVk1zaF9WazZFMzB0VllSTGpNWThQRHYwckp1X0tiM0x5TUVVS3VBTnpOMGNZYmhHOFZwS1lrUkpwVmYyWFpkNEQtWXlaUVpCUHpSV05LTFV1RjZ3RHhB?oc=5",
+          "published": "2026-12-12T06:59:22+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
         },
         {
           "title": "Fitch Ratings Türkiye’nin 2026-2028 büyüme, enflasyon, faiz ve dolar/TL tahminlerini güncelledi - Sanayi Gazetesi",
@@ -237,27 +247,12 @@
             "enflasyon"
           ],
           "weight": 0.8
-        },
-        {
-          "title": "Yeni Şafak'tan dikkat çeken çıkış: Döviz kazancına vergi gelsin, enflasyon düşsün - Evrensel",
-          "source": "Evrensel",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUFzSGtBWmlmZ2MwNHh1WDVhaFZVREhlYVVJRnVCZW00TEVveVNDbUprdDd5bTdMT2hPbU5yTzFlUkZ5TVhVVFlaWXNLelVpRGtrMGptTmFDTWszeXlyNWJUYXVfY2FrUXVJVUhVZmxUdVNZNDJiMEtteDNHSGNmdE1RcGloSzNick4wY0l2YnlMak1LSVB6dUVlQ3dpcWR1N2FsYm1EQklXNEt3a1QzeF9XR1NFOVpLQ3c?oc=5",
-          "published": "2026-12-11T07:58:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-12T09:59:58.217034+00:00"
+      "source_collected_at": "2026-12-13T05:00:26.581098+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-09T22:51:48.277214+00:00",
-      "score": 18.9,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-10T07:59:08.301344+00:00",
       "score": 18.9,
@@ -551,6 +546,11 @@
     {
       "generated": "2026-12-12T09:59:58.217034+00:00",
       "score": 20.2,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-13T05:00:26.581098+00:00",
+      "score": 20.1,
       "status": "BASELINE"
     }
   ],
