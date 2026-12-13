@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-13T05:00:26.581098+00:00",
+    "generated": "2026-12-13T22:33:54.896122+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 20.1,
-    "raw_score": 20.1,
+    "score": 19.9,
+    "raw_score": 19.9,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 20.1/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 19.9/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-13T05:00:26.581098+00:00"
+      "source_collected_at": "2026-12-13T22:33:54.896122+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-13T05:00:26.581098+00:00"
+      "source_collected_at": "2026-12-13T22:33:54.896122+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-13T05:00:26.581098+00:00"
+      "source_collected_at": "2026-12-13T22:33:54.896122+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,31 +113,20 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-13T05:00:26.581098+00:00"
+      "source_collected_at": "2026-12-13T22:33:54.896122+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 7.9,
+      "score": 6.1,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 158,
+      "coverage": 160,
       "matched": 31,
-      "weighted_density": 0.189,
+      "weighted_density": 0.174,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
-        {
-          "title": "Eski Merkez Bankası Başekonomisti Hakan Kara açıkladı: Fon vurgunu ödemeleri aksattı, piyasada likidite krizine yol açtı - Velev",
-          "source": "Velev",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMklFa05MVWpIc2dHbjN5UWdfTDVMZ1RmbElXeEp5UUxBV0o4MndwUEpaMmNLakdrRm9tak45SWRVWlVRV2ZlLWJDRTRkRjIxLTc0R3FvSTVEanNCWFJjQl9QaDZiQ0JiWlB4OXRpOUlFVXBHVTNudHNrYmN4MDZER2o3c0dJWjdPYkpvQU1BcklMOFVQc0Yzemc0UGhQbkh5X251Y0xKN1lib3JrV3k2Nmd6UHNCMXZVMVQ4V3YzVkFYTlZyS0g2b0lWZGtRdllPMmVuT2F5eFFPTDhzc1h3Sw?oc=5",
-          "published": "2026-12-10T09:20:30+00:00",
-          "terms": [
-            "kriz",
-            "likidite"
-          ],
-          "weight": 2.7
-        },
         {
           "title": "2027 Ekonomi Trendleri: Küresel Piyasalar, Enerji Krizi ve Türkiye - Oggusto",
           "source": "Oggusto",
@@ -179,20 +168,20 @@
           "weight": 1.0
         },
         {
-          "title": "Zafer Ozcivan: 2027'de ING'den Büyüme, Enflasyon ve Döviz Öngörüleri - Gaziantep Ekspres Gazetesi",
-          "source": "Gaziantep Ekspres Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3ZkZ29GWUVBOVpwX19xV2htY1pPWTZSZ3dkbGJOZ3JlUFdud1FPTnI3Y2xlejc5VHBYb2pWSVJEcjVDQUNpVVVOby1ZSjFsb0ZHSTZmMnphY1FBZ3cxaDBVbUpKd2hvd2lSdnNCNHA2UGxBbUUwYnhhdnBWVm9zckNEdkRyOFE?oc=5",
-          "published": "2026-12-12T19:50:36+00:00",
+          "title": "Fitch’ten Türkiye ekonomisine kötü haber: Enflasyon düşmeyecek - Bold Medya",
+          "source": "Bold Medya",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2stYi1PaWdnZDdGQm5reUFxeVFfTmoxNHdJR1RxUThjZWIyd0NKMDNBQkMyaUNMbDRZa2JpOVNSV0JNVk1zaF9WazZFMzB0VllSTGpNWThQRHYwckp1X0tiM0x5TUVVS3VBTnpOMGNZYmhHOFZwS1lrUkpwVmYyWFpkNEQtWXlaUVpCUHpSV05LTFV1RjZ3RHhB?oc=5",
+          "published": "2026-12-12T06:59:22+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         },
         {
-          "title": "Fitch’ten Türkiye ekonomisine kötü haber: Enflasyon düşmeyecek - Bold Medya",
-          "source": "Bold Medya",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2stYi1PaWdnZDdGQm5reUFxeVFfTmoxNHdJR1RxUThjZWIyd0NKMDNBQkMyaUNMbDRZa2JpOVNSV0JNVk1zaF9WazZFMzB0VllSTGpNWThQRHYwckp1X0tiM0x5TUVVS3VBTnpOMGNZYmhHOFZwS1lrUkpwVmYyWFpkNEQtWXlaUVpCUHpSV05LTFV1RjZ3RHhB?oc=5",
-          "published": "2026-12-12T06:59:22+00:00",
+          "title": "Fitch’ten Türkiye’ye çifte kötü haber: Büyüme tahminleri düştü, enflasyon beklentileri yükseldi - Para Analiz",
+          "source": "Para Analiz",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVQxQ0VyTUVTOXBreW8wQXdKUWxKejhYbGN0c1gtOWdNUGgyQmZiVVV3TUVLblFaYXF6elpWMkRsLVlfVXhOOXY3dFhyZXBIMVY2elBncWJua2ZmMGlXdzdLZ2J1X2VuUlprUHM4dzJxQ0pYMkVoVVJxZXljd2tJQ2duSkg4dENpVi1wbUg5SmpkT2RsU0FhNmVaMEFXV0lQNmFzeXdDQy1pdVNyTkg4YXlxQW1tTWs?oc=5",
+          "published": "2026-12-11T13:45:09+00:00",
           "terms": [
             "enflasyon"
           ],
@@ -247,17 +236,22 @@
             "enflasyon"
           ],
           "weight": 0.8
+        },
+        {
+          "title": "Yeni Şafak'tan dikkat çeken çıkış: Döviz kazancına vergi gelsin, enflasyon düşsün - Evrensel",
+          "source": "Evrensel",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUFzSGtBWmlmZ2MwNHh1WDVhaFZVREhlYVVJRnVCZW00TEVveVNDbUprdDd5bTdMT2hPbU5yTzFlUkZ5TVhVVFlaWXNLelVpRGtrMGptTmFDTWszeXlyNWJUYXVfY2FrUXVJVUhVZmxUdVNZNDJiMEtteDNHSGNmdE1RcGloSzNick4wY0l2YnlMak1LSVB6dUVlQ3dpcWR1N2FsYm1EQklXNEt3a1QzeF9XR1NFOVpLQ3c?oc=5",
+          "published": "2026-12-11T07:58:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-13T05:00:26.581098+00:00"
+      "source_collected_at": "2026-12-13T22:33:54.896122+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-10T07:59:08.301344+00:00",
-      "score": 18.9,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-10T20:12:07.244598+00:00",
       "score": 8.8,
@@ -551,6 +545,11 @@
     {
       "generated": "2026-12-13T05:00:26.581098+00:00",
       "score": 20.1,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-13T22:33:54.896122+00:00",
+      "score": 19.9,
       "status": "BASELINE"
     }
   ],
