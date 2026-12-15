@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-14T15:14:20.061272+00:00",
+    "generated": "2026-12-15T14:32:48.796159+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,38 +11,38 @@
     "source_notes": []
   },
   "warning": {
-    "score": 19.7,
-    "raw_score": 19.7,
+    "score": 20.0,
+    "raw_score": 20.0,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 19.7/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 20.0/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
     "lira_dislocation": {
       "key": "lira_dislocation",
-      "score": 0.1,
+      "score": 0.7,
       "status": "BASELINE",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 133,
-      "latest_date": "2026-12-14",
-      "latest_value": 51.1383,
+      "coverage": 134,
+      "latest_date": "2026-12-15",
+      "latest_value": 51.1632,
       "change_5d_pct": 0.41,
-      "return_z": -0.05,
+      "return_z": -0.18,
       "volatility_20d": 0.07,
-      "volatility_z": 0.51,
+      "volatility_z": 0.55,
       "method": "65% one-week TRY depreciation anomaly + 35% 20-session volatility anomaly.",
       "evidence": [
         {
           "label": "USD/TRY reference rate",
-          "value": 51.1383,
-          "date": "2026-12-14",
+          "value": 51.1632,
+          "date": "2026-12-15",
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-14T15:14:20.061272+00:00"
+      "source_collected_at": "2026-12-15T14:32:48.796159+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-14T15:14:20.061272+00:00"
+      "source_collected_at": "2026-12-15T14:32:48.796159+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-14T15:14:20.061272+00:00"
+      "source_collected_at": "2026-12-15T14:32:48.796159+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,20 +113,41 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-14T15:14:20.061272+00:00"
+      "source_collected_at": "2026-12-15T14:32:48.796159+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 3.8,
+      "score": 5.2,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 160,
-      "matched": 28,
-      "weighted_density": 0.154,
+      "coverage": 162,
+      "matched": 26,
+      "weighted_density": 0.165,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
+        {
+          "title": "Teknolojik dönüşüme kriz eklenince işsizlik kaçınılmaz! / Tarkan Demir - Anadolu Gazetesi",
+          "source": "Anadolu Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMDhtZkdRUUFTNTBGeFYzMnQ4Q2JUX0JjbEhoTC1zel9fN25iakFaOGdjbFdQYlM2eUY5eEdQc1hVVDhlUlY0U1piQk84RGRZX25wUWh6Yi05aXNXVW82c0Y4elVMaUJnRTJKeGJmMERTQzVkdk9hYW5QRkhkYjA5NmlUenlzOXlZVWh2OXJUNmtiWkxJM1pwSlhaZUYycEFt?oc=5",
+          "published": "2026-12-15T06:04:00+00:00",
+          "terms": [
+            "kriz",
+            "işsizlik"
+          ],
+          "weight": 3.5
+        },
+        {
+          "title": "Gündem Ekonomi I Türkiye'yi bekleyen büyük tehdit: \"Made In Europe\" krizi kapıda - dokuz8HABER",
+          "source": "dokuz8HABER",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjFWRlp1UkRPTW9mZWlvaFlKajJyaURhUzR2dW41SGZlOThJazF0SVU0dHNnSC1uanJDdm5DNDhnZFdQZWZSUnVRV2NScUFrWTU4U3B3eExrSzY2WEdnSlBaVktTUHhQLXd1S3ZtcG90QXBBR0owYk5PMi1GNDQwU3R2NFdCRXRYZ3BtaHJpU2RXS29VOU94VjdOMEloVVpnQ3dib3FfSlhNQQ?oc=5",
+          "published": "2026-12-14T18:17:50+00:00",
+          "terms": [
+            "kriz"
+          ],
+          "weight": 2.0
+        },
         {
           "title": "Ekonomide kritik uyarı: Asgari ücret, fon krizi ve değer düşürümü riski gündemde! - kayserihaber.com",
           "source": "kayserihaber.com",
@@ -146,16 +167,6 @@
             "rezerv kaybı"
           ],
           "weight": 2.0
-        },
-        {
-          "title": "TEPAV'dan aralık raporu: Faiz artışı masada, 2027 hedefi risk altında - Dünya Gazetesi",
-          "source": "Dünya Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFNjcjVVOVFXbmQ1SWNtTTZRN0w4VlJMOGRwSUdRdUxkaGZJclF3eWVqLWRCMlZlTE0yMTdKRmxlX055YldDOU03bVRhcTR0akFHdkFrQWJ6Y0VfSDl0ODBYVW5UQ21EVHMtRTREMEdETWtGZk1CRWl6eEh5VEpfUmhiTWkxSHEzTEQyRVBZbERPN3hVdko4dDZsN1poVGVwOHktb3RjX3NxUUNQMW5Z?oc=5",
-          "published": "2026-12-08T06:32:00+00:00",
-          "terms": [
-            "faiz artışı"
-          ],
-          "weight": 1.0
         },
         {
           "title": "İHKİB Başkanı Paşahan: Teşvik değil enflasyon faiz kur dengesi istiyoruz - Türkiye'de İş Dünyası",
@@ -218,26 +229,6 @@
           "weight": 0.8
         },
         {
-          "title": "Ekonomide beklentiler değişti! Enflasyon düştü, dolar yükseldi haberi - Finans Gündem",
-          "source": "Finans Gündem",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdENmd1RoMzJHMzZLRjdWN1ZpNU1qY2NkWVlMQm9LRHNoLWpjVmxQMjJXNlQ5SHp0NWdOQkg0VkVfclZ2LUNOeFNDeGttSGxJeTNjZkpZUW1sdmtya283SDVoVjR5SXhpX2JlX296c0ZVcWR3RWh6ODg1cGJ5RWR5QXl4NzR6OE9yVjBDZU9XV1A4MzczbmlWTjJQYTdfRktRQXRkY2R0WHVsQQ?oc=5",
-          "published": "2026-12-11T08:48:58+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Fitch'ten Türkiye ekonomisine büyüme ve enflasyon uyarısı haberi - Finans Gündem",
-          "source": "Finans Gündem",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1BMaV9CcVE4V3BXMkYxQ2kzSzE5QVFaMmNjTnJlWEM4S3R2MERtQVg2Qy1sOUdMY3lfNkdkeHNIVFRrczYwbzA1a2JUWWhHTDZIZ1M3WFJhbE5zTVpHbFBKbWVtMW80V3pVUXhhSWJpRVpEMlNtQlhlUnlMRy1yQ0xwbk85X1NtbEdSN0pFM2JZQkFPWmlOeDZiY3VkTnpWTXpNRQ?oc=5",
-          "published": "2026-12-11T08:48:57+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
           "title": "Fitch Türkiye için enflasyon, faiz ve dolar tahminini duyurdu - Diken",
           "source": "Diken",
           "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOaDBZMXBjSGpKNlgwbk5WZl9DbEtKcWNyRVZnU1o1TUlaWkpXeWdEMWhXMzB2bXByajdNbmtRdm1TNTIxendaWFdJamUzOTU4Si03VGZueENaWmJPYXpRbFpiOWY0YXo3aWQxU2hGMU02UFdyemFyLVNWRWRMVDZoaV84YVA2dVZlV2pwd2dna01Jc0plTFJlU29nTlVxT2xvSGlPTXFRSFpvZnNTX2NRcXlDY3ZnRkxxZ0g5aE1RYU5ZTHNKdTZ2MVV5R3BXTUdIb0MzbnYybmRkZnFaazF2OHM4LVF6YlFTMk1DM2pKaWFqMkNPRV85bWNRSzlaV1h2WndVUzBqZmFDdnBBNzJWQnRMdmF6NnFoenc?oc=5",
@@ -246,17 +237,22 @@
             "enflasyon"
           ],
           "weight": 0.8
+        },
+        {
+          "title": "Fitch Türkiye için enflasyon, faiz ve dolar tahminini duyurdu - Diken",
+          "source": "Diken",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUNNaDJfcG1RVEJ4cXpSOXhEeUJIMWl6T1NXd2JIbUtnVUhlb2hwQ013WGp0dUlWUi1NTV9WZ3FvZU16Qlk5emR2MWtManFyRElhSzdIdDZTV0pjVldTc2VKZWNsaWZoS2NqbGYwTDJaRWhhZU1Nb1VIazdvcWxEdTVDaWktc0g0a3VoVF95bw?oc=5",
+          "published": "2026-12-11T07:28:59+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-14T15:14:20.061272+00:00"
+      "source_collected_at": "2026-12-15T14:32:48.796159+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-11T07:29:08.593055+00:00",
-      "score": 8.6,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-11T19:59:28.636130+00:00",
       "score": 10.2,
@@ -550,6 +546,11 @@
     {
       "generated": "2026-12-14T15:14:20.061272+00:00",
       "score": 19.7,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-15T14:32:48.796159+00:00",
+      "score": 20.0,
       "status": "BASELINE"
     }
   ],
