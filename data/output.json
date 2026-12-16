@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-16T08:52:54.809932+00:00",
+    "generated": "2026-12-16T21:30:21.754587+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,61 +11,61 @@
     "source_notes": []
   },
   "warning": {
-    "score": 8.9,
-    "raw_score": 8.9,
+    "score": 7.8,
+    "raw_score": 7.8,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 8.9/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 7.8/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
     "lira_dislocation": {
       "key": "lira_dislocation",
-      "score": 0.7,
+      "score": 0.8,
       "status": "BASELINE",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 133,
-      "latest_date": "2026-12-15",
-      "latest_value": 51.1632,
+      "coverage": 134,
+      "latest_date": "2026-12-16",
+      "latest_value": 51.1883,
       "change_5d_pct": 0.41,
-      "return_z": -0.18,
+      "return_z": 0.03,
       "volatility_20d": 0.07,
       "volatility_z": 0.55,
       "method": "65% one-week TRY depreciation anomaly + 35% 20-session volatility anomaly.",
       "evidence": [
         {
           "label": "USD/TRY reference rate",
-          "value": 51.1632,
-          "date": "2026-12-15",
+          "value": 51.1883,
+          "date": "2026-12-16",
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-16T08:52:54.809932+00:00"
+      "source_collected_at": "2026-12-16T21:30:21.754587+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
-      "score": 4.7,
+      "score": 0,
       "status": "BASELINE",
       "weight": 0.25,
       "available": true,
       "retained": false,
-      "coverage": 127,
-      "latest_date": "2026-12-08",
-      "latest_value": 5164.8,
-      "change_5d_pct": 3.56,
-      "return_z": 0.62,
+      "coverage": 132,
+      "latest_date": "2026-12-15",
+      "latest_value": 4263.4,
+      "change_5d_pct": -17.45,
+      "return_z": -1.95,
       "method": "Five-observation robust anomaly in Brent priced in TRY (Brent USD × USD/TRY).",
       "evidence": [
         {
           "label": "Brent in TRY proxy",
-          "value": 5164.8,
-          "date": "2026-12-08",
+          "value": 4263.4,
+          "date": "2026-12-15",
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-16T08:52:54.809932+00:00"
+      "source_collected_at": "2026-12-16T21:30:21.754587+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-16T08:52:54.809932+00:00"
+      "source_collected_at": "2026-12-16T21:30:21.754587+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-16T08:52:54.809932+00:00"
+      "source_collected_at": "2026-12-16T21:30:21.754587+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 4.7,
+      "score": 5.3,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 164,
-      "matched": 27,
-      "weighted_density": 0.161,
+      "coverage": 162,
+      "matched": 28,
+      "weighted_density": 0.167,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -159,7 +159,47 @@
           "weight": 2.0
         },
         {
-          "title": "3. Fitch'ten çarpıcı Türkiye raporu: Enflasyon yüzde 26, dolar 61 TL - ekovitrin",
+          "title": "Fitch'in Türkiye için enflasyon ve faiz beklentileri - Bloomberght",
+          "source": "Bloomberght",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWtJbXBIZlZDSDdqTDEzdmRhY0xSMGNrd2VWRjdiaDRfT2JubkRVR0NvLTRtTkNsN2dNaEZ2NjlRN0dEU1RWV3ZhQlJta1RtVmRyN01VcDl1RmtLSnI1WEFkLUF3ZjFkajk2azhPR3NZZDd1blZyRzVqMHp4VGdRTm1sZjhxdHJVMWd4VkVrQWhBQjYyWXJRUmpKb0kxa3JaRldocw?oc=5",
+          "published": "2026-12-16T17:10:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "itch Ratings'ten Türkiye ekonomisi için kritik 2027 raporu! Büyüme, enflasyon ve faiz tahminleri güncellendi: İşte dolar/TL için yıl sonu beklentileri | Türkiye Ekonomisi Haberleri - GZT",
+          "source": "GZT",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRHNkRlZpNmpzX211OE1XSDJoNS1EU01oWW1WSEVyUkxRWnpFRW9UMFlPeVVvTDcyb1dvaXhJUTRzV0pTU0lDYUY5eDV2a1dReXdWWk1QeFAyMC1ob2xZU0dtTnlZd0N5clhGMUZ3ZGxMRnZ3UjY2c3dNZ2ZOZ3FmcFJkMkJWOHRUYjdVQjdkU1h1MGc5Vl9tZzRrVlk2MzRQVGU5WU0tSEx3ckw3eTIzYlhxNWxyZndGRlJKd25wZ3JlNnRBQVBHa2JZWVhxbjZKOFN3WlJfdEhneVNQSVlLZDBMQzJMb0tZeFJJV3dOS1d1OGdwX0N0ZEY0ak1yOG9iUDA2aGdtX25FSFhMR0E?oc=5",
+          "published": "2026-12-16T09:06:22+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Fitch Türkiye İçin 2027 Büyüme, Enflasyon ve Dolar Tahminlerini Açıkladı - Paranın Yönü",
+          "source": "Paranın Yönü",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR1A2dmc4U1EybG5hOVZUbEJtTnlIRmlieURIXzAyUU1uU1hoRjdocjR6UGFFX3JwT0ttYXhfdVotLTRXUTdURXptZTg4Ty1KUDRuQThGZks3NG43WHE1MHlUTjlIbGpBN3ZFUEpoTHNRWjVsUVRubVFpaFBqNVFMZllBeXV6S3VCUWhxMHRZWHdkLVVBZi03aXg1OURIRU9mdk9taWlubG5raWVEaEtXSHJHWUM?oc=5",
+          "published": "2026-12-16T08:57:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "İngiltere'de enflasyon açıklandı, sterlin değer kaybetti - EKOTÜRK",
+          "source": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY01zT2JfN2VQRW1fckozNXV4MldVVmNTc0xHc096UzNuc2NYYzg1TGE1NGkwWW1NWkVIR2NqSDNnZkpRVXEwcFJUVkZpYVlKS21GN3hENmdzLWlWdXYySlFpUWN0NGw5cTlweXB2RFpCbzFrMW9TS3Z2U3FvU2wzNUZzQi1OTW5ueFBOYg?oc=5",
+          "published": "2026-12-16T08:31:25+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Fitch'ten çarpıcı Türkiye raporu: Enflasyon yüzde 26, dolar 61 TL - ekovitrin",
           "source": "ekovitrin",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1JJYndvOGwteHBjc3N6X1dENFk4TGdYMFd2OE1vbnhIc3BrdEZTTnV0aXhqQWdrbm9vZEd2cjhFQzdkZ1dKakphUnpNblVtS0FXZ3NISE1FTFcwdHZBSXVSUFBocnJIUkNWT2tWU1JOWUZlbEFnU3RoVW0yZHBsYnhsSW1HZEw0ZThYN2R3Q2M0aVNY?oc=5",
           "published": "2026-12-16T08:30:00+00:00",
@@ -189,6 +229,16 @@
           "weight": 0.8
         },
         {
+          "title": "2027’de dolar, faiz ve enflasyon ne olacak? Citi beklentilerini açıkladı - Özgün Kocaeli Gazetesi",
+          "source": "Özgün Kocaeli Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGR1Qk50bVZWQ1NiTDd1LS1fdllmUFZOTnFhbzdnRERicVpDc1JJWjdYZWZYeWNTcUlJMHF6ZmQwSnhLOGxmX0R1RGNwZ3Ztc2FtNF9raVJHVEE3MXo1V2JYdFI0UVpWY2pXTzBvZDkySncyNkd1b09vRzlYblBVRVBpSHplMWhkdkxtQWtGd0FqUVJrb1dz?oc=5",
+          "published": "2026-12-16T05:30:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
           "title": "Citi'den Türkiye için 2027 tahmini: Faiz, enflasyon ve dolar ne olacak? - Ekonomim",
           "source": "Ekonomim",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVFqcy1oUEJ0OV9TSFZMOWx3YzdFd3k2U0RRWFZNZjk5VU45andiMnQyUC1IUzFqR25sTmxMS0xQdi00a3lUNEE3bFJlVDZwczl0RjdXX0VyN0NWQ1VkcDNHNHA1Q2tXRkN2REJRamJocjlkeUlodHpTVmkxS25hWEhZWWtPRGdFbjc4czFHeUtzbmpZcmlodFlYUGtDaGl6MlcteUZJYXdmQnlURE1zdG5rSWw?oc=5",
@@ -197,67 +247,12 @@
             "enflasyon"
           ],
           "weight": 0.8
-        },
-        {
-          "title": "Doç. Dr. Özgür Bayram Soylu'dan dikkat çeken ekonomi analizi: Yüksek faizin tetiklediği bir enflasyonla karşı karşıyayız - Yeni Şafak",
-          "source": "Yeni Şafak",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMkVpVnZydUp5MDhILTZCaUJfaUtpVklocDlyN3B4cVVxd1JadU0xaFpLa0ZNY2U4OF8wSkFhb2szREUtN0d4TU8tVnZjdm10U09HVXhUUGxIVnV1U09uRWt6QnUxUDNPSFM2eU1FUjRTbURWVDM5bWlsSEVvem5Rd25kQ2h4YnFCODRJTU1lVlZyX0ZibEZxLTBOYThya1RZYmo1SWt0RllnT2psSnViQTl0ZEs4X2plSjU2d25xek5ITlBPVjVLT0RWdmZON2d6b2J3MlhoeXJabjQzWmtuNHRUUGVNZXozQ25XVWZyZUF0TlU0bWNn?oc=5",
-          "published": "2026-12-14T08:02:01+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Fitch’ten Türkiye ekonomisine kötü haber: Enflasyon düşmeyecek - Bold Medya",
-          "source": "Bold Medya",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2stYi1PaWdnZDdGQm5reUFxeVFfTmoxNHdJR1RxUThjZWIyd0NKMDNBQkMyaUNMbDRZa2JpOVNSV0JNVk1zaF9WazZFMzB0VllSTGpNWThQRHYwckp1X0tiM0x5TUVVS3VBTnpOMGNZYmhHOFZwS1lrUkpwVmYyWFpkNEQtWXlaUVpCUHpSV05LTFV1RjZ3RHhB?oc=5",
-          "published": "2026-12-12T06:59:22+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Fitch Ratings Türkiye’nin 2026-2028 büyüme, enflasyon, faiz ve dolar/TL tahminlerini güncelledi - Sanayi Gazetesi",
-          "source": "Sanayi Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR3BCOUdMblNHSHVyTnY4WFVSUkNkY3lGZ0JCZ2Z0N1lWaXVITjVPREJWT05qUHBKWEJ2eEU0R2JzbWtvVXA2MExvQVdJUGhDcWp3MHVuQ0lPQ1BxYXhtQmdpeHJkLU1Gc0VFSER0dHVCREtocXJVYXo1dFQzS0dMZzRMOTRYbHpiZjF2VnFkb3pjNE8zeXNLQ1FvZnhRQlRkX1VXWmFCbTg0dXY1VFpXQTM0N0JJbXdJMVhlY1cxRDNSM0pBMW1ZT3p1aGhlZURRLXc?oc=5",
-          "published": "2026-12-11T09:37:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Merkez Bankası yıl sonu enflasyon ve dolar tahminini açıkladı! İşte yeni rakamlar - İlke Kocaeli",
-          "source": "İlke Kocaeli",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnZRVGRVWDRya3lEQ1VuclRZZGdmeXVta3kzMHNfaTY5TVluSjE3Z3dyNjFoVXNSTmdJTEZIQWk2Sy1Qd3N1em5yYXNjVV9DMWFSSnZIZlpWYnNwNGlENjBoUDd1Q292T3JKUWZlbF9qb0U2Y0U2MHBnMkMzNkVPUkNTOGk2Y3lmNnoxbEIxdUxwbGNSUEp5WEd6RFZBeVdTYnRTSGxmbWpTNmlMSnlEQ0ZvampsSEstSGEtZmhHbmVDdw?oc=5",
-          "published": "2026-12-11T09:15:47+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Fitch’ten Türkiye ekonomisi için kritik uyarılar: Enflasyon ve dolar yükselecek - Velev",
-          "source": "Velev",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUWlVbW5LR3NQeEVUWmJERDRoeW9fYVZMVFh0VERRa2ZIdWJXckRjVkl6V1NfMS1vRW5FUTZDN04tOVgyN1FtRkN5MlBSUWsxUUplbWNXUmZycjF3SEp0dUo2a1poOWxHeWpOSjlobEZvY2lTa3o0cGgtNnFOQldDOVBSaFRpVTRrQWg4dlhPSGVPMFJjU2lDQ21nSDBFbzRKd0tUdldwckF0Zw?oc=5",
-          "published": "2026-12-11T09:15:09+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-16T08:52:54.809932+00:00"
+      "source_collected_at": "2026-12-16T21:30:21.754587+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-12T07:57:00.175654+00:00",
-      "score": 10.2,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-12T20:38:00.173450+00:00",
       "score": 15.3,
@@ -551,6 +546,11 @@
     {
       "generated": "2026-12-16T08:52:54.809932+00:00",
       "score": 8.9,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-16T21:30:21.754587+00:00",
+      "score": 7.8,
       "status": "BASELINE"
     }
   ],
