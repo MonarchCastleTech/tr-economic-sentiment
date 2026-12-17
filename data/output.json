@@ -1,50 +1,48 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-17T06:51:31.636602+00:00",
-    "mode": "partial",
+    "generated": "2026-12-17T13:57:36.970672+00:00",
+    "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
     "classification": "economic-strain-screening-not-recession-currency-or-market-forecast",
     "coverage": "5/5",
-    "confidence": "MEDIUM",
-    "source_notes": [
-      "narrative_strain: retained (HTTPError)"
-    ]
+    "confidence": "HIGH",
+    "source_notes": []
   },
   "warning": {
-    "score": 7.8,
-    "raw_score": 7.8,
+    "score": 8.0,
+    "raw_score": 8.0,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 7.8/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 8.0/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
     "lira_dislocation": {
       "key": "lira_dislocation",
-      "score": 0.8,
+      "score": 0.9,
       "status": "BASELINE",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 133,
-      "latest_date": "2026-12-16",
-      "latest_value": 51.1883,
+      "coverage": 134,
+      "latest_date": "2026-12-17",
+      "latest_value": 51.2131,
       "change_5d_pct": 0.41,
-      "return_z": 0.03,
+      "return_z": -0.11,
       "volatility_20d": 0.07,
-      "volatility_z": 0.55,
+      "volatility_z": 0.56,
       "method": "65% one-week TRY depreciation anomaly + 35% 20-session volatility anomaly.",
       "evidence": [
         {
           "label": "USD/TRY reference rate",
-          "value": 51.1883,
-          "date": "2026-12-16",
+          "value": 51.2131,
+          "date": "2026-12-17",
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-17T06:51:31.636602+00:00"
+      "source_collected_at": "2026-12-17T13:57:36.970672+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -67,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-17T06:51:31.636602+00:00"
+      "source_collected_at": "2026-12-17T13:57:36.970672+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -91,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-17T06:51:31.636602+00:00"
+      "source_collected_at": "2026-12-17T13:57:36.970672+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -115,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-17T06:51:31.636602+00:00"
+      "source_collected_at": "2026-12-17T13:57:36.970672+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 5.3,
+      "score": 6.0,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
-      "retained": true,
-      "coverage": 162,
-      "matched": 28,
-      "weighted_density": 0.167,
+      "retained": false,
+      "coverage": 167,
+      "matched": 29,
+      "weighted_density": 0.172,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -141,10 +139,20 @@
           "weight": 3.5
         },
         {
-          "title": "Gündem Ekonomi I Türkiye'yi bekleyen büyük tehdit: \"Made In Europe\" krizi kapıda - dokuz8HABER",
-          "source": "dokuz8HABER",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjFWRlp1UkRPTW9mZWlvaFlKajJyaURhUzR2dW41SGZlOThJazF0SVU0dHNnSC1uanJDdm5DNDhnZFdQZWZSUnVRV2NScUFrWTU4U3B3eExrSzY2WEdnSlBaVktTUHhQLXd1S3ZtcG90QXBBR0owYk5PMi1GNDQwU3R2NFdCRXRYZ3BtaHJpU2RXS29VOU94VjdOMEloVVpnQ3dib3FfSlhNQQ?oc=5",
-          "published": "2026-12-14T18:17:50+00:00",
+          "title": "Fon krizi etkisiyle büyüme düşecek, dolar 62 lirayı görecek - Howl.Link",
+          "source": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BS01ZY1M2eC1pT2t2NkpXaVVRckFLUFBZVEd0MkdvMVBSM3NFRGlGQnFZRldsSW9kMWFR?oc=5",
+          "published": "2026-12-17T12:01:04+00:00",
+          "terms": [
+            "kriz"
+          ],
+          "weight": 2.0
+        },
+        {
+          "title": "Made in EU Krizi! Türkiye’nin İhracatı ve Sanayisi Nasıl Etkilenecek? | Ekonomi Masası | 17 Aralık - Ekonomim",
+          "source": "Ekonomim",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRzM1MXY0MFlPU2Y5UzZUOElQMUQzcy1DWVhBS2cxdS1YVlVmb2JwdTUzY1c5Y3UyVHMzSURPQVU4TDVjM3oydUVnWHpmM1pNYlBJWXZYeG1wZWlfQU1QRWttLTNtUlhsRUFXeEstTk11WjJjdDFkUS1IX1NuNHRybUtVU0NUc3hfdGRYUDhtS1J5ZGpGa0szdlczblJraDYzYlotNDBhZEd6U1FOMHUyNjVaOGxqZ3pjZlJlbUlZdGNUcW1NVmhFc3VDT0FiNUQ0M1Y5RlhHNFFILVdhUHB5OTR2OA?oc=5",
+          "published": "2026-12-17T07:16:00+00:00",
           "terms": [
             "kriz"
           ],
@@ -159,6 +167,26 @@
             "kriz"
           ],
           "weight": 2.0
+        },
+        {
+          "title": "ECB faiz artırdı: Enerji fiyatları enflasyon beklentilerini yükseltti - EKOTÜRK",
+          "source": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclhkRHA4aVBteURraEVfX0dFZk5tMzdJekdGSC1VemdDWU8xSm9BOVRRTUNva1NheVVxemdLb0VFYXRHQXFFX1Y1ZTNwbkRmU2xxbFJ1MHFrSlI0LVZuTkhQazVDTUpIbzl6WVpDb1pxTGE1a3g3enVRNEFyWUV3dXBqR1hsRFlaMzlhM0ZFLWhkVkFKb005ZmZjN1BMYW1DSndCZVdBcmMtZHktNXc?oc=5",
+          "published": "2026-12-17T13:17:23+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Merkez Bankası'ndan enflasyon ve faiz mesajı! Dikkat çeken tespit - A Haber",
+          "source": "A Haber",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVTFKZlB1eUNaZmpPemJVSGRVSDZybldqS3hSWGtwMTVPUndyZzF2aG5WbUpYYnV2YmtFcng2NDV0d1JwZkJiWVlvWkVvWndlWm1Md3NxZm5XMDF6dmJoX193YmpVUllUM293MWhLV3FJLTZGWllKempXSk5Ma213VGFrZUFUaUdqWWU5bk1uaXRGN1BIbFkzVGNRS3hFenl6allxY29WUlM0Nm5oVWVQOXNlYUlrV1d6dHNGRXZzVldUTFFyX0FLZ1AxUGdXcDVDSC1ZRnJNZ1o?oc=5",
+          "published": "2026-12-17T12:14:51+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
         },
         {
           "title": "Fitch'in Türkiye için enflasyon ve faiz beklentileri - Bloomberght",
@@ -185,16 +213,6 @@
           "source": "Paranın Yönü",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR1A2dmc4U1EybG5hOVZUbEJtTnlIRmlieURIXzAyUU1uU1hoRjdocjR6UGFFX3JwT0ttYXhfdVotLTRXUTdURXptZTg4Ty1KUDRuQThGZks3NG43WHE1MHlUTjlIbGpBN3ZFUEpoTHNRWjVsUVRubVFpaFBqNVFMZllBeXV6S3VCUWhxMHRZWHdkLVVBZi03aXg1OURIRU9mdk9taWlubG5raWVEaEtXSHJHWUM?oc=5",
           "published": "2026-12-16T08:57:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "İngiltere'de enflasyon açıklandı, sterlin değer kaybetti - EKOTÜRK",
-          "source": "EKOTÜRK",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY01zT2JfN2VQRW1fckozNXV4MldVVmNTc0xHc096UzNuc2NYYzg1TGE1NGkwWW1NWkVIR2NqSDNnZkpRVXEwcFJUVkZpYVlKS21GN3hENmdzLWlWdXYySlFpUWN0NGw5cTlweXB2RFpCbzFrMW9TS3Z2U3FvU2wzNUZzQi1OTW5ueFBOYg?oc=5",
-          "published": "2026-12-16T08:31:25+00:00",
           "terms": [
             "enflasyon"
           ],
@@ -229,38 +247,12 @@
             "enflasyon"
           ],
           "weight": 0.8
-        },
-        {
-          "title": "2027’de dolar, faiz ve enflasyon ne olacak? Citi beklentilerini açıkladı - Özgün Kocaeli Gazetesi",
-          "source": "Özgün Kocaeli Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGR1Qk50bVZWQ1NiTDd1LS1fdllmUFZOTnFhbzdnRERicVpDc1JJWjdYZWZYeWNTcUlJMHF6ZmQwSnhLOGxmX0R1RGNwZ3Ztc2FtNF9raVJHVEE3MXo1V2JYdFI0UVpWY2pXTzBvZDkySncyNkd1b09vRzlYblBVRVBpSHplMWhkdkxtQWtGd0FqUVJrb1dz?oc=5",
-          "published": "2026-12-16T05:30:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Citi'den Türkiye için 2027 tahmini: Faiz, enflasyon ve dolar ne olacak? - Ekonomim",
-          "source": "Ekonomim",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVFqcy1oUEJ0OV9TSFZMOWx3YzdFd3k2U0RRWFZNZjk5VU45andiMnQyUC1IUzFqR25sTmxMS0xQdi00a3lUNEE3bFJlVDZwczl0RjdXX0VyN0NWQ1VkcDNHNHA1Q2tXRkN2REJRamJocjlkeUlodHpTVmkxS25hWEhZWWtPRGdFbjc4czFHeUtzbmpZcmlodFlYUGtDaGl6MlcteUZJYXdmQnlURE1zdG5rSWw?oc=5",
-          "published": "2026-12-15T15:20:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-16T21:30:21.754587+00:00",
-      "retained_reason": "HTTPError"
+      "source_collected_at": "2026-12-17T13:57:36.970672+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-13T07:35:31.495188+00:00",
-      "score": 16.6,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-13T20:18:53.608956+00:00",
       "score": 15.4,
@@ -554,6 +546,11 @@
     {
       "generated": "2026-12-17T06:51:31.636602+00:00",
       "score": 7.8,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-17T13:57:36.970672+00:00",
+      "score": 8.0,
       "status": "BASELINE"
     }
   ],
