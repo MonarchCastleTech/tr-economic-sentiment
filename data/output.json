@@ -1,14 +1,16 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-17T22:39:06.937166+00:00",
-    "mode": "live",
+    "generated": "2026-12-18T06:12:28.395908+00:00",
+    "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–30 days",
     "classification": "economic-strain-screening-not-recession-currency-or-market-forecast",
     "coverage": "5/5",
-    "confidence": "HIGH",
-    "source_notes": []
+    "confidence": "MEDIUM",
+    "source_notes": [
+      "narrative_strain: retained (HTTPError)"
+    ]
   },
   "warning": {
     "score": 8.2,
@@ -26,7 +28,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 134,
+      "coverage": 133,
       "latest_date": "2026-12-17",
       "latest_value": 51.2131,
       "change_5d_pct": 0.41,
@@ -42,7 +44,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-17T22:39:06.937166+00:00"
+      "source_collected_at": "2026-12-18T06:12:28.395908+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -51,7 +53,7 @@
       "weight": 0.25,
       "available": true,
       "retained": false,
-      "coverage": 131,
+      "coverage": 130,
       "latest_date": "2026-12-15",
       "latest_value": 4263.4,
       "change_5d_pct": -17.45,
@@ -65,7 +67,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-17T22:39:06.937166+00:00"
+      "source_collected_at": "2026-12-18T06:12:28.395908+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +91,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-17T22:39:06.937166+00:00"
+      "source_collected_at": "2026-12-18T06:12:28.395908+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,7 +115,7 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-17T22:39:06.937166+00:00"
+      "source_collected_at": "2026-12-18T06:12:28.395908+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
@@ -121,7 +123,7 @@
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 158,
       "matched": 31,
       "weighted_density": 0.199,
@@ -250,15 +252,11 @@
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-17T22:39:06.937166+00:00"
+      "source_collected_at": "2026-12-17T22:39:06.937166+00:00",
+      "retained_reason": "HTTPError"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-14T07:19:37.955492+00:00",
-      "score": 15.0,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-14T18:38:12.028965+00:00",
       "score": 15.2,
@@ -551,6 +549,11 @@
     },
     {
       "generated": "2026-12-17T22:39:06.937166+00:00",
+      "score": 8.2,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-18T06:12:28.395908+00:00",
       "score": 8.2,
       "status": "BASELINE"
     }
