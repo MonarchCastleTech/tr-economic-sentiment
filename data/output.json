@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-19T17:30:14.961705+00:00",
+    "generated": "2026-12-19T21:52:22.840735+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -15,11 +15,11 @@
     ]
   },
   "warning": {
-    "score": 8.6,
-    "raw_score": 8.6,
+    "score": 8.8,
+    "raw_score": 8.8,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 8.6/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 8.8/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -46,7 +46,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-19T17:30:14.961705+00:00"
+      "source_collected_at": "2026-12-19T21:52:22.840735+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -124,14 +124,14 @@
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 7.5,
+      "score": 9.5,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 162,
-      "matched": 32,
-      "weighted_density": 0.186,
+      "coverage": 161,
+      "matched": 34,
+      "weighted_density": 0.204,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -144,6 +144,16 @@
             "işsizlik"
           ],
           "weight": 3.5
+        },
+        {
+          "title": "Fon krizi HSBC’nin Türkiye hesabını değiştirdi: Dolar 62 liraya çıkacak - TR724",
+          "source": "TR724",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeXQ5QmFobVNibGQ0QXlFQ0pnc2p1eVY2aXBFVHBJcXh2czFFT2taY3NFSVk5ZTVSWExHOHdNUW9zcDZadHNmNlpkUHlMVkw3aFp1dmo2MjZRM09DSzFHZGRMdEdIM2RYUVl0U2RWQm90aC1BLWQzWmxham0wSkd3Tk5RVldmZTVTUk5xbEpDVGFIVWdoUzZZ?oc=5",
+          "published": "2026-12-17T13:19:18+00:00",
+          "terms": [
+            "kriz"
+          ],
+          "weight": 2.0
         },
         {
           "title": "Made in EU Krizi! Türkiye’nin İhracatı ve Sanayisi Nasıl Etkilenecek? | Ekonomi Masası | 17 Aralık - Ekonomim",
@@ -246,27 +256,12 @@
             "enflasyon"
           ],
           "weight": 0.8
-        },
-        {
-          "title": "Merkez Bankası'ndan 2027 enflasyon ve faiz açıklaması - Gazete Arena",
-          "source": "Gazete Arena",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGZha0VIamExMm40cWwyOFZqWjl0Y3NHZ3UtWHZDSllZLThpWXE2YkhTcUF3aU1OZk9fYmJ0alB3bFJRSHF0c1RpUmR0RURfelo2cWJmSzdLMjFsSDlfczFqTnN3ZGIyTjl5WjBhWnNHV3RscFh4aHEtbHplRHZINDcydE5QaWc?oc=5",
-          "published": "2026-12-18T21:00:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-19T17:30:14.961705+00:00"
+      "source_collected_at": "2026-12-19T21:52:22.840735+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-16T22:43:15.649422+00:00",
-      "score": 18.9,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-17T08:47:41.937547+00:00",
       "score": 30.7,
@@ -560,6 +555,11 @@
     {
       "generated": "2026-12-19T17:30:14.961705+00:00",
       "score": 8.6,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-19T21:52:22.840735+00:00",
+      "score": 8.8,
       "status": "BASELINE"
     }
   ],
