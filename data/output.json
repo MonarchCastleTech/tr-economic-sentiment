@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-19T12:55:56.753368+00:00",
+    "generated": "2026-12-19T17:30:14.961705+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -15,11 +15,11 @@
     ]
   },
   "warning": {
-    "score": 8.7,
-    "raw_score": 8.7,
+    "score": 8.6,
+    "raw_score": 8.6,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 8.7/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 8.6/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -46,7 +46,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-19T12:55:56.753368+00:00"
+      "source_collected_at": "2026-12-19T17:30:14.961705+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -124,14 +124,14 @@
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 8.1,
+      "score": 7.5,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 161,
-      "matched": 33,
-      "weighted_density": 0.191,
+      "coverage": 162,
+      "matched": 32,
+      "weighted_density": 0.186,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -178,10 +178,10 @@
           "weight": 1.4
         },
         {
-          "title": "Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar - Cumhuriyet",
-          "source": "Cumhuriyet",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZjJPRTJrWkZGeFdyRGd6Q3ZpTjVBc19vQkttUDhham1VcXFCUjA4SV9LcW10Ylo3aWtmNG9KS0x0bDBvY2NnMjUxenhndFNyUVZiMEhhYVN6LXJjNW9TY1AtNW5SNWhSUGp3ZExQdUFwM1RNYXJ4eEZyakVBNDhjLTBEdVMwUV9mbVlDUVNwSHdQc3pWRnk5ZWtwNjlVUl9qV21oUm9qYUlvSk52dkVSa2U4ZnJPeGlBLUdNU0F0MTExdEh4eVNLbFZQd3hLTC15ck9LSl9aTTI?oc=5",
-          "published": "2026-12-19T12:19:00+00:00",
+          "title": "Merkez Bankası 2027 planını açıkladı: Faiz, kur, enflasyon ve kredilerde yeni dönem - Haber Sunum",
+          "source": "Haber Sunum",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQkZKOEFuYWxLOU8tNjljR2RPQ3I5ZnVLNGJ0b2hucGs5cUhfSnE3RkNXclo3bmR2ZmlTZ3NWUGI4a1h4VTE3TjZERU8tNlhrSnlxcWhiUkFkTXNlLXAzbmRTREtYNDBROTNLRXg1UmszV1RCX1RjRy13WXZsQzJQVWpWVXdKUlgxRFVESGlGNGN2NkQ1M1VyXzBPZlJDYnhGREJJWmJ4M19jS0EwU2FWNGRwUDY?oc=5",
+          "published": "2026-12-19T11:00:05+00:00",
           "terms": [
             "enflasyon"
           ],
@@ -192,6 +192,16 @@
           "source": "Elips Haber",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnY2N094UDE1YjRocWhaLWpLOHdmeUVOZ0l3b2RnYjNzTFVRd0d1VExuUDZHd05tLW1VWTJHTld4MG8wdHpsTlJxMW9zWkY0aktJTXl5V1ctMGNScHBFbUYzcm9NR0xrbVlPY3lFVXR6RkZfZ2pkOUFUZjhTUW5FX1NLUzhGYVlEckE1ZDhGbXc2aGNtWE04MmFHaG1uWDhuQ2c4RjlQS2VXQTA?oc=5",
           "published": "2026-12-19T10:54:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar - Cumhuriyet",
+          "source": "Cumhuriyet",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZjJPRTJrWkZGeFdyRGd6Q3ZpTjVBc19vQkttUDhham1VcXFCUjA4SV9LcW10Ylo3aWtmNG9KS0x0bDBvY2NnMjUxenhndFNyUVZiMEhhYVN6LXJjNW9TY1AtNW5SNWhSUGp3ZExQdUFwM1RNYXJ4eEZyakVBNDhjLTBEdVMwUV9mbVlDUVNwSHdQc3pWRnk5ZWtwNjlVUl9qV21oUm9qYUlvSk52dkVSa2U4ZnJPeGlBLUdNU0F0MTExdEh4eVNLbFZQd3hLTC15ck9LSl9aTTI?oc=5",
+          "published": "2026-12-19T10:44:00+00:00",
           "terms": [
             "enflasyon"
           ],
@@ -246,27 +256,12 @@
             "enflasyon"
           ],
           "weight": 0.8
-        },
-        {
-          "title": "Merkez Bankası 2027 para politikası takvimini duyurdu: Faiz, enflasyon ve dövizde yeni dönem - Haber Expres",
-          "source": "Haber Expres",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3pXOXhrQTZwSm43LUxPUjVmR0hQN05jdTM0LWhjaG9TNHNia3hVdTFURE1qeUo2cEVVckFLNjl6ZWtOdDZlYTJKN21WSWNZMGdWRFEycWFsNzZ2SFR5Ukc5SGExRHh6blJySnZwSVlFN01xSi1VbjV4Z2hKdkwxcnQxTGJlRTZkYXQ5cUlMdUJ0MjB1TFV6dWQtUnBfcG4wNk8xa3dXTF9SVUNueDFYWUVKNHZBZHR6MTFpdkZn?oc=5",
-          "published": "2026-12-18T18:36:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-19T12:55:56.753368+00:00"
+      "source_collected_at": "2026-12-19T17:30:14.961705+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-16T07:38:12.538632+00:00",
-      "score": 14.6,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-16T22:43:15.649422+00:00",
       "score": 18.9,
@@ -560,6 +555,11 @@
     {
       "generated": "2026-12-19T12:55:56.753368+00:00",
       "score": 8.7,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-19T17:30:14.961705+00:00",
+      "score": 8.6,
       "status": "BASELINE"
     }
   ],
