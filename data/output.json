@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-19T05:54:44.229424+00:00",
+    "generated": "2026-12-19T12:55:56.753368+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -15,11 +15,11 @@
     ]
   },
   "warning": {
-    "score": 8.4,
-    "raw_score": 8.4,
+    "score": 8.7,
+    "raw_score": 8.7,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 8.4/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 8.7/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -46,7 +46,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-19T05:54:44.229424+00:00"
+      "source_collected_at": "2026-12-19T12:55:56.753368+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -124,14 +124,14 @@
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 5.6,
+      "score": 8.1,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 163,
-      "matched": 29,
-      "weighted_density": 0.169,
+      "coverage": 161,
+      "matched": 33,
+      "weighted_density": 0.191,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -178,10 +178,60 @@
           "weight": 1.4
         },
         {
+          "title": "Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar - Cumhuriyet",
+          "source": "Cumhuriyet",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZjJPRTJrWkZGeFdyRGd6Q3ZpTjVBc19vQkttUDhham1VcXFCUjA4SV9LcW10Ylo3aWtmNG9KS0x0bDBvY2NnMjUxenhndFNyUVZiMEhhYVN6LXJjNW9TY1AtNW5SNWhSUGp3ZExQdUFwM1RNYXJ4eEZyakVBNDhjLTBEdVMwUV9mbVlDUVNwSHdQc3pWRnk5ZWtwNjlVUl9qV21oUm9qYUlvSk52dkVSa2U4ZnJPeGlBLUdNU0F0MTExdEh4eVNLbFZQd3hLTC15ck9LSl9aTTI?oc=5",
+          "published": "2026-12-19T12:19:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Merkez Bankası 2027 planını açıkladı: Faiz, kur, enflasyon ve kredilerde yeni dönem - Elips Haber",
+          "source": "Elips Haber",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnY2N094UDE1YjRocWhaLWpLOHdmeUVOZ0l3b2RnYjNzTFVRd0d1VExuUDZHd05tLW1VWTJHTld4MG8wdHpsTlJxMW9zWkY0aktJTXl5V1ctMGNScHBFbUYzcm9NR0xrbVlPY3lFVXR6RkZfZ2pkOUFUZjhTUW5FX1NLUzhGYVlEckE1ZDhGbXc2aGNtWE04MmFHaG1uWDhuQ2c4RjlQS2VXQTA?oc=5",
+          "published": "2026-12-19T10:54:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Merkez Bankası 2027 yol haritasını açıkladı: Faiz ve enflasyon mesajı - Düzce TV",
+          "source": "Düzce TV",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd0FrdS0tUGdIZlFhTENkSWJJbnQzWmptMWduQWhTaUg3LUFndzNYVXVaWVdkaU9LR2p5WmNoWkR2Q0pnZDBETDVYR2wxLTBDY3ItSXpxdWE1WkNTdDFfV2duSkY1R0I3QUhQdzFJNTVkRG9OQ3lmaEtnSVdheDV2djh3bk91dzRxXzlUVUdnelpVeVRvOG4zNGh0ekdQUFNsWk5ZWWlmZUIzVHRZWk1hbTZHZw?oc=5",
+          "published": "2026-12-19T09:03:56+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
           "title": "Fitch Türkiye ekonomi tahminleri 2026-2028: Dolar kaç TL, enflasyon ve faiz ne olacak? - Milli Gazete",
           "source": "Milli Gazete",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUEZrYUthaFVJZUlwQm11ZzQxTFJYM0t5cnhuZDVkX3laU1RfREVIVTcyUDhTWjNBNGNHYXZVTDhlc1ZIcFpFcERmN2tqQlotNUt4M3d1VHpyMWNkSUVBbkJJaVo1ejdOenpiWUVYVUhCRFBTMlJuOWlkdC1SM0dGMi1hcFlUdXZlTUJ6dzBOUHkxVXFmVHBxN0hHbFZ2ZUx0WF96cUFvTFdBdnFoQlhxWTdLTXE?oc=5",
-          "published": "2026-12-18T23:43:04+00:00",
+          "published": "2026-12-19T07:47:56+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Merkez Bankası 2027 yol haritasını açıkladı: Faiz ve enflasyon kararlarında yeni dönem mesajı - TRHaber",
+          "source": "TRHaber",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVnVwVnlNUENzOXlJQ1J5b0p4REcwekVVYThzWkxhQU13eFRpWFFkM1FCVWF1OXVUQ0NlRGpKd1B0RkdGb0VTaEJSZUFISzBUbk9jRTFmalBjUzdPUFRQdE4tbHNhZG1HQkI3S1B0MnpEU3NTbzNsZERibTBJRkY2T05lZC01Z2lQQzVhY0RWbW5DSm1PZ1R1OFpiMXJHNWpDeDVaczVOSXB2MEEyWV8zWkFUcHkwSnYtM2dDeWZFeTlVTm5weFE2ZXZBX09NRE92NHRENGlxMDc?oc=5",
+          "published": "2026-12-19T07:30:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "TCMB eski Başekonomisti Kara: Asgari ücret yüzde 30 artabilir, 2027 enflasyonu yüzde 25 - Samanyolu Haber",
+          "source": "Samanyolu Haber",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYzZZSzNIVUY2QzZxYkdoMXJRQXRoNDJJYXRJZDZrRWJ1enNhVGFfcF9iS25za1pxZWNPUDd1c2V6S3AwUV92UkpSSDFpZzAyeE5rWHRrUUoxbEFJTk42eFgxYXdKYmRJOVZpOE9zb2ZTR0tXVGVHWV94WEw0S2Yybm9jUVp2TnEta0NGSlBLSk8zbmMyOFo0TVJWR00zc1N3SFRTZ09TSk1vQzQyMkpOSk9mblJOZlJwQW9mRWJHbDdTQQ?oc=5",
+          "published": "2026-12-19T05:24:47+00:00",
           "terms": [
             "enflasyon"
           ],
@@ -206,67 +256,12 @@
             "enflasyon"
           ],
           "weight": 0.8
-        },
-        {
-          "title": "Merkez Bankası 2027 yol haritasını açıkladı! İşte faiz, enflasyon ve döviz politikası | gdh dijital - Howl.link",
-          "source": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3UzJDNjNZSTItT3hpb2xJUWlFc3BEOFJzMjJKSG1yVG8zczdLdVJqX2J3NnM5YTRLbjhJ?oc=5",
-          "published": "2026-12-18T18:16:48+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Merkez Bankası 2027 planını açıkladı! Faiz, enflasyon ve döviz için verilen mesaj dikkat çekti - TGRT Haber",
-          "source": "TGRT Haber",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlZDamQ2WXM2cVRNMEZIT0VVRVpqakkyMmJ4a2NMblR0Ymp1LVI4VDhnc1ljd1pTTXlJSWxOY1VQNkJ1ZXdiT0JZa3FpLUd6d0lRczJVOExTTzYxYk5GcF9lRTRQTVB2ejZLTVJpelVGY2o2dExsX1FLOVlrdWx2UVZQT1otcUNqZEIzYnEtR2ZoeTF2ak00ZVIzeVlmYU1FNlV1aFRJUGF6dG44UWxhT1VjMjJ0c2ZLVkp2d19KQ3l5VHc?oc=5",
-          "published": "2026-12-18T17:56:16+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Merkez Bankası 2027'nin yol haritasını açıkladı! İşte faiz, döviz ve enflasyon hedefleri - Haberler",
-          "source": "Haberler",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWDJKbGFLWTdmbjBhTExqdm1vOXlOZ3hJd0ptd1Q5dU1MQmVrazdxTUhNM2hwZ0NSOEJDX3VTdFZtcHZvM3oxVnRDdmluVzVubWdtazhya0hwMGJRbTJXeHUwUVJ3SzVzLTVSZ2FQRE9mTVB1UDQ2djVqNkJtV3lkZ1B2cUNsVzNtNEVocE8zNHVfVUZYSElVcWhn0gGTAUFVX3lxTE5zRlNPdGVRd1h1RTNUWThTUnNjRURESW9PLUVYWjdDNjRRX0pRUXFnTmFlNHlvS1k0VlJkeHJkdlVkMTVjbm8zUllvTWRHck9QakdmOTZsc1NnN1hFNXlTc0g4dnpHTnQtU0lzbE9WVWVldjBQeUZHOEZSRFk4VldlQkJZT3lwaFE0V2VVVEh0enVhaw?oc=5",
-          "published": "2026-12-18T17:34:15+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Merkez Bankası 2027 planını açıkladı: Faiz, enflasyon ve döviz mesajı dikkat çekti - Finans haberlerinin doğru adresi - Mynet Finans Haber - Mynet Finans",
-          "source": "Mynet Finans",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTVKQk5QbGxTYkRnUXBiaWJ1UmJySWl3czRxTTRqcWxac3VxNV83SjNlRmNBZThnUl9XU185UzItRUFuVUZCTWw4V1RuYjJxQnEzMjFIVjRVX3dBaGtLUkdGMHo4Z2h6MmNzU1B6bERjUmk0bGhNQzdQOHNrakdpRGthRGJRdmV2MXh5Y0RtTnhIcTNIS2lNT09HeTJIMkZCR2ZTSTdQeUM5c1ppdnFheS1NQ2txZHdWLWRjVTRnWHU4cW42TEViTVhzczlHd9IBvAFBVV95cUxNaTdOWkJ1RUJCN014czNNZU5EdTBlbWVLWHotamdLcnQ3TVp0elNTeFVhdFU0TFZkLUp6Yk5DRF9lQmFYTTFJVm9ZYkVfV1NwdG1rTFh2MGsxcEthMXdwZjZiRnVwRDAxcWdGSExuQ2lWVXBzRVcwbXpZeVo2QWFhUF9zeXpycy1va3lObEVRTnVJU1Iwa0NNLUlsRnNYblluQlhvazhIWFRscmVOU2JHam5Dd19TRDFjaWt1Yw?oc=5",
-          "published": "2026-12-18T17:25:57+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "TCMB'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, PPK 8 kez toplanacak - CNBC-e",
-          "source": "CNBC-e",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTNLY2szYTZwcjgtbGdpc3BQaVplMVNEZVIxdHRnRFE1eXRLZUxPakJxUDRFUkVVUE9LUTY0SnFOWkxZS1M2YVY5b3RPaUozeUV5bnZvRWJaQk9WamlfODNLb3pralNURnFsWm5zVlF4Y1hoWHlMbV9PREFqVjhKSERlTkpLbGdKdWdzU2lPMFduaklObV83SFkwZVJQbDkwNEtIcDFxdXRHUzZrZ3hNUDByamxwSnc?oc=5",
-          "published": "2026-12-18T16:10:18+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-19T05:54:44.229424+00:00"
+      "source_collected_at": "2026-12-19T12:55:56.753368+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-15T19:14:05.229729+00:00",
-      "score": 15.1,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-16T07:38:12.538632+00:00",
       "score": 14.6,
@@ -560,6 +555,11 @@
     {
       "generated": "2026-12-19T05:54:44.229424+00:00",
       "score": 8.4,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-19T12:55:56.753368+00:00",
+      "score": 8.7,
       "status": "BASELINE"
     }
   ],
