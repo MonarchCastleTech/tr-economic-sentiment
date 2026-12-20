@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-20T05:53:28.347723+00:00",
+    "generated": "2026-12-20T13:01:11.645642+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,7 +11,8 @@
     "source_notes": [
       "imported_energy: retained (HTTPError)",
       "reserve_buffer: retained (HTTPError)",
-      "consumer_confidence: retained (HTTPError)"
+      "consumer_confidence: retained (HTTPError)",
+      "narrative_strain: retained (HTTPError)"
     ]
   },
   "warning": {
@@ -46,7 +47,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-20T05:53:28.347723+00:00"
+      "source_collected_at": "2026-12-20T13:01:11.645642+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -128,7 +129,7 @@
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 161,
       "matched": 32,
       "weighted_density": 0.198,
@@ -259,15 +260,11 @@
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-20T05:53:28.347723+00:00"
+      "source_collected_at": "2026-12-20T05:53:28.347723+00:00",
+      "retained_reason": "HTTPError"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-17T21:29:26.199451+00:00",
-      "score": 31.5,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-18T08:11:46.445161+00:00",
       "score": 32.4,
@@ -560,6 +557,11 @@
     },
     {
       "generated": "2026-12-20T05:53:28.347723+00:00",
+      "score": 8.8,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-20T13:01:11.645642+00:00",
       "score": 8.8,
       "status": "BASELINE"
     }
