@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-20T13:01:11.645642+00:00",
+    "generated": "2026-12-20T22:07:09.300508+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,8 +11,7 @@
     "source_notes": [
       "imported_energy: retained (HTTPError)",
       "reserve_buffer: retained (HTTPError)",
-      "consumer_confidence: retained (HTTPError)",
-      "narrative_strain: retained (HTTPError)"
+      "consumer_confidence: retained (HTTPError)"
     ]
   },
   "warning": {
@@ -47,7 +46,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-20T13:01:11.645642+00:00"
+      "source_collected_at": "2026-12-20T22:07:09.300508+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -125,14 +124,14 @@
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 8.9,
+      "score": 9.4,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
-      "retained": true,
-      "coverage": 161,
-      "matched": 32,
-      "weighted_density": 0.198,
+      "retained": false,
+      "coverage": 165,
+      "matched": 35,
+      "weighted_density": 0.202,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -147,10 +146,10 @@
           "weight": 3.5
         },
         {
-          "title": "Fon krizi HSBC’nin Türkiye hesabını değiştirdi: Dolar 62 liraya çıkacak - TR724",
-          "source": "TR724",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeXQ5QmFobVNibGQ0QXlFQ0pnc2p1eVY2aXBFVHBJcXh2czFFT2taY3NFSVk5ZTVSWExHOHdNUW9zcDZadHNmNlpkUHlMVkw3aFp1dmo2MjZRM09DSzFHZGRMdEdIM2RYUVl0U2RWQm90aC1BLWQzWmxham0wSkd3Tk5RVldmZTVTUk5xbEpDVGFIVWdoUzZZ?oc=5",
-          "published": "2026-12-17T13:19:18+00:00",
+          "title": "Fon krizine karşı 20 maddelik reçete | Türkiye Ekonomisi Haberleri - Yeni Şafak",
+          "source": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2g0Q3ZiU0lsM2N4aUJXcXBkMnczUmREbmNFREhndW4yMUxQUC05anVFUXN6NDJrbzd2QjFmanluWHc5ZWRBRS1rVEcxX3B3b0tjTUFzcWIzQ19TVzVWZ3M4VW56MDNyMThuaGJhQk9mdHRHbmxpRlZ5azVtaVFKaGNKc3I?oc=5",
+          "published": "2026-12-20T01:00:00+00:00",
           "terms": [
             "kriz"
           ],
@@ -189,21 +188,20 @@
           "weight": 1.4
         },
         {
-          "title": "Asgari ücrette ikinci toplantı öncesi yeni tahmin: Enflasyona göre iki zam hesabı masada - Cumhuriyet",
-          "source": "Cumhuriyet",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2NxRkppR0prTTdubEJrRVNsaHdHaklScDlXUk9PQU8yTFdyUXNtek5VaHBoeVZtZjdCVk02Smp4cFdveUFDeTZqdE9PNDdLMDZRSVVuYVBaTnpTekg3WVU0OGc4TG5seFg3eFJVck94S0JRd2I0TzRjSWxqdXVhdEV5VXBONWcwU2VrWkhEaF91NnFqLXplR2lLSUZ1a3hrT2dzNzhpWkNJQW5JU2NMNk90dUlwMzM2Z1IzSm53ZWIyV1FYMXZsN0Nkb09yQQ?oc=5",
-          "published": "2026-12-14T09:11:00+00:00",
-          "terms": [
-            "zam",
-            "enflasyon"
-          ],
-          "weight": 1.4
-        },
-        {
           "title": "Fitch Türkiye ekonomi tahminleri 2026-2028: Dolar kaç TL, enflasyon ve faiz ne olacak? - Milli Gazete",
           "source": "Milli Gazete",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUEZrYUthaFVJZUlwQm11ZzQxTFJYM0t5cnhuZDVkX3laU1RfREVIVTcyUDhTWjNBNGNHYXZVTDhlc1ZIcFpFcERmN2tqQlotNUt4M3d1VHpyMWNkSUVBbkJJaVo1ejdOenpiWUVYVUhCRFBTMlJuOWlkdC1SM0dGMi1hcFlUdXZlTUJ6dzBOUHkxVXFmVHBxN0hHbFZ2ZUx0WF96cUFvTFdBdnFoQlhxWTdLTXE?oc=5",
-          "published": "2026-12-20T02:07:49+00:00",
+          "published": "2026-12-20T18:43:17+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Merkez Bankası 2027 yol haritasını açıkladı: Enflasyon hedefi değişmedi - anaakim.com",
+          "source": "anaakim.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0Jjb3huN3hqNDNIcGdMdVZOWFozT3ZoVkx4SmFuemE3V2lBWk5GQjhhZm5xemF2N2ZlcGpJUDdUWlktOHhzdE9JZ20yb2c2dy1nczdmbUx6SmVEQ0RwTDh0SFNZbmZiOWhkQ2JSTzJ2cF9OQnlNRll5QWlRTjI4T19WWDkxUTFUU0tYWGVOSVc2djlfaWRrQUpYUmFIaXRTX01SddIBqgFBVV95cUxOTlF1eVd2UlB1S3lHZFctVFdmWGlxczB0MzY3a2NOVFBQVmFXdHRQdlhyRzhmaXM3cGllOGp2UUZjUXNLT2RjenhTRzU4a0UyRnZOUHVDUE9zVFBDRGVZaFYzUkd3QVZxLUtzZjA2TVFXRU5YeXNNbElxc0xIRkdDQWF3RFZjSlU0OEpoNDRCdGFjU3BwVXhzZE9GQTdyRXhTdm1JeVRuTy11Zw?oc=5",
+          "published": "2026-12-20T10:07:31+00:00",
           "terms": [
             "enflasyon"
           ],
@@ -260,16 +258,10 @@
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-20T05:53:28.347723+00:00",
-      "retained_reason": "HTTPError"
+      "source_collected_at": "2026-12-20T22:07:09.300508+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-18T08:11:46.445161+00:00",
-      "score": 32.4,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-18T21:04:49.093153+00:00",
       "score": 29.5,
@@ -562,6 +554,11 @@
     },
     {
       "generated": "2026-12-20T13:01:11.645642+00:00",
+      "score": 8.8,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-20T22:07:09.300508+00:00",
       "score": 8.8,
       "status": "BASELINE"
     }
