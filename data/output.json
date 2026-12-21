@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-20T22:07:09.300508+00:00",
+    "generated": "2026-12-21T06:50:53.546983+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -15,11 +15,11 @@
     ]
   },
   "warning": {
-    "score": 8.8,
-    "raw_score": 8.8,
+    "score": 8.9,
+    "raw_score": 8.9,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 8.8/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 8.9/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -46,7 +46,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-20T22:07:09.300508+00:00"
+      "source_collected_at": "2026-12-21T06:50:53.546983+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -124,14 +124,14 @@
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 9.4,
+      "score": 10.5,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 165,
+      "coverage": 166,
       "matched": 35,
-      "weighted_density": 0.202,
+      "weighted_density": 0.212,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -150,6 +150,16 @@
           "source": "Yeni Şafak",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2g0Q3ZiU0lsM2N4aUJXcXBkMnczUmREbmNFREhndW4yMUxQUC05anVFUXN6NDJrbzd2QjFmanluWHc5ZWRBRS1rVEcxX3B3b0tjTUFzcWIzQ19TVzVWZ3M4VW56MDNyMThuaGJhQk9mdHRHbmxpRlZ5azVtaVFKaGNKc3I?oc=5",
           "published": "2026-12-20T01:00:00+00:00",
+          "terms": [
+            "kriz"
+          ],
+          "weight": 2.0
+        },
+        {
+          "title": "Fon krizi HSBC’nin Türkiye hesabını değiştirdi: Dolar 62 liraya çıkacak - TR724",
+          "source": "TR724",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeXQ5QmFobVNibGQ0QXlFQ0pnc2p1eVY2aXBFVHBJcXh2czFFT2taY3NFSVk5ZTVSWExHOHdNUW9zcDZadHNmNlpkUHlMVkw3aFp1dmo2MjZRM09DSzFHZGRMdEdIM2RYUVl0U2RWQm90aC1BLWQzWmxham0wSkd3Tk5RVldmZTVTUk5xbEpDVGFIVWdoUzZZ?oc=5",
+          "published": "2026-12-17T13:19:18+00:00",
           "terms": [
             "kriz"
           ],
@@ -181,6 +191,17 @@
           "source": "Mepa News",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2Q5OHJDSXdaS2Jab1RZMmtpclNTdzRPM194ZUdwT2xzZXdjTFRqdmVQTE91OHlSbVU1OGNWaXY4R3FKdWNYbHNUQ0hBTTE0cV9UaEJrcm1Ibk9sdmhGVmpUZ0hMUkRvTVk2OW5tSFFhYndvMG5KWklBYXNVcF91Vnp5ZG0xeHZXOUpRbzlsNC1yaU1rY0drWW1UQXZSd2VrMXRCQ3Zmd3N4Z9IBugFBVV95cUxOUjFaZjZFX2J6QlBPNXpoTzgwbUxwRUl6UlZYT0cxUHMxZE1ub3daRXdSZXg1WmFxNWw2MUZxeXgxUVh4ako2OUlhYkZIU2FyRjZxUDJEcU52ajh6c0N1U1M5N3BhNzkySFZhSzdZYVQxakt4QzBoU3I2RHljLWFfZENyNzhLdkdGbzd4VlQ3QWpQRmEtQml4VlBXUEM3TWUwMi0zOWNENUJtYzdreGplWV9SZlZrbWRZaGc?oc=5",
           "published": "2026-12-18T12:07:00+00:00",
+          "terms": [
+            "zam",
+            "enflasyon"
+          ],
+          "weight": 1.4
+        },
+        {
+          "title": "Asgari ücrette ikinci toplantı öncesi yeni tahmin: Enflasyona göre iki zam hesabı masada - Cumhuriyet",
+          "source": "Cumhuriyet",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2NxRkppR0prTTdubEJrRVNsaHdHaklScDlXUk9PQU8yTFdyUXNtek5VaHBoeVZtZjdCVk02Smp4cFdveUFDeTZqdE9PNDdLMDZRSVVuYVBaTnpTekg3WVU0OGc4TG5seFg3eFJVck94S0JRd2I0TzRjSWxqdXVhdEV5VXBONWcwU2VrWkhEaF91NnFqLXplR2lLSUZ1a3hrT2dzNzhpWkNJQW5JU2NMNk90dUlwMzM2Z1IzSm53ZWIyV1FYMXZsN0Nkb09yQQ?oc=5",
+          "published": "2026-12-14T09:11:00+00:00",
           "terms": [
             "zam",
             "enflasyon"
@@ -236,37 +257,12 @@
             "enflasyon"
           ],
           "weight": 0.8
-        },
-        {
-          "title": "Merkez Bankası 2027 yol haritasını açıkladı: Faiz ve enflasyon mesajı - Düzce TV",
-          "source": "Düzce TV",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd0FrdS0tUGdIZlFhTENkSWJJbnQzWmptMWduQWhTaUg3LUFndzNYVXVaWVdkaU9LR2p5WmNoWkR2Q0pnZDBETDVYR2wxLTBDY3ItSXpxdWE1WkNTdDFfV2duSkY1R0I3QUhQdzFJNTVkRG9OQ3lmaEtnSVdheDV2djh3bk91dzRxXzlUVUdnelpVeVRvOG4zNGh0ekdQUFNsWk5ZWWlmZUIzVHRZWk1hbTZHZw?oc=5",
-          "published": "2026-12-19T09:03:56+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Merkez Bankası 2027 yol haritasını açıkladı: Faiz ve enflasyon kararlarında yeni dönem mesajı - TRHaber",
-          "source": "TRHaber",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVnVwVnlNUENzOXlJQ1J5b0p4REcwekVVYThzWkxhQU13eFRpWFFkM1FCVWF1OXVUQ0NlRGpKd1B0RkdGb0VTaEJSZUFISzBUbk9jRTFmalBjUzdPUFRQdE4tbHNhZG1HQkI3S1B0MnpEU3NTbzNsZERibTBJRkY2T05lZC01Z2lQQzVhY0RWbW5DSm1PZ1R1OFpiMXJHNWpDeDVaczVOSXB2MEEyWV8zWkFUcHkwSnYtM2dDeWZFeTlVTm5weFE2ZXZBX09NRE92NHRENGlxMDc?oc=5",
-          "published": "2026-12-19T07:30:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-20T22:07:09.300508+00:00"
+      "source_collected_at": "2026-12-21T06:50:53.546983+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-18T21:04:49.093153+00:00",
-      "score": 29.5,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-19T08:22:25.433076+00:00",
       "score": 29.5,
@@ -560,6 +556,11 @@
     {
       "generated": "2026-12-20T22:07:09.300508+00:00",
       "score": 8.8,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-21T06:50:53.546983+00:00",
+      "score": 8.9,
       "status": "BASELINE"
     }
   ],
