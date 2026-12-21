@@ -1,126 +1,89 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-21T06:50:53.546983+00:00",
+    "generated": "2026-12-21T16:36:38.589600+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–30 days",
     "classification": "economic-strain-screening-not-recession-currency-or-market-forecast",
-    "coverage": "5/5",
-    "confidence": "MEDIUM",
+    "coverage": "2/5",
+    "confidence": "LOW",
     "source_notes": [
-      "imported_energy: retained (HTTPError)",
-      "reserve_buffer: retained (HTTPError)",
-      "consumer_confidence: retained (HTTPError)"
+      "imported_energy: unavailable (HTTPError)",
+      "reserve_buffer: unavailable (HTTPError)",
+      "consumer_confidence: unavailable (HTTPError)",
+      "narrative_strain: retained (HTTPError)"
     ]
   },
   "warning": {
-    "score": 8.9,
-    "raw_score": 8.9,
+    "score": 9.0,
+    "raw_score": 9.0,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 8.9/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 9.0/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
     "lira_dislocation": {
       "key": "lira_dislocation",
-      "score": 2.7,
+      "score": 8.5,
       "status": "BASELINE",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 132,
-      "latest_date": "2026-12-18",
-      "latest_value": 51.2318,
-      "change_5d_pct": 0.42,
-      "return_z": 0.24,
-      "volatility_20d": 0.07,
-      "volatility_z": 0.69,
+      "coverage": 133,
+      "latest_date": "2026-12-21",
+      "latest_value": 51.3481,
+      "change_5d_pct": 0.41,
+      "return_z": -0.18,
+      "volatility_20d": 0.08,
+      "volatility_z": 1.11,
       "method": "65% one-week TRY depreciation anomaly + 35% 20-session volatility anomaly.",
       "evidence": [
         {
           "label": "USD/TRY reference rate",
-          "value": 51.2318,
-          "date": "2026-12-18",
+          "value": 51.3481,
+          "date": "2026-12-21",
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-21T06:50:53.546983+00:00"
+      "source_collected_at": "2026-12-21T16:36:38.589600+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
-      "score": 0,
-      "status": "BASELINE",
+      "score": null,
+      "status": "UNAVAILABLE",
       "weight": 0.25,
-      "available": true,
-      "retained": true,
-      "coverage": 130,
-      "latest_date": "2026-12-15",
-      "latest_value": 4263.4,
-      "change_5d_pct": -17.45,
-      "return_z": -1.95,
-      "method": "Five-observation robust anomaly in Brent priced in TRY (Brent USD × USD/TRY).",
-      "evidence": [
-        {
-          "label": "Brent in TRY proxy",
-          "value": 4263.4,
-          "date": "2026-12-15",
-          "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-        }
-      ],
-      "source_collected_at": "2026-12-18T13:37:40.772176+00:00",
-      "retained_reason": "HTTPError"
+      "available": false,
+      "retained": false,
+      "coverage": 0,
+      "method": "Source unavailable; excluded and remaining weights renormalized.",
+      "evidence": [],
+      "error": "HTTPError"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
-      "score": 30.0,
-      "status": "WATCH",
+      "score": null,
+      "status": "UNAVAILABLE",
       "weight": 0.2,
-      "available": true,
-      "retained": true,
-      "coverage": 58,
-      "latest_date": "2026-10-01",
-      "latest_value": 56101.79,
-      "change_1m_pct": -4.87,
-      "adverse_3m_pct": 12.1,
-      "change_z": 0.35,
-      "method": "70% adverse monthly reserve-change anomaly + 30% three-month drawdown magnitude.",
-      "evidence": [
-        {
-          "label": "Reserves excluding gold, USD mn",
-          "value": 56101.79,
-          "date": "2026-10-01",
-          "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
-        }
-      ],
-      "source_collected_at": "2026-12-18T13:37:40.772176+00:00",
-      "retained_reason": "HTTPError"
+      "available": false,
+      "retained": false,
+      "coverage": 0,
+      "method": "Source unavailable; excluded and remaining weights renormalized.",
+      "evidence": [],
+      "error": "HTTPError"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
-      "score": 7.2,
-      "status": "BASELINE",
+      "score": null,
+      "status": "UNAVAILABLE",
       "weight": 0.15,
-      "available": true,
-      "retained": true,
-      "coverage": 59,
-      "latest_date": "2026-11-01",
-      "latest_value": 86.8,
-      "change_1m_pct": 2.36,
-      "adverse_3m_pct": 4.41,
-      "change_z": -0.99,
-      "method": "70% adverse monthly confidence-change anomaly + 30% three-month deterioration.",
-      "evidence": [
-        {
-          "label": "OECD consumer confidence",
-          "value": 86.8,
-          "date": "2026-11-01",
-          "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
-        }
-      ],
-      "source_collected_at": "2026-12-18T13:37:40.772176+00:00",
-      "retained_reason": "HTTPError"
+      "available": false,
+      "retained": false,
+      "coverage": 0,
+      "method": "Source unavailable; excluded and remaining weights renormalized.",
+      "evidence": [],
+      "error": "HTTPError"
     },
     "narrative_strain": {
       "key": "narrative_strain",
@@ -128,7 +91,7 @@
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 166,
       "matched": 35,
       "weighted_density": 0.212,
@@ -259,15 +222,11 @@
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-21T06:50:53.546983+00:00"
+      "source_collected_at": "2026-12-21T06:50:53.546983+00:00",
+      "retained_reason": "HTTPError"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-19T08:22:25.433076+00:00",
-      "score": 29.5,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-19T21:09:54.103622+00:00",
       "score": 25.3,
@@ -561,6 +520,11 @@
     {
       "generated": "2026-12-21T06:50:53.546983+00:00",
       "score": 8.9,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-21T16:36:38.589600+00:00",
+      "score": 9.0,
       "status": "BASELINE"
     }
   ],
