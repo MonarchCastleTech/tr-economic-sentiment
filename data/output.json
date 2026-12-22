@@ -1,23 +1,21 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-22T14:47:09.152781+00:00",
-    "mode": "partial",
+    "generated": "2026-12-22T23:39:09.514670+00:00",
+    "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
     "classification": "economic-strain-screening-not-recession-currency-or-market-forecast",
     "coverage": "5/5",
-    "confidence": "MEDIUM",
-    "source_notes": [
-      "narrative_strain: retained (HTTPError)"
-    ]
+    "confidence": "HIGH",
+    "source_notes": []
   },
   "warning": {
-    "score": 13.4,
-    "raw_score": 13.4,
+    "score": 13.3,
+    "raw_score": 13.3,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 13.4/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 13.3/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -44,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-22T14:47:09.152781+00:00"
+      "source_collected_at": "2026-12-22T23:39:09.514670+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -67,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-22T14:47:09.152781+00:00"
+      "source_collected_at": "2026-12-22T23:39:09.514670+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -91,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-22T14:47:09.152781+00:00"
+      "source_collected_at": "2026-12-22T23:39:09.514670+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -115,40 +113,50 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-22T14:47:09.152781+00:00"
+      "source_collected_at": "2026-12-22T23:39:09.514670+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 12.5,
+      "score": 11.1,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
-      "retained": true,
-      "coverage": 153,
+      "retained": false,
+      "coverage": 158,
       "matched": 39,
-      "weighted_density": 0.23,
+      "weighted_density": 0.218,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
-          "title": "Teknolojik dönüşüme kriz eklenince işsizlik kaçınılmaz! / Tarkan Demir - Anadolu Gazetesi",
-          "source": "Anadolu Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMDhtZkdRUUFTNTBGeFYzMnQ4Q2JUX0JjbEhoTC1zel9fN25iakFaOGdjbFdQYlM2eUY5eEdQc1hVVDhlUlY0U1piQk84RGRZX25wUWh6Yi05aXNXVW82c0Y4elVMaUJnRTJKeGJmMERTQzVkdk9hYW5QRkhkYjA5NmlUenlzOXlZVWh2OXJUNmtiWkxJM1pwSlhaZUYycEFt?oc=5",
-          "published": "2026-12-15T06:04:00+00:00",
+          "title": "Dünyaca ünlü markalara üretim yapan Türk devi iflas etti - Özgür Kocaeli",
+          "source": "Özgür Kocaeli",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3F4MjdWcWgzQnB6UG9ORERsN2R0QVl4eW5NRW9qU1Rodk5IdGRQOC10Zl9GMndWRjc4MjNhNUJreXlYc1hEdXg3Qi1QdmlPSXFJejllRDQzV3lmUlBDZk16Y0VwLXUtMWFLRWxuS3VtZ1BxdF9NajkyX1hORUxKMWt0NWFvQkpoaE5vNXJNU0g2SGNuc3J1R0EtdmhDMjNFcTBmT0d30gGrAUFVX3lxTE9GNFBIbE5mck83RHpQelhtUUtjYkJkaDRmdm5SU3V6QUM0Yl9mV2NzTjBsLXNKcWlLT3ptM1pnVWFfajJQLWlUX0JkM2JpbUJJdXFmXzVYYnlyRlRkNVo3bE1MSVNJM0w3eXhZTTR5VEFrVTlLRVF2MzM1Ym8xelJEcHM2eVBaMW9qX2M2NEVGRnBtTUZZbFFJOFhEYktUdnNwMmg0bHVzd3ZSWQ?oc=5",
+          "published": "2026-12-22T13:22:00+00:00",
           "terms": [
-            "kriz",
-            "işsizlik"
+            "iflas"
           ],
-          "weight": 3.5
+          "weight": 2.0
         },
         {
-          "title": "\"Made In EU\" krizi sonrası Türk şirketlerinin yeni korkusu: Hindistan - DW.com",
-          "source": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRXJuNHZEdENKQnhTaDcxclFnUXhETGZxdlZpbjh0WUtkYmNybmYyMHBKZ0gyTmQwemw3NklvbnJwcXBhQ2M1RjR3UVpqcm9fTmIxenBtOGdqQWVMX1JXbkwzY3g1T3k3ZHlGYzVNd1VhWFBjOUhzeEZ1cnE2RWU5Nm5vYkFleGlpODE1adIBjAFBVV95cUxOemVXR0wzT1VMMzFYUVNxMWE0bzMxRlJsQ3hHZlFFM09wa2xHUFpmMWFTMXB5eUNIS3JqdC1BOTJaMGFfeUpjRXF0SWdCM3dMWkJMYVhLdWVtZ2RnZXI1SENIS3pfQTBxbm9OalQ5Ty1temNaOTU5QnRKZnZRdlRYVWc3MDRjbmpXRk00aw?oc=5",
-          "published": "2026-12-21T06:18:16+00:00",
+          "title": "Türkiye'den bağımsızlık hamlesi: Küresel çip krizine yerli kalkan! - Haber 7",
+          "source": "Haber 7",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXRjZkwzQ1RxYjJJcDhCS083d1FVVUdnRURLb0RDRW9ZUmNJVWJYZG1sWUV5VjluNzZuUWZYY2R0OW4wSTBBWnpaa1ZyYUhVem1vem5OdHd6RE5QSDFmblVhMDJpdEVCTUk5VS1ERWRPYlZuN1JCeXpndUkyak1maUozWmtTbHhoNXBNaDNUNDlzUkhoVVRwd1VnUDM3LWlUWUVNODQ3d09oUUtGTVpRQ1B30gG0AUFVX3lxTFBVdmRsQ1hvRzJhNFN3VEtoblY5NmdCZzRYby0wTC1lc3VDZERTc1JFeUFEVzNhV193ZmktQ3ZGOXFCcnJkT2pYcG43YURiUXRQZG5YcGs4SUowR2xzZXlZMmUyWGdUVjQtR3ltSjJGcHY4V3NiQV9lWGxYaF9fbmdnY2tka3l3eG50elJQRUNuZGtTZ2ZzU21janVEc0dPVmkwWUxlMjhLU1JhNXNBMWFVWDh1YQ?oc=5",
+          "published": "2026-12-21T09:37:00+00:00",
           "terms": [
             "kriz"
           ],
           "weight": 2.0
+        },
+        {
+          "title": "2027 enflasyon hedefi yüzde kaç? İlk faiz kararı ne zaman açıklanacak? - Sanayi Gazetesi",
+          "source": "Sanayi Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeC1UVmVhclVPUm0zUXpGTzFIQnRDOHg4TnF4UE1ubDhnQUtvWUpxdF9KVVNrcHhKYUNJdTFId2NhSExnTDZUN3pIQUw2SkZMUkxOcGpuOXhuX2dXUUhJQXI2M1hDbG5sS0FXWkU3WlExenY5Uk03Q0dUSnRBT2Q0WmVHejkwNUFVWWRZV3V5S1Y5Z21qaTdITHo5LXVXN1E3VTRmemluVUZRdW5EUGNLN3RWMA?oc=5",
+          "published": "2026-12-18T18:56:36+00:00",
+          "terms": [
+            "zam",
+            "enflasyon"
+          ],
+          "weight": 1.4
         },
         {
           "title": "Yüksek enflasyon, eriyen alım gücü: Türkiye ekonomisi ne zaman düzelecek? - Mepa News",
@@ -162,10 +170,40 @@
           "weight": 1.4
         },
         {
-          "title": "Fitch Türkiye ekonomi tahminleri 2026-2028: Dolar kaç TL, enflasyon ve faiz ne olacak? - Milli Gazete",
-          "source": "Milli Gazete",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUEZrYUthaFVJZUlwQm11ZzQxTFJYM0t5cnhuZDVkX3laU1RfREVIVTcyUDhTWjNBNGNHYXZVTDhlc1ZIcFpFcERmN2tqQlotNUt4M3d1VHpyMWNkSUVBbkJJaVo1ejdOenpiWUVYVUhCRFBTMlJuOWlkdC1SM0dGMi1hcFlUdXZlTUJ6dzBOUHkxVXFmVHBxN0hHbFZ2ZUx0WF96cUFvTFdBdnFoQlhxWTdLTXE?oc=5",
-          "published": "2026-12-21T22:12:51+00:00",
+          "title": "SON DAKİKA HABERİ | Bakan Şimşek: 2027'de enflasyonda düşüş hızlanacak - CNN Türk",
+          "source": "CNN Türk",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFIzMUdxZE9FdVd6OGRjUUhLVGZLVGNKUG15OGxGMVNoMm9hUjZ3ZV9lZHNzTXVsem9sZC1MZEZWeE5HTnNKZVUzTnRlQVBjUDhlbjN0aEY5cWxfMktPRVJqRHhGTjhER01ZSnhqaUlCOUtqcHIwM01ZdXIwbjhfTThWUXRsalhkLWNwVEkxaVNUMGZTOHJlOVo1VnZpanBUalc5Z0R4NlVZdw?oc=5",
+          "published": "2026-12-22T10:08:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Kredi derecelendirme kuruluşlarından 2027 Türkiye tahmini: Enflasyon düşecek, faiz yüzde 29'a inecek! - EmlakDream",
+          "source": "EmlakDream",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXl5LVNCaXR2bHZ1UjFnczlmc2hwNFk3bzQ1d2JOR2hTQUtFWGZ4NXhkUE1SbHRncGtiZ1ZxdlozOGJTSzRqS3RFNVlLdEZqQmhvVXMxOEJLdzVDcHQwSHdlVVN4dTh0am8ydU1kRDVIcEpkdjAwdUpPUzRNNkd2bVJXOFNkWE5QbzBoSVN5VXRfQ1ZNSkhjVUlWQVhvallQYU16TEtrQ1k5Y1VJSVBRTnVMaGFxcHdoeFloX0tIZWVNV0U?oc=5",
+          "published": "2026-12-22T07:57:35+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Yeni Şafak'ın enflasyon ve faiz düşer dediği reçetesine ekonomistler mesafeli: Gerçekçi gözükmüyor - Son Mühür Haber",
+          "source": "Son Mühür Haber",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZi1pYjRZcFVNdTROVFJ6OFNmNXluc093QzRnbkFqNmRpdTNSY0Fua0RKejdWdjNEUUJYeTg4MUxoMmljUUw0bmxlcFhZTWMxSEkxbmx6dUZfVEtpcm1uQkFtTXREUlA1SHB0YzlsZjNKY3dfOWxkVkk3bjRxNmJDbG9rTklIZ1VhVXZnNFpxRlM4M0M1TjFqN0ZGdXdHS1N4dF9CdzY4a1FDZnczclMzUTQtM2NyN2tMbTMyM09B?oc=5",
+          "published": "2026-12-22T06:16:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Enflasyon ile kur arasındaki makas açıldı: Ekonomide dengeler değişti - Notbir",
+          "source": "Notbir",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORndkTElVRUlRb2pPMmdXX3FYMDVRaGhLRldiMWlHREFtVVk2RzlFQ01SNFQyUXd6VEI2UlJ3YUZvRGxHQ2NyWWZ1ZXlJa1VZRURVMldueExPNmVyODEtM2IxOFRRbzFzQVhEYVMycllaTm9VWnloTFBQSDJuMHlWSjM2Y3RCSVhKUDFoellBVUhfMm8zeDBSRlB1VmwwR0U?oc=5",
+          "published": "2026-12-22T05:32:15+00:00",
           "terms": [
             "enflasyon"
           ],
@@ -184,7 +222,7 @@
         {
           "title": "Fitch ve S&P’den 2027 Türkiye kehanetleri: Faizde uzlaştılar, enflasyon ve büyümede ayrıştılar - Para Analiz",
           "source": "Para Analiz",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcUpXYnltcWlOb0FIRU9pN0RsaWg3czhHdUNFLURDVEhuVktpZVJoMFoxZDJYZ0p1eFBLRkNyWXFxUUNVMjdCYlRpTjNwWk5KR2ZQUGRBMzdVUHlxMXpkc1JfQ202R1VjSzZzYlc0SHgxOFN3YjdsaTFhcDVyemN0QUZwRU8xMjRvVTNhWjkycW13cDQ1NHVranVzYy1saVRqQUN2SEJ5V1pEYnBfS01qek1KY3o2bk0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmdQeWVTdWpCWjVvYlBSTmlBR1N2d3RVemNhR3Z4dmhRRURHVllodGxybHhiOUVmU2xuVEtMSDQxZ3JjbW9XeU9RdkQtYVk5UllDbHVybTFyUHRUTWtDakJ6RUNKOWFBTjFrMWN1NTRSdDE4NlRjNEprTUJSVGlkZHhqU0RWcVVCYkRpa0prclFIa2NEUk1IX25hRzI1OGhEb2hPbFNpWEVGbEQxYkFpU3NR?oc=5",
           "published": "2026-12-21T14:45:36+00:00",
           "terms": [
             "enflasyon"
@@ -210,58 +248,12 @@
             "enflasyon"
           ],
           "weight": 0.8
-        },
-        {
-          "title": "Fitch’ten Türkiye ekonomisine kritik uyarı: Enflasyon tahmini yükseldi, faiz indirimi beklentisi zayıfladı - Haberiniz",
-          "source": "Haberiniz",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQejk4OTNDTV9ORnlfZXpJZnJ2bGh4dlZlNS1PQ1AyLWlVam5ZQ1A3QXBtZjVXNFBBUktYejRSZWcwa0lPQXRyUUM1NGF3eFUxN2V6TXE4R0RYZ2VndTZGN1F5Rzl5WHVWRFVWWHZCR2J6NVdkeDJuOGRRM0djVUwzRlY4ZTR0NXg4WDJlMUpKYi1kSUg5WE9MU3pneFBqWjVHcnJ2WDNYZGxPSy0wTmNqRzYxdVFMOURBTkNCVElZVjVUNUY0QnBZ?oc=5",
-          "published": "2026-12-21T10:10:32+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "S&P ve Fitch'ten Türkiye ekonomisi tahminleri: 2027'de enflasyon ve faiz ne kadar olacak? - İstanbul Ticaret Gazetesi",
-          "source": "İstanbul Ticaret Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQVZjeDU4dWNNOFd4aFIxX3psMHR1VU9SMjBXUnpFNzgzWEhua0hKclhXbVYxYlFZOFZDbklfdFQ0cUtHREtYdC1QNmhYb2ZNR2pSQXFsMEZZdHFuYzFkS016RHpmUnRKWVZINjZ1V2NWOHhlQi1FYnhRWXBHMnRlZE96OGQ0Z2hWc0tDMW95emYyNkxsV2ZzVHZ2Q1BlN2I2ZGpMTDg5ZXJmQVdmaG5tNmo2Q01BRDhYRklHeg?oc=5",
-          "published": "2026-12-21T10:03:04+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Allianz 2027 tahminlerini açıkladı: Türkiye'de ortalama enflasyon yüzde 27,5, euro/dolar 1,15 olabilir - Foreks.com",
-          "source": "Foreks.com",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOcnZkTE9VUmFjSTlQVFhTaTlVZkJNb1J6RG5NdmJmQnZxams3NWRuOFdKNm43MGw4Q1d6eXh1b0ZDbE1OREFuekh1Zm9lakwzUnVCSU5QSC1MQ1NGeE1nMHAybjlCaG5tbGVhRU1naWpuOVpUWklONHJpVXlBTTVGUUJodVlMZFB3VjZEakoybW1UQjR0YkR5YndmQnEzRFhXbHV5c2JnZ0RSSXBSMjFvd2ttQldrZVhvQkNOYVl0Z0RUZFItZVN0SWhqUk1TUm1LTTdMaC1jeHNPZDBpZmZDa0duV0k4SEZoSVhxZmhvMTdUUmI3M1lMcGJQZjBSZXRVbFNhdmpjdndrYXdOOGc?oc=5",
-          "published": "2026-12-21T09:57:39+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "S&P ve Fitch'ten Türkiye tahmini: Faiz ve enflasyon... - Borsamatik",
-          "source": "Borsamatik",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHZuTnBydjV6d0h6UXl5a1o5ZEo3bDN6OGMtbjBjMXoyRHUwR0RMT3Q5YjlLYV9SeFpJNGtVcXhMdUhmckdWTVVVYTV0OENVZUhNV2Z0NG10eFFIWGlLR1MxSThKc0JSTThuUWRBT01qbE1pNkJJNjFiYTdfSlRPWFMyWjJXdF9QYmh4RVlYSExwZG84VVE?oc=5",
-          "published": "2026-12-21T09:29:00+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-22T01:11:42.334806+00:00",
-      "retained_reason": "HTTPError"
+      "source_collected_at": "2026-12-22T23:39:09.514670+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-20T20:54:38.964160+00:00",
-      "score": 23.4,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-21T07:57:56.835239+00:00",
       "score": 23.0,
@@ -555,6 +547,11 @@
     {
       "generated": "2026-12-22T14:47:09.152781+00:00",
       "score": 13.4,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-22T23:39:09.514670+00:00",
+      "score": 13.3,
       "status": "BASELINE"
     }
   ],
