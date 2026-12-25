@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-25T07:22:26.718290+00:00",
+    "generated": "2026-12-25T19:10:44.266122+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,38 +11,38 @@
     "source_notes": []
   },
   "warning": {
-    "score": 24.9,
-    "raw_score": 24.9,
+    "score": 33.8,
+    "raw_score": 33.8,
     "concurrence_bonus": 0.0,
-    "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 24.9/100.",
+    "status": "WATCH",
+    "headline": "Türkiye economic-strain pressure is watch at 33.8/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
     "lira_dislocation": {
       "key": "lira_dislocation",
-      "score": 8.9,
-      "status": "BASELINE",
+      "score": 37.4,
+      "status": "WATCH",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 133,
-      "latest_date": "2026-12-24",
-      "latest_value": 51.4146,
-      "change_5d_pct": 0.39,
-      "return_z": -1.4,
-      "volatility_20d": 0.08,
-      "volatility_z": 1.14,
+      "coverage": 134,
+      "latest_date": "2026-12-25",
+      "latest_value": 51.4565,
+      "change_5d_pct": 0.44,
+      "return_z": 1.78,
+      "volatility_20d": 0.07,
+      "volatility_z": 0.79,
       "method": "65% one-week TRY depreciation anomaly + 35% 20-session volatility anomaly.",
       "evidence": [
         {
           "label": "USD/TRY reference rate",
-          "value": 51.4146,
-          "date": "2026-12-24",
+          "value": 51.4565,
+          "date": "2026-12-25",
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-25T07:22:26.718290+00:00"
+      "source_collected_at": "2026-12-25T19:10:44.266122+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-25T07:22:26.718290+00:00"
+      "source_collected_at": "2026-12-25T19:10:44.266122+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-25T07:22:26.718290+00:00"
+      "source_collected_at": "2026-12-25T19:10:44.266122+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,20 +113,42 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-25T07:22:26.718290+00:00"
+      "source_collected_at": "2026-12-25T19:10:44.266122+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 10.2,
+      "score": 13.6,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 164,
-      "matched": 38,
-      "weighted_density": 0.21,
+      "coverage": 163,
+      "matched": 39,
+      "weighted_density": 0.239,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
+        {
+          "title": "Cangöz: Türkiye, krizden çıkamadı, kronik enflasyon-yavaşlayan büyüme sarmalına girdi - Ekonomi Gazetesi",
+          "source": "Ekonomi Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeDZUeDhLMnNIOHM5aHNwd1JGMk1PMHJ3anVoQVk2SjJMNmV5R3ZiRS12cFFDYm4tZTV0SFl4Tlk0alZDb3lvMEVHTll6SWZKRmtzX3BocGtlRUN4NUk2bi12czJndFppb3hqMEg0dzBSVFRSSUJRelhqTWZrcDdEamFiZlhkNzRQcm5EVzhDdGxMZHZxdmlaajlpenhWNlVxOVpPYXFjLWM4N0NRcTZlY0stNGtxdzJ3enlLTXlsZTlNWmt0c0dz?oc=5",
+          "published": "2026-12-25T09:29:35+00:00",
+          "terms": [
+            "kriz",
+            "enflasyon"
+          ],
+          "weight": 2.8
+        },
+        {
+          "title": "TEPAV/Coşkun Cangöz: Türkiye, krizden çıkamadı, kronik enflasyon-yavaşlayan büyüme sarmalına girdi - Ekonomim",
+          "source": "Ekonomim",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM0c2cE1ETVNiRnZHcmlkaGY5TWhrdVphb2RIeFRjXzhqWmw4Y0pMdDViYm54TFFORG81YTljVngzaVd5c2REdG5NVHNra2d5WDdxeUk0elAtaFJRZVQ3ZGRYY2FMWmMtbWItZks2UDBEdC1iQlphLWJiTndxRVRvQ3JNbVhhODkwOHpCUHRyUGF1RW9XeHc4WlQzSXplTjd0OU5BZkpxRF9mTnVjMzhVZi1MTmFqb1NYQVduMmUxN3FlVEpYR19sTG1VVkZ5SjNFWG1ybEhRS3o?oc=5",
+          "published": "2026-12-25T08:58:00+00:00",
+          "terms": [
+            "kriz",
+            "enflasyon"
+          ],
+          "weight": 2.8
+        },
         {
           "title": "Koruyucu tedbirler sona erdi: Dev tekstil şirketi iflas etti - Gazete Pencere",
           "source": "Gazete Pencere",
@@ -159,10 +181,10 @@
           "weight": 1.8
         },
         {
-          "title": "Aralık 2026 enflasyon beklentisi yüzde kaç? TÜİK enflasyon verisi ne zaman açıklanacak? - Yeni Kıroba",
-          "source": "Yeni Kıroba",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeExmSldEOEIzcGJ6NnUtUlZRZUJ1bkc4eXlmODYzTUhhX21GbXdZTDlfdGV4VkhsbGwzTG9SY2pJT0RGdXZlMC1XQnl6cW9mMlRHRUxYajRBejBPS2xjcDZGbDlZNHB3YWNiVk9YS1hVcG1Pa2p1azRNbThKckROSTNNOHVCLWJnQ3pxWWVtcUNtNGJrNUwyclNRZG9uOTktazJEeTRFbmtqeGo3ZHRybmxR?oc=5",
-          "published": "2026-12-24T11:02:00+00:00",
+          "title": "Memur zammında gözler son veride: Ekonomistlerin aralık ayı enflasyon tahmini belli oldu - Doviz.com",
+          "source": "Doviz.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUTBwdDhoZXhRc1RJNTZfb25vOEMyc2Z6dWNJMFI1VENPc2FWZjc1d3lSTnJqdmpOdlVDVS02YUN4Qm1na3ljdGY4bWpJWHJWOWo5d3RuUzd1VzhHN3ZOMkVzV2xQS3hsN00wQnFZcWpOZDJFaUFiYUx2MWlCeVBXbkgwZzFmYkoybnowREFyTk9BZHZBRkhJNWUta3FsTjNBRFE5SGxwRUt1U2lMZHE1Wm50dHBfblRsOHFKS29jQVZPdHRCMmt5RDFUcXN4MGtE0gHYAUFVX3lxTE9Za2JIRVY3X1R3YkdWdklnalJ1czhRRmdtLW5KM1pCVXVGekViZ1NNcFo1azFSS0V0ZzREU3dEMVhxdFVTdF9sWS1rRWJDdWk0TllZWkljTmVkX2EyZFVaZ3BUb0swNHJhVE9VZHNyNXRFWWRwSkd1OFZHMmpCcG1fVVI0d1E2X2Z1YXgtTzdQWmwtMWlhWXJRMVdHVndQOG5YUElIM0hqMGd0Z2ZUdk5Qc2h1MVZjaU5HTVhsZzN6MjZlWl9OaFNZczlCUFk1OW9pRHRxTy1iaQ?oc=5",
+          "published": "2026-12-24T14:08:04+00:00",
           "terms": [
             "zam",
             "enflasyon"
@@ -170,15 +192,44 @@
           "weight": 1.4
         },
         {
-          "title": "2027 enflasyon hedefi yüzde kaç? İlk faiz kararı ne zaman açıklanacak? - Sanayi Gazetesi",
-          "source": "Sanayi Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeC1UVmVhclVPUm0zUXpGTzFIQnRDOHg4TnF4UE1ubDhnQUtvWUpxdF9KVVNrcHhKYUNJdTFId2NhSExnTDZUN3pIQUw2SkZMUkxOcGpuOXhuX2dXUUhJQXI2M1hDbG5sS0FXWkU3WlExenY5Uk03Q0dUSnRBT2Q0WmVHejkwNUFVWWRZV3V5S1Y5Z21qaTdITHo5LXVXN1E3VTRmemluVUZRdW5EUGNLN3RWMA?oc=5",
-          "published": "2026-12-18T18:56:36+00:00",
+          "title": "FED için ocakta faiz artışı ihtimali yüzde 85’e çıktı: Wall Street devleri ikiye bölündü! ABD'li ekonomistler diyor ki... - CNN Türk Finans",
+          "source": "CNN Türk Finans",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPb04yc3A5Q2xpV0VpU0dLQ2Nvc2xyN1lwbjFtVjM1SlJETVNuNXI0NDBWZ09TdDZhak5lMno2di1UOGR5S3lNMmZFRlhtRE5Id2pUU2VuVFFMVkhsUkpvcnVHYVpnZ1E4SGt6eGNTdGQzQjEwSzZ4ZnpESFlDNFlheHVSTGZFRTg1WlVHQnBQVWp6WVRrcU55b2J3bTY2SlU5RUkycGVwQURMSFBJa3h2SlBXYXVlOFp0SHc4aHVKQnFveEljNFFtLVZELXRuV1RadlVWQ0p1SHo4em5EOXdTQnFNWXdnM29CXzVzMngyWm9Pa0pYZTZibjZqUWQ4N2ZTTHc?oc=5",
+          "published": "2026-12-24T07:39:18+00:00",
           "terms": [
-            "zam",
+            "faiz artışı"
+          ],
+          "weight": 1.0
+        },
+        {
+          "title": "TEPAV’a göre aralıkta gıda enflasyonu hızlandı - EKOTÜRK",
+          "source": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnNESXVNV2JsamZwNkU0LUI3Y1ZtajRzYjhjM3JYOEFhbk1nLXhzM0lMd2dNcHBUNHJBWXZoejZxWjlrTGhnMHhHcW9ZVjFxeDR4anBkZ2dkcE84SUp0Q0trN2pCYkZXVkpsalFmc2ZMX1JGMy11ZU9MalJmWUpnTWxSN0p5MHkwb0FOOHBQUQ?oc=5",
+          "published": "2026-12-25T17:20:01+00:00",
+          "terms": [
             "enflasyon"
           ],
-          "weight": 1.4
+          "weight": 0.8
+        },
+        {
+          "title": "Fitch'ten Türkiye uyarısı: 2027'de büyüme ve enflasyon dengesi - Ekonomi Dünya",
+          "source": "Ekonomi Dünya",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZWVydFAtWXJScmpUTENkMC10N1drcGxiVEx5SHJmYnVxNUJzQjlUbDd5bVF5WE9Gc1lONVpUWW9kN2dXeEY3eDBxc3RvY2hpekRkWjF4VC1pdGZidkZUYkxkYVh4Ymg0V2gtWjlHNE1uSlFBT0UtX0VGX1d2dVVrR25HZ2UzanJWMVRnU3ZzQjFVejFTV3pwa1FIaw?oc=5",
+          "published": "2026-12-25T15:02:48+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
+          "title": "Fitch'in 2027 raporunda Türkiye detayı: Büyüme ve enflasyon için ne bekleniyor? - Ekonomim",
+          "source": "Ekonomim",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWjB3ckpZS0Yydmp1WGs2Z3o4M0hXb2NuN2szT2NDa0RrTzI0bWdINVRVVzhfMVRGeC1wZFc2LU5tUWwyWFJJWklsdXBTMkIwLTdNQjhnU0FmeTFfM0xxX3NsMW5SVlFtT0RWblBsQUdVR242SnBSdXhTTFJjd3gyczJMWWhsZ09ncnlyUHdYajgzT0JobHZKdWt2Y2FRX215S28yRTYwUTFYbGIySWR3czk3NGl5VlBBckh1OFJ2V1g?oc=5",
+          "published": "2026-12-25T14:23:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
         },
         {
           "title": "Sezer Taştemel Koyun | Enflasyon Düşmüş, Haberimiz Yok! Kasada Başka, Ekranda Başka Bir Türkiye - Ekonomi Dünya",
@@ -191,75 +242,20 @@
           "weight": 0.8
         },
         {
-          "title": "Bakan Şimşek'ten enflasyon değerlendirmesi: Savaşın etkisi en az 7 puan - Haber Sunum",
-          "source": "Haber Sunum",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT284OGRTd1JTcEtfSTNjaTRRbldYQ1VaX3F6TmJXWExFUnBEZFk4S0ZoRE5pTk9nQl9JYVdESm9aa2UxV1dhcUVpWGFjZWh5RWg3NG9xYmFIZ0RncHlhTFFSMW1MS2lMMVpaYTFfdlhTZlF1V3p5RXN2eWdJT0c3RXpqbU1BMGdlampoVW8zeUdRTnJ0SUN5REpDS3NtN0tlc0ctOHR5Zw?oc=5",
-          "published": "2026-12-24T18:13:42+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "QNB Türkiye’den 2027 tahminleri: Enflasyon yüzde 25, faiz yüzde 31, reel kredi büyümesi sıfır - Para Analiz",
-          "source": "Para Analiz",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd09HRmZhV1ZYWnVMTFFTX0NTQlVrdEt6WHMtam5DR2R6NTZjTVlldkkta0N3Yi1tcW1uMDRHWFo0enlEbjBJRlQ1dG9tSUJTeEtfNHlGMmxzVml4RlRUQm5nQUhvSWFNSEJBQnk0VTZmbUFfUFBzR2NOSzFoaF9xb1BzRktuS2hfVUVWYlRUaXdQYWxENVp6R0lhUjRXN2RyVHVSTXN6NDR2V19mODBfZWhlVC1uU2M?oc=5",
-          "published": "2026-12-23T18:44:57+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "QNB Türkiye 2027 yılına ilişkin enflasyon ve faiz beklentisini açıkladı - EKOTÜRK",
-          "source": "EKOTÜRK",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMEQ0bDdQVzBTUVFMOGxQS1ppVmxnS2VlczBwelRNQUJWdmxwaDl2SFN4eUl6dlB1YWdWOUl5UmpsYmlqVVNWdUtNRW5zbUR1Y2RXRXROQlVjX2htalZXZlZGRlBsS0tJa3lsR19MSXhwMXR4RmdYQTIydmxNT3dheURESUVuc1hrNnRwSjNkR2lpU1gzbE5BU1J0Q0prX05zYVNNMmN3V2lab0JVRkw2X3Zn?oc=5",
-          "published": "2026-12-23T18:14:57+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "S&P'den Asgari Ücret Açıklaması: Enflasyon Ve Faiz Beklentileri - Finans Hattı",
-          "source": "Finans Hattı",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wd0I3Z3JuOE5KM0NpUkhLaWNHbDItUTNCZDlNa1V0NURPbzRNVkN6aXFXLV9hVHhVVllEWTRTRGhFcy1CSV9BQk1kdERrRXIzVnQ4MWIxcks2ZmZyeURQM3p0RkRVS0pjUU5VakN0NUpDQU9FUTk4VHV1MXE?oc=5",
-          "published": "2026-12-23T14:15:15+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "QNB Türkiye'den 2027 için faiz, enflasyon ve büyüme tahmini - Ekonomim",
-          "source": "Ekonomim",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2hhSXVaQjBaY3FLLW1YWWxDbEUyMGJmekNVY0FEeFZyUTRHZHBxX1RYUVcyQXlYZzdrdmhjbzVPc091b1p6QkdaQlJkWDBNXy1HVU9tNUh3Q2ZENk9BWkJWa3lsV25MOENlbWwtRW9rLUViNnRfQ1hXT3MxalRnQVZtNXpUYXBUZHEzcFNVUW15eEtuS2hCRTJ5eE8xdGU2Q1JwSE1hVQ?oc=5",
-          "published": "2026-12-23T13:35:58+00:00",
-          "terms": [
-            "enflasyon"
-          ],
-          "weight": 0.8
-        },
-        {
-          "title": "Fed'in favori enflasyon göstergesi açıklandı - Doviz.com",
-          "source": "Doviz.com",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVW5ja19aWmFFYVhST2tqS2lZNnZTbktSM0tNMU82aWpDMjRjMmlxUmJyd0tiUVA3dmpTS3ZqME5IZlNVQW0zQUxPUkU5VWNIUnBaNlV0V29RVFU0UHo4Ty1RX0tveUtBM0F0SG95NnNXcjJNX0ZFSzlPTUVlNHNFR3dHbjB1NVNOTXBmOVN3ZTR0b19mNk9v0gGfAUFVX3lxTFBKTjBndy1UZ0tucVhRTG9yQTRHNVpkMmlLYmh6dDA4SGRQZ1N6UWtHc2swYm1pYWpfajI5cnVDckN2cUZyQmNkZmhwaVFHaEZqUHo3SDNNN2Y4MHNTbVlFNFVPSDY5cW80Z3U1Uk5NaTFsUVBQYzRLYnU4WHN6dU9xRWlwQ2J2UVlBOTJick9HUUNraWJ6SWF0NjZZNUV1SQ?oc=5",
-          "published": "2026-12-23T13:34:55+00:00",
+          "title": "Savaşan ülkelerdeki fiyat artışı Türkiye'nin gerisinde kaldı: Şimşek'ten enflasyon savunması! - Doğruhaber",
+          "source": "Doğruhaber",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFc1STlRa0w3Q1V6ZWFydFREVjdrbVpGOTdZVTBXZmxJVWdwaTRIWnpWVV9fMXNEYUd1VjZWOGFpMXdKZDhiNFI3TjFZcms5QmJJYlY3dEdySVN3VjFVdmZCNWZ5QzZ1ODMtZEhEQnlPS0pHaHk4OWxjYVdHSkt4azIzamFNRVI3cFVXcVlYcUVYSW5qclBCZnRVdVhLVUo5Y3gtdWlBbVgxZE1pTFpuZVJHcmYxQQ?oc=5",
+          "published": "2026-12-25T05:25:00+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-25T07:22:26.718290+00:00"
+      "source_collected_at": "2026-12-25T19:10:44.266122+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-24T10:39:37.099910+00:00",
-      "score": 21.6,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-24T22:53:58.603782+00:00",
       "score": 22.0,
@@ -554,6 +550,11 @@
       "generated": "2026-12-25T07:22:26.718290+00:00",
       "score": 24.9,
       "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-25T19:10:44.266122+00:00",
+      "score": 33.8,
+      "status": "WATCH"
     }
   ],
   "sources": [
