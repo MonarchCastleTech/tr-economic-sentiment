@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-26T17:54:54.325714+00:00",
+    "generated": "2026-12-26T22:37:16.562892+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-26T17:54:54.325714+00:00"
+      "source_collected_at": "2026-12-26T22:37:16.562892+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-26T17:54:54.325714+00:00"
+      "source_collected_at": "2026-12-26T22:37:16.562892+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-26T17:54:54.325714+00:00"
+      "source_collected_at": "2026-12-26T22:37:16.562892+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,7 +113,7 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-26T17:54:54.325714+00:00"
+      "source_collected_at": "2026-12-26T22:37:16.562892+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
@@ -193,7 +193,7 @@
           "title": "Türkiye'den bağımsızlık hamlesi: Küresel çip krizine yerli kalkan! - Haber 7",
           "source": "Haber 7",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXRjZkwzQ1RxYjJJcDhCS083d1FVVUdnRURLb0RDRW9ZUmNJVWJYZG1sWUV5VjluNzZuUWZYY2R0OW4wSTBBWnpaa1ZyYUhVem1vem5OdHd6RE5QSDFmblVhMDJpdEVCTUk5VS1ERWRPYlZuN1JCeXpndUkyak1maUozWmtTbHhoNXBNaDNUNDlzUkhoVVRwd1VnUDM3LWlUWUVNODQ3d09oUUtGTVpRQ1B30gG0AUFVX3lxTFBVdmRsQ1hvRzJhNFN3VEtoblY5NmdCZzRYby0wTC1lc3VDZERTc1JFeUFEVzNhV193ZmktQ3ZGOXFCcnJkT2pYcG43YURiUXRQZG5YcGs4SUowR2xzZXlZMmUyWGdUVjQtR3ltSjJGcHY4V3NiQV9lWGxYaF9fbmdnY2tka3l3eG50elJQRUNuZGtTZ2ZzU21janVEc0dPVmkwWUxlMjhLU1JhNXNBMWFVWDh1YQ?oc=5",
-          "published": "2026-12-21T09:37:00+00:00",
+          "published": "2026-12-21T09:11:49+00:00",
           "terms": [
             "kriz"
           ],
@@ -252,15 +252,10 @@
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-26T17:54:54.325714+00:00"
+      "source_collected_at": "2026-12-26T22:37:16.562892+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-25T22:07:30.824390+00:00",
-      "score": 20.8,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-26T09:08:44.105979+00:00",
       "score": 20.2,
@@ -553,6 +548,11 @@
     },
     {
       "generated": "2026-12-26T17:54:54.325714+00:00",
+      "score": 34.1,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-26T22:37:16.562892+00:00",
       "score": 34.1,
       "status": "WATCH"
     }
