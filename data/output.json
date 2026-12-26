@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-25T19:10:44.266122+00:00",
+    "generated": "2026-12-26T06:57:53.085651+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 33.8,
-    "raw_score": 33.8,
+    "score": 33.9,
+    "raw_score": 33.9,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Türkiye economic-strain pressure is watch at 33.8/100.",
+    "headline": "Türkiye economic-strain pressure is watch at 33.9/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -26,7 +26,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 134,
+      "coverage": 133,
       "latest_date": "2026-12-25",
       "latest_value": 51.4565,
       "change_5d_pct": 0.44,
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-25T19:10:44.266122+00:00"
+      "source_collected_at": "2026-12-26T06:57:53.085651+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -51,7 +51,7 @@
       "weight": 0.25,
       "available": true,
       "retained": false,
-      "coverage": 130,
+      "coverage": 129,
       "latest_date": "2026-12-22",
       "latest_value": 4780.4,
       "change_5d_pct": 12.13,
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-25T19:10:44.266122+00:00"
+      "source_collected_at": "2026-12-26T06:57:53.085651+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-25T19:10:44.266122+00:00"
+      "source_collected_at": "2026-12-26T06:57:53.085651+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-25T19:10:44.266122+00:00"
+      "source_collected_at": "2026-12-26T06:57:53.085651+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 13.6,
+      "score": 15.0,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 163,
-      "matched": 39,
-      "weighted_density": 0.239,
+      "coverage": 166,
+      "matched": 43,
+      "weighted_density": 0.252,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -192,16 +192,6 @@
           "weight": 1.4
         },
         {
-          "title": "FED için ocakta faiz artışı ihtimali yüzde 85’e çıktı: Wall Street devleri ikiye bölündü! ABD'li ekonomistler diyor ki... - CNN Türk Finans",
-          "source": "CNN Türk Finans",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPb04yc3A5Q2xpV0VpU0dLQ2Nvc2xyN1lwbjFtVjM1SlJETVNuNXI0NDBWZ09TdDZhak5lMno2di1UOGR5S3lNMmZFRlhtRE5Id2pUU2VuVFFMVkhsUkpvcnVHYVpnZ1E4SGt6eGNTdGQzQjEwSzZ4ZnpESFlDNFlheHVSTGZFRTg1WlVHQnBQVWp6WVRrcU55b2J3bTY2SlU5RUkycGVwQURMSFBJa3h2SlBXYXVlOFp0SHc4aHVKQnFveEljNFFtLVZELXRuV1RadlVWQ0p1SHo4em5EOXdTQnFNWXdnM29CXzVzMngyWm9Pa0pYZTZibjZqUWQ4N2ZTTHc?oc=5",
-          "published": "2026-12-24T07:39:18+00:00",
-          "terms": [
-            "faiz artışı"
-          ],
-          "weight": 1.0
-        },
-        {
           "title": "TEPAV’a göre aralıkta gıda enflasyonu hızlandı - EKOTÜRK",
           "source": "EKOTÜRK",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnNESXVNV2JsamZwNkU0LUI3Y1ZtajRzYjhjM3JYOEFhbk1nLXhzM0lMd2dNcHBUNHJBWXZoejZxWjlrTGhnMHhHcW9ZVjFxeDR4anBkZ2dkcE84SUp0Q0trN2pCYkZXVkpsalFmc2ZMX1JGMy11ZU9MalJmWUpnTWxSN0p5MHkwb0FOOHBQUQ?oc=5",
@@ -232,6 +222,16 @@
           "weight": 0.8
         },
         {
+          "title": "Aralıkta gıda enflasyonu hızlandı: Aylık artış yüzde 2,91, yıllık yüzde 34,4 - Forbes Türkiye",
+          "source": "Forbes Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQXN4b3Z5WUxSTjJIWDc5c3VjWnJYRzc1QWVtWXdqY2x6UHBsMndzZVlKNVpWSWdsWEpxOWRrM3V5MjJncU9ReElqc1BSX2I4QkNBUXdwVEhiNXdtck1Oai1GSmYxaHBwRml0aFR4Z3h2Sy16ODhLc0JuVktjeG1kdmhPQnQtd3BHZ2FUYVlac1UzVDk4Z2NXZWNZNTl0Wi1UbGRQZE9Vc090c3U0?oc=5",
+          "published": "2026-12-25T08:19:00+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
+        },
+        {
           "title": "Sezer Taştemel Koyun | Enflasyon Düşmüş, Haberimiz Yok! Kasada Başka, Ekranda Başka Bir Türkiye - Ekonomi Dünya",
           "source": "Ekonomi Dünya",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUWU2R3VkeW5jdkNPVzBQRmdVd2lQbXgxbUxDVW9IWWxndnpTajU3aUVqN2h4elU5bUZDMnBBYVIxNlVnNGFnTkVVbDVyQmpQSGM0QkNTWkZ0NzR6SVBHNTZhVTF5b3dXOXNqTTE4UVV6Tlc4Zjlyd2dHaklRMDZtamZQMHRHdWd3SFZmcU4zWmdLZGtPZ0ZlZHdVNmNpQlNWMVdiR2RNTWV2d1VKVVgwbFlBM01ZZ0NKVzhRQ1FOeV8wcnhGRzVmNjlqVEstSUxW?oc=5",
@@ -252,15 +252,10 @@
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-25T19:10:44.266122+00:00"
+      "source_collected_at": "2026-12-26T06:57:53.085651+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-24T22:53:58.603782+00:00",
-      "score": 22.0,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-25T09:30:23.662532+00:00",
       "score": 22.7,
@@ -554,6 +549,11 @@
     {
       "generated": "2026-12-25T19:10:44.266122+00:00",
       "score": 33.8,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-26T06:57:53.085651+00:00",
+      "score": 33.9,
       "status": "WATCH"
     }
   ],
