@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-26T22:37:16.562892+00:00",
+    "generated": "2026-12-27T06:50:17.188102+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 34.1,
-    "raw_score": 34.1,
+    "score": 34.0,
+    "raw_score": 34.0,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Türkiye economic-strain pressure is watch at 34.1/100.",
+    "headline": "Türkiye economic-strain pressure is watch at 34.0/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -26,7 +26,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 133,
+      "coverage": 132,
       "latest_date": "2026-12-25",
       "latest_value": 51.4565,
       "change_5d_pct": 0.44,
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-26T22:37:16.562892+00:00"
+      "source_collected_at": "2026-12-27T06:50:17.188102+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -51,7 +51,7 @@
       "weight": 0.25,
       "available": true,
       "retained": false,
-      "coverage": 129,
+      "coverage": 128,
       "latest_date": "2026-12-22",
       "latest_value": 4780.4,
       "change_5d_pct": 12.13,
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-26T22:37:16.562892+00:00"
+      "source_collected_at": "2026-12-27T06:50:17.188102+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-26T22:37:16.562892+00:00"
+      "source_collected_at": "2026-12-27T06:50:17.188102+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-26T22:37:16.562892+00:00"
+      "source_collected_at": "2026-12-27T06:50:17.188102+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 16.5,
+      "score": 16.0,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
       "coverage": 167,
-      "matched": 41,
-      "weighted_density": 0.265,
+      "matched": 40,
+      "weighted_density": 0.26,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -193,7 +193,7 @@
           "title": "Türkiye'den bağımsızlık hamlesi: Küresel çip krizine yerli kalkan! - Haber 7",
           "source": "Haber 7",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXRjZkwzQ1RxYjJJcDhCS083d1FVVUdnRURLb0RDRW9ZUmNJVWJYZG1sWUV5VjluNzZuUWZYY2R0OW4wSTBBWnpaa1ZyYUhVem1vem5OdHd6RE5QSDFmblVhMDJpdEVCTUk5VS1ERWRPYlZuN1JCeXpndUkyak1maUozWmtTbHhoNXBNaDNUNDlzUkhoVVRwd1VnUDM3LWlUWUVNODQ3d09oUUtGTVpRQ1B30gG0AUFVX3lxTFBVdmRsQ1hvRzJhNFN3VEtoblY5NmdCZzRYby0wTC1lc3VDZERTc1JFeUFEVzNhV193ZmktQ3ZGOXFCcnJkT2pYcG43YURiUXRQZG5YcGs4SUowR2xzZXlZMmUyWGdUVjQtR3ltSjJGcHY4V3NiQV9lWGxYaF9fbmdnY2tka3l3eG50elJQRUNuZGtTZ2ZzU21janVEc0dPVmkwWUxlMjhLU1JhNXNBMWFVWDh1YQ?oc=5",
-          "published": "2026-12-21T09:11:49+00:00",
+          "published": "2026-12-21T09:37:00+00:00",
           "terms": [
             "kriz"
           ],
@@ -203,7 +203,7 @@
           "title": "ECB’nin gündeminde yeni faiz artışı var: Simkus’tan enflasyon uyarısı - EKOTÜRK",
           "source": "EKOTÜRK",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1d3VFlDZDMxcHdVZW93X05kbVdrcXVzdUJEbzVxaTlmbGlVZ1BoVFF1MjdUWDRzcUdHa3ViU2ZNYldtMnBjRmk1bWxxc0JLZDNVWmlvVEF4dm9SR0RtckYxeXJEYUxJOUpMV1VNcWdzcTczQkxGQlRjeEFxa2poNkFicnYxN0I4U0tnRGdsaXItZnQtTWczcU1XaGVMY2QzYmphV0ZjMlFwZmc?oc=5",
-          "published": "2026-12-23T15:30:41+00:00",
+          "published": "2026-12-23T10:02:00+00:00",
           "terms": [
             "enflasyon",
             "faiz artışı"
@@ -252,15 +252,10 @@
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-26T22:37:16.562892+00:00"
+      "source_collected_at": "2026-12-27T06:50:17.188102+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-26T09:08:44.105979+00:00",
-      "score": 20.2,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-26T22:06:08.746891+00:00",
       "score": 20.2,
@@ -554,6 +549,11 @@
     {
       "generated": "2026-12-26T22:37:16.562892+00:00",
       "score": 34.1,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-27T06:50:17.188102+00:00",
+      "score": 34.0,
       "status": "WATCH"
     }
   ],
