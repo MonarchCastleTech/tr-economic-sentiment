@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-27T14:12:40.775909+00:00",
+    "generated": "2026-12-27T22:45:37.867259+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 33.7,
-    "raw_score": 33.7,
+    "score": 33.6,
+    "raw_score": 33.6,
     "concurrence_bonus": 0.0,
     "status": "WATCH",
-    "headline": "Türkiye economic-strain pressure is watch at 33.7/100.",
+    "headline": "Türkiye economic-strain pressure is watch at 33.6/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-27T14:12:40.775909+00:00"
+      "source_collected_at": "2026-12-27T22:45:37.867259+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-27T14:12:40.775909+00:00"
+      "source_collected_at": "2026-12-27T22:45:37.867259+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-27T14:12:40.775909+00:00"
+      "source_collected_at": "2026-12-27T22:45:37.867259+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-27T14:12:40.775909+00:00"
+      "source_collected_at": "2026-12-27T22:45:37.867259+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 12.4,
+      "score": 11.9,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 166,
-      "matched": 36,
-      "weighted_density": 0.23,
+      "coverage": 165,
+      "matched": 35,
+      "weighted_density": 0.225,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -242,25 +242,20 @@
           "weight": 0.8
         },
         {
-          "title": "Tokyo’da enflasyon hızlandı - Bloomberght",
-          "source": "Bloomberght",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HTFliYmtfQk5FdTRaSVVEWGZOcEZQdFZLUDJoUndXRjc0eDhobHZMT0h1VDhkdlhld0dIcVdIZVRpSkp5Q0FfdzFkUVREMXVHV01sM211dW81YzhzZ2VWYXhfWndncnlIUm9OS3Atcw?oc=5",
-          "published": "2026-12-25T05:17:24+00:00",
+          "title": "Bakan Şimşek'ten enflasyon değerlendirmesi: Savaşın etkisi en az 7 puan - Haber Sunum",
+          "source": "Haber Sunum",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT284OGRTd1JTcEtfSTNjaTRRbldYQ1VaX3F6TmJXWExFUnBEZFk4S0ZoRE5pTk9nQl9JYVdESm9aa2UxV1dhcUVpWGFjZWh5RWg3NG9xYmFIZ0RncHlhTFFSMW1MS2lMMVpaYTFfdlhTZlF1V3p5RXN2eWdJT0c3RXpqbU1BMGdlampoVW8zeUdRTnJ0SUN5REpDS3NtN0tlc0ctOHR5Zw?oc=5",
+          "published": "2026-12-24T18:13:42+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-27T14:12:40.775909+00:00"
+      "source_collected_at": "2026-12-27T22:45:37.867259+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-27T09:25:24.005204+00:00",
-      "score": 19.9,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-27T21:47:52.583078+00:00",
       "score": 19.0,
@@ -554,6 +549,11 @@
     {
       "generated": "2026-12-27T14:12:40.775909+00:00",
       "score": 33.7,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-27T22:45:37.867259+00:00",
+      "score": 33.6,
       "status": "WATCH"
     }
   ],
