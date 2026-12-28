@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-27T22:45:37.867259+00:00",
+    "generated": "2026-12-28T07:42:13.686104+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-27T22:45:37.867259+00:00"
+      "source_collected_at": "2026-12-28T07:42:13.686104+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-27T22:45:37.867259+00:00"
+      "source_collected_at": "2026-12-28T07:42:13.686104+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-27T22:45:37.867259+00:00"
+      "source_collected_at": "2026-12-28T07:42:13.686104+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,7 +113,7 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-27T22:45:37.867259+00:00"
+      "source_collected_at": "2026-12-28T07:42:13.686104+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
@@ -122,7 +122,7 @@
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 165,
+      "coverage": 160,
       "matched": 35,
       "weighted_density": 0.225,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
@@ -170,16 +170,6 @@
           "weight": 2.0
         },
         {
-          "title": "Sanayide iflas dalgası büyüyor: 249 şirket kurtulamadı, tekstilde istihdam eriyor - ABC Haber",
-          "source": "ABC Haber",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa3JrMG5NdUJic2dRa0JIM0c3QkUwN01zVWlFaUplM3ltRjg5RG96Yjg5VU9Bd29XbHVIWWhtM2M3WGdzTGI0V2tuUzgxZ01KYktCM1VxTWtqTzBlR0paUHJCZ3ZtU3ZLUXViQVJseUtEWHlEQkhudjZQZGloNl9hLTN0eEFGOHNwTkI2OVUyV05pcTV6MUtEY0hibldsMnFQdXNwUlF0OWthTXlzSWM0T3J3ZU1UR3p2UTNneUJB?oc=5",
-          "published": "2026-12-26T13:11:00+00:00",
-          "terms": [
-            "iflas"
-          ],
-          "weight": 2.0
-        },
-        {
           "title": "ECB’nin gündeminde yeni faiz artışı var: Simkus’tan enflasyon uyarısı - EKOTÜRK",
           "source": "EKOTÜRK",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1d3VFlDZDMxcHdVZW93X05kbVdrcXVzdUJEbzVxaTlmbGlVZ1BoVFF1MjdUWDRzcUdHa3ViU2ZNYldtMnBjRmk1bWxxc0JLZDNVWmlvVEF4dm9SR0RtckYxeXJEYUxJOUpMV1VNcWdzcTczQkxGQlRjeEFxa2poNkFicnYxN0I4U0tnRGdsaXItZnQtTWczcU1XaGVMY2QzYmphV0ZjMlFwZmc?oc=5",
@@ -212,6 +202,16 @@
           "weight": 1.0
         },
         {
+          "title": "Türkiye pahalılık hızında AB’ye fark attı - Ekonomi Gazetesi",
+          "source": "Ekonomi Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTVZTHFQcFNCWnpfU1dqclF6WGxTRUo3S213V3E1VUtrMUx1MVJ4bU11V3llZ0pWbGJpUVl3S0JwcVcwdzdSNUVpcmFiSmlyeEdwcmxnY0pvb1BWR2g2bWdidXRTZkZMQU14d05CQlc3b3NZYl9pM0dON0NRaE9qS0IzQW5PLS12X213b0llbw?oc=5",
+          "published": "2026-12-28T04:19:37+00:00",
+          "terms": [
+            "pahalılık"
+          ],
+          "weight": 0.9
+        },
+        {
           "title": "Fitch'ten Türkiye uyarısı: 2027'de büyüme ve enflasyon dengesi - Ekonomi Dünya",
           "source": "Ekonomi Dünya",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZWVydFAtWXJScmpUTENkMC10N1drcGxiVEx5SHJmYnVxNUJzQjlUbDd5bVF5WE9Gc1lONVpUWW9kN2dXeEY3eDBxc3RvY2hpekRkWjF4VC1pdGZidkZUYkxkYVh4Ymg0V2gtWjlHNE1uSlFBT0UtX0VGX1d2dVVrR25HZ2UzanJWMVRnU3ZzQjFVejFTV3pwa1FIaw?oc=5",
@@ -242,25 +242,20 @@
           "weight": 0.8
         },
         {
-          "title": "Bakan Şimşek'ten enflasyon değerlendirmesi: Savaşın etkisi en az 7 puan - Haber Sunum",
-          "source": "Haber Sunum",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT284OGRTd1JTcEtfSTNjaTRRbldYQ1VaX3F6TmJXWExFUnBEZFk4S0ZoRE5pTk9nQl9JYVdESm9aa2UxV1dhcUVpWGFjZWh5RWg3NG9xYmFIZ0RncHlhTFFSMW1MS2lMMVpaYTFfdlhTZlF1V3p5RXN2eWdJT0c3RXpqbU1BMGdlampoVW8zeUdRTnJ0SUN5REpDS3NtN0tlc0ctOHR5Zw?oc=5",
-          "published": "2026-12-24T18:13:42+00:00",
+          "title": "Tokyo’da enflasyon hızlandı - Bloomberght",
+          "source": "Bloomberght",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HTFliYmtfQk5FdTRaSVVEWGZOcEZQdFZLUDJoUndXRjc0eDhobHZMT0h1VDhkdlhld0dIcVdIZVRpSkp5Q0FfdzFkUVREMXVHV01sM211dW81YzhzZ2VWYXhfWndncnlIUm9OS3Atcw?oc=5",
+          "published": "2026-12-25T05:17:24+00:00",
           "terms": [
             "enflasyon"
           ],
           "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-27T22:45:37.867259+00:00"
+      "source_collected_at": "2026-12-28T07:42:13.686104+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-27T21:47:52.583078+00:00",
-      "score": 19.0,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-28T08:39:53.303147+00:00",
       "score": 19.0,
@@ -553,6 +548,11 @@
     },
     {
       "generated": "2026-12-27T22:45:37.867259+00:00",
+      "score": 33.6,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-28T07:42:13.686104+00:00",
       "score": 33.6,
       "status": "WATCH"
     }
