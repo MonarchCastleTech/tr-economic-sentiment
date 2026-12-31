@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2026-12-31T07:40:23.309010+00:00",
+    "generated": "2026-12-31T20:23:42.656800+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,38 +11,38 @@
     "source_notes": []
   },
   "warning": {
-    "score": 10.4,
-    "raw_score": 10.4,
+    "score": 11.8,
+    "raw_score": 11.8,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 10.4/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 11.8/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
     "lira_dislocation": {
       "key": "lira_dislocation",
-      "score": 0.0,
+      "score": 5.0,
       "status": "BASELINE",
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 133,
-      "latest_date": "2026-12-30",
-      "latest_value": 51.608,
-      "change_5d_pct": 0.41,
-      "return_z": -0.59,
+      "coverage": 134,
+      "latest_date": "2026-12-31",
+      "latest_value": 51.5993,
+      "change_5d_pct": 0.36,
+      "return_z": -5.03,
       "volatility_20d": 0.07,
-      "volatility_z": -0.21,
+      "volatility_z": 0.86,
       "method": "65% one-week TRY depreciation anomaly + 35% 20-session volatility anomaly.",
       "evidence": [
         {
           "label": "USD/TRY reference rate",
-          "value": 51.608,
-          "date": "2026-12-30",
+          "value": 51.5993,
+          "date": "2026-12-31",
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2026-12-31T07:40:23.309010+00:00"
+      "source_collected_at": "2026-12-31T20:23:42.656800+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2026-12-31T07:40:23.309010+00:00"
+      "source_collected_at": "2026-12-31T20:23:42.656800+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2026-12-31T07:40:23.309010+00:00"
+      "source_collected_at": "2026-12-31T20:23:42.656800+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2026-12-31T07:40:23.309010+00:00"
+      "source_collected_at": "2026-12-31T20:23:42.656800+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 7.5,
+      "score": 6.9,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 166,
-      "matched": 25,
-      "weighted_density": 0.186,
+      "coverage": 159,
+      "matched": 24,
+      "weighted_density": 0.181,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -139,12 +139,12 @@
           "weight": 2.8
         },
         {
-          "title": "Türkiye'de önemli gıda firması iflas etti - Tirebolu Haber",
-          "source": "Tirebolu Haber",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzZJdkwtamhqOTY1TTlZUUxoZ01teDBBTWczVUtDUk9RbWZkVEt0NFVJWnZ1bUJ1emJYMVp2Q0szSFJUMGh6Q2ItdjhXempQOWliXzY5UWttWS13UkZyeW82c0w3bXlXdGhhYnJRc2dCdmswMllPWG9yajVuT0t1OTdBN2Z1YnJ5cERsd2s3ZUVBek1tbVhuMHprUkRHbkg4T3czWUp4RjhtV2VMRklNVzRB?oc=5",
-          "published": "2026-12-30T18:22:09+00:00",
+          "title": "'Türkiye'yi krizlerden koruduk' Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: Türk ekonomisi güçlenmeye devam etti - Hürriyet",
+          "source": "Hürriyet",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLU9wVENDNjNqYVlmZld5ZVh6NnBiWFlCMzVlQ2I5WUJSMzZaX0pDX2JhWVQ2RkM4cHozWk0wa0hUUF82Ym1KdTMydmotdm5ab2RtVzUzUXhGbkVaaUVmMmZrdjdBUWFBcjJaR1JXaldYTHVtbXNLTlBnTGdSVHZjdmtEQTZOeDJzRm5QNGtjMll0TDBJX1BwV01MekVWeURxRlB4R055WHVSN3lwajByVFY1MzBjYmtuQk9OQjctSFFtRXNUYjNRMmJDa0JlRHlSeVgyb1NhYldsUWU2anFHdHFEX3I?oc=5",
+          "published": "2026-12-31T09:01:11+00:00",
           "terms": [
-            "iflas"
+            "kriz"
           ],
           "weight": 2.0
         },
@@ -165,16 +165,6 @@
           "published": "2026-12-29T13:12:00+00:00",
           "terms": [
             "kriz"
-          ],
-          "weight": 2.0
-        },
-        {
-          "title": "Sanayide iflas dalgası büyüyor: Konkordato sürecindeki 249 şirket iflas etti - Yeniçağ Gazetesi",
-          "source": "Yeniçağ Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZWp3c0xoaXpseVBMR2dRam9MZ1lwS2dfcDY1aDJ6MjhLbFFPVlA0YTBfSVJTS29kQkRSWlZ2cnQ4VUpBWDduOVdNQ1lZTW4wQWNuMVRISUxhMUM1WHhmZHhJV09WMU9uVl9CVXVUaDk5YUNYZEF2OXVBVlB4MnRhSER2WHJMOV9Tb0NWSlM4NHVlakFSM1ZyckR0bkNaczQxR1lxekNOM1ZEX04yRHlPc1JtQ0M1WEhFekFxcA?oc=5",
-          "published": "2026-12-26T14:27:14+00:00",
-          "terms": [
-            "iflas"
           ],
           "weight": 2.0
         },
@@ -200,6 +190,16 @@
           "weight": 1.8
         },
         {
+          "title": "Fatih Erbakan, artan işsizlik ve şirket kapanışlarına karşı acil program istedi - Son Dakika",
+          "source": "Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbW54QUw1V19tVWR0R3ZrYmxKY3dwdEo2cmZKMEtxb2hhVHV2R3BLV0pLdkZUei1hUWNmMFlkNXphdWM4RXNadFhOQmU4SUVOQXlqX2hUNzJ0Rl9icndUM1RHcjBGeEUtbVpwWE1sN3dPWlp1cmVtVmdIaXlleXdnYWZXZk5IRXNMN1hNWEZxZ1HSAYwBQVVfeXFMUFlJTmNObXg3X1RrTkNXWmVjNzVhZk1nSU5TeHRqTUV3N3Z6SGtCSVBnRW5PNXhEMDZIMzVFcGRGNE0wNm1DblZFSDh2N0F3blBnZmhNdFc3NWpjZjFCN1h2UDJkSW5yRnZnMDl5VEpZXzh6ZVFuZk15a2hzSWY0dkhHcVBFS2tNek9rNnY?oc=5",
+          "published": "2026-12-31T08:13:44+00:00",
+          "terms": [
+            "işsizlik"
+          ],
+          "weight": 1.5
+        },
+        {
           "title": "SON DAKİKA | Türkiye'nin 2027 ekonomi ajandası belli oldu! Enflasyon, faiz, ihracat ve emekli zammı... - Sabah",
           "source": "Sabah",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdXBzQ19hdEdqWFhGcHBDV25oUXNCdnc0dTNyTy1NdHRhOTBxRXBDNUtTa2o3bG1hTXkzQ2hZZzl0MDVNZDkyV1FlRGV2LWdkRGp3MncxblMzSGVCMGctUEE5UWFwajd6RW5FWm1FS3E1bUpkUFpjbnR5SVc5eHNySXJLLWtfVnFPV0tVWlFUWnd0Z3diX2NOSDZIako5bVVzTUpRSVZtWDRQWDZqT0dLbzFIUjlnSnUyY1Q3OXZvWWl1TzZaRzlQZ19yUFlXSFXSAdIBQVVfeXFMT2tNVVZ0S09aVU5oYlN4WldmRUV4OWNLSkVmdk9fdjJLYTlqSmhvcGRKNHdHZjBvQzlPMjZVYThlQUxWLW9odW9vcG5YRTlHemJRcURKa3NiMlhMSUJuMnJUbGctNzJOYVllMEVvZ3FxS2paZ0dPQnUtMi1jdFlRd3Y2dThCcVVHZlI5amMzcm1SLXNhYkxGQno5LXIxMDhSRlliUTZDSjFEellZalJQRU9INkVSS1NQYTd6Ml9aOEpsbG9Dcm0tUWNEdzZ4MW1LRTBB?oc=5",
@@ -215,17 +215,6 @@
           "source": "EKOTÜRK",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbmNnckhvLWd5YTRSbi1SZ25XQ0NGcEFPWEM0bmh2RVpyWmdvTnkxc0lONnBmWHpKQnJEX2NkVXRiVmIydDY5a0ZuRU9NSC1jcGlxNDdGZXo4OFNwcjYtbUlfdmZKNXhSN01Na3hvakdFLXNUT1NWT1M4V0szc3BUdVJUcFREbjcyei1nNmZoVFBVUmx4QnJuVGd6bVp1SXk1NDRvT0RWUzVaZzNY?oc=5",
           "published": "2026-12-30T08:07:04+00:00",
-          "terms": [
-            "zam",
-            "enflasyon"
-          ],
-          "weight": 1.4
-        },
-        {
-          "title": "Memur zammında gözler son veride: Ekonomistlerin aralık ayı enflasyon tahmini belli oldu - Doviz.com",
-          "source": "Doviz.com",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUTBwdDhoZXhRc1RJNTZfb25vOEMyc2Z6dWNJMFI1VENPc2FWZjc1d3lSTnJqdmpOdlVDVS02YUN4Qm1na3ljdGY4bWpJWHJWOWo5d3RuUzd1VzhHN3ZOMkVzV2xQS3hsN00wQnFZcWpOZDJFaUFiYUx2MWlCeVBXbkgwZzFmYkoybnowREFyTk9BZHZBRkhJNWUta3FsTjNBRFE5SGxwRUt1U2lMZHE1Wm50dHBfblRsOHFKS29jQVZPdHRCMmt5RDFUcXN4MGtE0gHYAUFVX3lxTE9Za2JIRVY3X1R3YkdWdklnalJ1czhRRmdtLW5KM1pCVXVGekViZ1NNcFo1azFSS0V0ZzREU3dEMVhxdFVTdF9sWS1rRWJDdWk0TllZWkljTmVkX2EyZFVaZ3BUb0swNHJhVE9VZHNyNXRFWWRwSkd1OFZHMmpCcG1fVVI0d1E2X2Z1YXgtTzdQWmwtMWlhWXJRMVdHVndQOG5YUElIM0hqMGd0Z2ZUdk5Qc2h1MVZjaU5HTVhsZzN6MjZlWl9OaFNZczlCUFk1OW9pRHRxTy1iaQ?oc=5",
-          "published": "2026-12-24T14:08:04+00:00",
           "terms": [
             "zam",
             "enflasyon"
@@ -251,17 +240,22 @@
             "pahalılık"
           ],
           "weight": 0.9
+        },
+        {
+          "title": "Mahfi Eğilmez’den 2027 öngörüleri: Enflasyon yüzde 30’larda kalabilir, yatırımda risk uyarısı - 12punto",
+          "source": "12punto",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejlSdi1mVUFZMG5manM5VnQwNWR4M3hsWEFtOVRpdWFMT2lmbkRia3lvYXQyMjhNQ2hMZ3FodGZtZlEyMFBYOGNjWFlzME1fUDZoRGRWTFR2SzZEQzJlNnQ4ckVMRWpZZnQwWkVVT3h3NXZjaENvLUJMQnhucXlzZ25pWVVDQlNyOVRkSGxsMjNYTC1yUlZHZ3VEVzJ4Z1I2a0xfMXh5VFY2eTFZMUlDRlozMUJ2Mmd2MTFUWmRNR0ZVUXhIUXc?oc=5",
+          "published": "2026-12-31T18:02:09+00:00",
+          "terms": [
+            "enflasyon"
+          ],
+          "weight": 0.8
         }
       ],
-      "source_collected_at": "2026-12-31T07:40:23.309010+00:00"
+      "source_collected_at": "2026-12-31T20:23:42.656800+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-12-02T03:56:16.075215+00:00",
-      "score": 18.8,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-12-03T08:39:54.829291+00:00",
       "score": 28.5,
@@ -555,6 +549,11 @@
     {
       "generated": "2026-12-31T07:40:23.309010+00:00",
       "score": 10.4,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-31T20:23:42.656800+00:00",
+      "score": 11.8,
       "status": "BASELINE"
     }
   ],
