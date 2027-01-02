@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "tr-economic-sentiment",
-    "generated": "2027-01-01T20:39:52.855054+00:00",
+    "generated": "2027-01-02T07:28:49.581993+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–30 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 12.2,
-    "raw_score": 12.2,
+    "score": 12.1,
+    "raw_score": 12.1,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Türkiye economic-strain pressure is baseline at 12.2/100.",
+    "headline": "Türkiye economic-strain pressure is baseline at 12.1/100.",
     "interpretation": "The index detects unusual, concurrent pressure across the lira, imported energy, reserves, household confidence and economic narrative. It is an early-warning screen, not a recession, currency or market forecast."
   },
   "components": {
@@ -26,7 +26,7 @@
       "weight": 0.3,
       "available": true,
       "retained": false,
-      "coverage": 133,
+      "coverage": 132,
       "latest_date": "2026-12-31",
       "latest_value": 51.5993,
       "change_5d_pct": 0.36,
@@ -42,7 +42,7 @@
           "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"
         }
       ],
-      "source_collected_at": "2027-01-01T20:39:52.855054+00:00"
+      "source_collected_at": "2027-01-02T07:28:49.581993+00:00"
     },
     "imported_energy": {
       "key": "imported_energy",
@@ -51,7 +51,7 @@
       "weight": 0.25,
       "available": true,
       "retained": false,
-      "coverage": 128,
+      "coverage": 127,
       "latest_date": "2026-12-29",
       "latest_value": 4544.0,
       "change_5d_pct": -1.88,
@@ -65,7 +65,7 @@
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         }
       ],
-      "source_collected_at": "2027-01-01T20:39:52.855054+00:00"
+      "source_collected_at": "2027-01-02T07:28:49.581993+00:00"
     },
     "reserve_buffer": {
       "key": "reserve_buffer",
@@ -89,7 +89,7 @@
           "url": "https://fred.stlouisfed.org/series/TRESEGTRM052N"
         }
       ],
-      "source_collected_at": "2027-01-01T20:39:52.855054+00:00"
+      "source_collected_at": "2027-01-02T07:28:49.581993+00:00"
     },
     "consumer_confidence": {
       "key": "consumer_confidence",
@@ -113,18 +113,18 @@
           "url": "https://fred.stlouisfed.org/series/CSCICP02TRM460S"
         }
       ],
-      "source_collected_at": "2027-01-01T20:39:52.855054+00:00"
+      "source_collected_at": "2027-01-02T07:28:49.581993+00:00"
     },
     "narrative_strain": {
       "key": "narrative_strain",
-      "score": 11.1,
+      "score": 10.4,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 166,
-      "matched": 31,
-      "weighted_density": 0.217,
+      "coverage": 163,
+      "matched": 30,
+      "weighted_density": 0.212,
       "method": "Weighted stress-term density in three fixed seven-day Turkish economic RSS queries.",
       "evidence": [
         {
@@ -153,16 +153,6 @@
           "source": "Hürriyet",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLU9wVENDNjNqYVlmZld5ZVh6NnBiWFlCMzVlQ2I5WUJSMzZaX0pDX2JhWVQ2RkM4cHozWk0wa0hUUF82Ym1KdTMydmotdm5ab2RtVzUzUXhGbkVaaUVmMmZrdjdBUWFBcjJaR1JXaldYTHVtbXNLTlBnTGdSVHZjdmtEQTZOeDJzRm5QNGtjMll0TDBJX1BwV01MekVWeURxRlB4R055WHVSN3lwajByVFY1MzBjYmtuQk9OQjctSFFtRXNUYjNRMmJDa0JlRHlSeVgyb1NhYldsUWU2anFHdHFEX3I?oc=5",
           "published": "2026-12-31T09:01:11+00:00",
-          "terms": [
-            "kriz"
-          ],
-          "weight": 2.0
-        },
-        {
-          "title": "ABD restoran sektöründe dev kriz: İflaslar pandemi dönemini geride bıraktı - Doviz.com",
-          "source": "Doviz.com",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMm5LMkVKbkxDZXI2VFh0M3IxRnR4TXFiWjRsQVdqbDMySXJJc1gtdTVVU190eUVLTDlHWHVSaHBMNWljd1Z1NXNmVGc0eldrLWRiR2pNN1FYWGQ1R3JBYUtSbXcybmlzY1hMbzhXdXpQLVRWbWFYd2tMVUpIdmM0T0YzeWlGNmpmRFJSZjB0WjVYaVVBLXNLcDcxejJNVXJUa0VJRlhvcGZiaU92cWMzcTlZdkxieXh3LVhROFlkONIBxAFBVV95cUxOZ3FpZU9rNy1XUElHcjU0ZlM2UURFSW1GOVptOF9SNWstMGJaaEtaZ1puZ1Z0TDJkR3U0bVZJMWlXT2R1X3VTNU91TzVQZDYxV2lLalF2WHY1UGdXVzhJUTBBQjY0V0RsajZzcmRpOXV6OWJxVUgyZFdnbmlxWHVCTzFpdDlxN2tpNlBhU2NVTm9vUnkxcS1JemRFSlpCN0p3VHUweVhyQ0c2Q0ZvcW9UWExTS1hNTDFUTmhwaUtLM0lRU3hY?oc=5",
-          "published": "2026-12-29T13:23:09+00:00",
           "terms": [
             "kriz"
           ],
@@ -251,17 +241,22 @@
             "faiz artışı"
           ],
           "weight": 1.0
+        },
+        {
+          "title": "Fed'den piyasaları ilgilendiren mesaj: 2027’de faiz artışı ihtimali güçleniyor - Türkiye Gazetesi",
+          "source": "Türkiye Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1FBNHRuQW9lRTFlVWZfOFktTmFMUHVBeWdRQmllSl9YR1NadFRjQURiRGUyQi1xSXlfS0JBbE1jUTltWTlfc1BGQ3pTWFNTN0hiakJpLTZCRnZHYTFLcV9QNlhrOVNfN0ZwMXFlQVFWNFk4dC1tT3ZnVDVPUUNtTncxd2ttR2dHbUVBR3VTQ0gwandIek80WTdUeG5Icmh6RWdyclhQYUt5ZTItN2szc1VSczYtSmpjUFhxaHp3ZlZ0RU45?oc=5",
+          "published": "2026-12-30T21:46:26+00:00",
+          "terms": [
+            "faiz artışı"
+          ],
+          "weight": 1.0
         }
       ],
-      "source_collected_at": "2027-01-01T20:39:52.855054+00:00"
+      "source_collected_at": "2027-01-02T07:28:49.581993+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-12-04T21:21:33.177993+00:00",
-      "score": 26.6,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-12-05T08:45:45.723956+00:00",
       "score": 26.3,
@@ -555,6 +550,11 @@
     {
       "generated": "2027-01-01T20:39:52.855054+00:00",
       "score": 12.2,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2027-01-02T07:28:49.581993+00:00",
+      "score": 12.1,
       "status": "BASELINE"
     }
   ],
